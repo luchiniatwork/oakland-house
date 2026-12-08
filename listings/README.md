@@ -28,6 +28,7 @@ Each listing folder contains:
 | `photos/` | Listing photos (`p_NN.jpg`) |
 | `STRATEGY.md` | Pursuit playbook (only where one exists) |
 | `web-research.md` | Supplemental web research (only where one exists) |
+| `disclosure-package/` | Seller disclosure package PDFs, Git LFS (only where one exists; see [docs/git-lfs.md](../docs/git-lfs.md)) |
 | `disclosure-analysis.md` | Disclosure-package analysis (only where one exists) |
 | `visit-notes.md` | Open-house / tour notes (only where one exists) |
 

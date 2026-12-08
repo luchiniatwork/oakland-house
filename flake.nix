@@ -26,7 +26,7 @@
             jq         # JSON poking
             python3    # JSON-LD / __INITIAL_DATA__ extraction snippets
             file       # image validation
-            git-lfs    # disclosure packages live in the disclosures/ worktree via Git LFS (see docs/git-lfs.md)
+            git-lfs    # all PDFs (disclosure packages, offer docs) are Git LFS (see docs/git-lfs.md)
           ];
 
           shellHook = ''

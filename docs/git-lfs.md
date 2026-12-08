@@ -1,67 +1,77 @@
-# Git LFS + jj in this repo
+# Git LFS in this repo
 
-Disclosure packages are large binary PDFs tracked with **Git LFS**. jj has no
-usable LFS support (the patched builds are unreliable — see "Why not patched
-jj" below), so the PDFs live **outside jj's view**:
+Every PDF in the repo goes through **Git LFS**. That covers disclosure packages,
+ratified offer documents, insurance quotes and reports. The rule is in the root
+[`.gitattributes`](../.gitattributes):
 
-- A dedicated orphan branch `disclosures` holds the PDFs as LFS pointers.
-- That branch is checked out as a **git worktree** at `disclosures/` (repo
-  root). It is in `.gitignore`, so jj and the outer git index ignore it.
-- `listings/<slug>/disclosure-package` is a **symlink** to
-  `../../disclosures/<slug>`, so all existing browsing paths keep working.
-  jj tracks the symlink itself (a tiny text blob) and never descends into it.
-- `main`'s history contains **no** disclosure files at all — nothing for jj
-  to corrupt.
+```gitattributes
+*.pdf filter=lfs diff=lfs merge=lfs -text
+*.PDF filter=lfs diff=lfs merge=lfs -text
+```
+
+Git history stores a small pointer for each PDF. The real file lives on the
+GitHub LFS server and in `.git/lfs/objects`, which all worktrees share.
+Photos and other images (`*.jpg`, `*.png`) stay in plain git.
 
 ## Layout
 
+A listing's documents live inside its own folder, next to the analysis that
+cites them:
+
 ```text
-oakland-house/                <- jj-managed repo (branch: main)
-  listings/318-capricorn/
-    disclosure-package  -> ../../disclosures/318-capricorn   (symlink, tracked)
-  disclosures/                <- git worktree (branch: disclosures, gitignored)
-    .gitattributes            (*.pdf / *.PDF filter=lfs)
-    318-capricorn/*.pdf       (real content; pointers committed)
-    6077-skyline/*.pdf
+listings/<slug>/
+  disclosure-package/   seller disclosure package (PDFs, seller's numbering)
+  offer/                ratified contract, counters, appraisal (where one exists)
+  insurance/            carrier quotes (where one exists)
 ```
 
-## Daily use
+## Setup (once per machine)
 
-- **jj as usual** for everything under `listings/`, docs, etc. Stock jj.
-- **Add a disclosure PDF**: drop it into `listings/<slug>/disclosure-package/`
-  (lands in the worktree via the symlink), then:
+`git-lfs` comes with the nix dev shell (`nix develop`). Register the LFS filters
+and hooks once:
 
-  ```sh
-  git -C disclosures add -A
-  git -C disclosures commit -m "disclosures: <slug> <what>"
-  ```
+```sh
+git lfs install
+```
 
-- **New listing**: `mkdir disclosures/<slug>` and
-  `ln -s ../../disclosures/<slug> listings/<slug>/disclosure-package`.
-- **Push**:
+This adds the `filter.lfs.*` settings to your global git config and puts the
+`pre-push`, `post-checkout`, `post-commit` and `post-merge` hooks in the repo.
+`git lfs env` shows the current state.
 
-  ```sh
-  git push origin main disclosures   # pre-push hook uploads LFS objects
-  # or jj side only: jj git push --bookmark main
-  ```
-
-  Do not rely on `jj git push` for the `disclosures` branch — jj skips git
-  hooks, so LFS objects would not upload.
-
-## Fresh clone setup
+A fresh clone then downloads the real PDFs by itself:
 
 ```sh
 git clone git@github.com:luchiniatwork/oakland-house.git
-cd oakland-house
-jj git import                 # if you use jj
-git worktree add disclosures disclosures   # branch already exists on origin
-git -C disclosures lfs pull   # materialize the real PDFs
 ```
 
-## Why not patched jj
+If git-lfs was not installed when you cloned (the PDFs are ~130-byte text
+pointers), run `git lfs install && git lfs pull`.
 
-Community patches (jj-vcs/jj#9068, #9635) make jj skip LFS-filtered *untracked*
-files reliably, but for *tracked* filtered files — the normal state after
-`git lfs checkout` — snapshots non-deterministically re-recorded raw blobs
-into commits in this repo (verified on a clean PR build with all upstream
-tests passing). Revisit once jj-vcs/jj#80 lands properly.
+## Daily use
+
+- **Add documents**: save them in `listings/<slug>/disclosure-package/` (or
+  `offer/`, `insurance/`), then commit as usual. `.gitattributes` sends them
+  to LFS.
+- **Push**: `git push`. The `pre-push` hook uploads the new LFS objects.
+- **New worktrees** check out the real PDFs from the shared local LFS store.
+  They download nothing for objects you already have.
+
+## Checks
+
+```sh
+git lfs ls-files     # every PDF should be listed
+git lfs fsck         # pointers and local objects are consistent
+git lfs status       # what the next commit sends to LFS
+```
+
+A PDF that `git lfs ls-files` does not list was committed as a raw blob. That
+happens when the file was added before `git lfs install` ran on the machine.
+Convert it with `git add --renormalize <path>` and commit.
+
+## History
+
+The repo used to be managed with jj, which does not support LFS. The PDFs
+lived on an orphan `disclosures` branch, checked out as a gitignored worktree,
+and each `listings/<slug>/disclosure-package` was a symlink into it. On
+2026-12-08 the packages moved into `main` as regular LFS-tracked files (content
+from `disclosures` @ `d89dd0e`). The `disclosures` branch is no longer used.

@@ -45,7 +45,7 @@ For each slug:
    `/me:analyze-listing <url>`. Never compare unvalidated data.
    If validation fails because zod cannot be resolved, run
    `bun install` at the project root and retry — a fresh clone or
-   `jj restore` may not have installed workspace deps yet.
+   new worktree may not have installed workspace deps yet.
 3. Read the full record: `bucket`, the facts (base fields plus the
    bucket's extra facts), all dimension scores with their evidence
    notes, verdict, flags, positives, orientation inference, per-photo

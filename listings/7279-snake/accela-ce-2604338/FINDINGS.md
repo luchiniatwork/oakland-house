@@ -127,8 +127,8 @@ PDF exported 07/09/26 08:34 AM.)
 
 ## Files
 
-The three source PDFs live in the disclosure package (Git LFS,
-`disclosures` branch): `../disclosure-package/`
+The three source PDFs live in the disclosure package (Git LFS):
+`../disclosure-package/`
 
 - `CE2604338 - Accela - NOV - 7.11.26.pdf` — scanned certified NOV packet
   (6 pp: NOV, appeal info, assessor display + certified receipt, violations,
@@ -141,7 +141,7 @@ The three source PDFs live in the disclosure package (Git LFS,
 - `CE2604338 - Accela - Inspection Photos - 07-08-26.pdf` — 3 pages of
   GPS/timestamp-stamped inspector photos
 
-In this folder (jj, `main`):
+In this folder:
 
 - `field-nov-text.txt` — pdftotext extract of the FIELD-NOV
 - `photo1-kitchen-removed.png`, `photo2-rear-deck-stripped.png`,
