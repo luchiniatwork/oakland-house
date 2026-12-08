@@ -1,20 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="279.4mm" height="215.9mm" viewBox="0 0 279.4 215.9">
-<style>text{font-family:DejaVu Sans, Helvetica, Arial, sans-serif;fill:#1a1a1a;stroke:#fff;stroke-width:0.7;stroke-linejoin:round;paint-order:stroke} .wall{fill:#1f1f1f;stroke:none} .jamb{stroke:#1f1f1f;stroke-width:0.25} .face{stroke:#1f1f1f;stroke-width:0.22} .glass{stroke:#2a6fb0;stroke-width:0.22} .wint{fill:#2a6fb0} .door{fill:#666} .counter{fill:#ececec;stroke:#6b6b6b;stroke-width:0.2} .bar{fill:#d4d4d4;stroke:#555;stroke-width:0.22} .ctext{fill:#555} .dim{stroke:#b3261e;stroke-width:0.18} .dimt{fill:#b3261e} .ext{stroke:#333;stroke-width:0.2} .extt{fill:#222} .xd{stroke:#777;stroke-width:0.15} .xdt{fill:#555} .grid{stroke:#999;stroke-width:0.15;fill:none} .hd{font-weight:bold}</style>
+<style>text{font-family:DejaVu Sans, Helvetica, Arial, sans-serif;fill:#1a1a1a;stroke:#fff;stroke-width:0.7;stroke-linejoin:round;paint-order:stroke} .wall{fill:#1f1f1f;stroke:none} .jamb{stroke:#1f1f1f;stroke-width:0.25} .face{stroke:#1f1f1f;stroke-width:0.22} .glass{stroke:#2a6fb0;stroke-width:0.22} .wint{fill:#2a6fb0} .door{fill:#666} .counter{fill:#ececec;stroke:#6b6b6b;stroke-width:0.2} .bar{fill:#d4d4d4;stroke:#555;stroke-width:0.22} .ctext{fill:#555} .dim{stroke:#b3261e;stroke-width:0.18} .dimt{fill:#b3261e} .ext{stroke:#333;stroke-width:0.2} .extt{fill:#222} .xd{stroke:#777;stroke-width:0.15} .xdt{fill:#555} .grid{stroke:#999;stroke-width:0.15;fill:none} .slider{fill:#fff;stroke:#1f1f1f;stroke-width:0.25} .hd{font-weight:bold}</style>
 <rect width="279.4" height="215.9" fill="#fff"/>
 <rect x="6" y="6" width="267.4" height="203.9" fill="none" stroke="#222" stroke-width="0.5"/>
 <text x="12" y="15" font-size="5" class="hd">7279 SNAKE RD, OAKLAND CA 94611 — MAIN LEVEL</text>
 <text x="12" y="20.5" font-size="2.6" fill="#555">Measured floor plan from the Matterport scan of 2026-11-11 · Matterport Floor 2 · sheet A-1 of A-2</text>
-<polygon class="counter" points="126.63,41.62 117.25,41.62 117.25,68.58 126.63,68.58"/>
-<polygon class="counter" points="158.27,43.58 148.89,43.18 148.89,83.03 158.27,83.03"/>
-<polygon class="bar" points="165.30,85.76 165.30,83.03 162.56,83.03 162.56,51.39 158.27,51.39 158.27,83.03 143.81,83.03 143.81,85.76"/>
-<polygon class="wall" points="231.28,135.24 226.91,135.23 226.92,132.73 231.29,132.74"/>
-<polygon class="wall" points="189.02,135.09 188.07,135.09 188.08,132.59 189.03,132.59"/>
+<polygon class="counter" points="126.63,41.79 117.25,41.79 117.25,68.75 126.63,68.75"/>
+<polygon class="counter" points="158.27,43.36 148.89,43.36 148.89,82.81 158.27,82.81"/>
+<polygon class="bar" points="158.27,51.56 158.27,82.81 143.81,82.81 143.81,85.93 164.91,85.93 164.91,82.81 162.56,82.81 162.56,51.56"/>
 <polygon class="wall" points="132.32,85.27 120.28,85.22 120.29,82.88 132.33,82.92"/>
 <polygon class="wall" points="155.22,51.36 155.27,39.53 157.77,39.54 157.72,51.37"/>
 <polygon class="wall" points="107.56,98.93 107.46,129.16 104.96,129.15 105.06,98.92"/>
 <polygon class="wall" points="157.76,42.04 143.54,41.99 143.55,39.49 157.77,39.54"/>
 <polygon class="wall" points="129.95,41.94 114.54,41.89 114.55,39.39 129.95,39.44"/>
-<polygon class="wall" points="179.21,132.56 179.18,141.27 176.68,141.26 176.71,132.55"/>
 <polygon class="wall" points="250.01,71.45 229.01,71.38 229.02,68.88 250.01,68.95"/>
 <polygon class="wall" points="229.01,71.38 229.09,49.12 231.59,49.13 231.51,71.39"/>
 <polygon class="wall" points="120.20,85.30 120.26,68.89 122.76,68.90 122.70,85.31"/>
@@ -29,13 +26,12 @@
 <polygon class="wall" points="92.12,86.72 92.14,82.70 94.64,82.71 94.62,86.73"/>
 <polygon class="wall" points="114.43,71.37 114.55,39.39 117.05,39.40 116.93,71.38"/>
 <polygon class="wall" points="38.18,137.52 38.53,36.00 41.03,36.01 40.68,137.53"/>
-<polygon class="wall" points="188.05,141.30 188.08,132.59 190.58,132.60 190.55,141.31"/>
 <polygon class="wall" points="94.79,84.36 92.11,86.74 91.07,85.58 93.75,83.19"/>
 <polygon class="wall" points="83.07,94.80 82.49,95.32 81.45,94.15 82.04,93.63"/>
-<polygon class="wall" points="106.17,36.24 106.00,85.25 103.50,85.24 103.67,36.23"/>
+<polygon class="wall" points="106.17,36.24 106.15,43.43 103.65,43.42 103.67,36.23"/>
+<polygon class="wall" points="106.02,80.14 106.00,85.25 103.50,85.24 103.52,80.14"/>
 <polygon class="wall" points="132.33,126.67 132.30,134.97 129.65,134.96 129.67,126.66"/>
 <polygon class="wall" points="114.44,68.87 122.76,68.90 122.75,71.40 114.43,71.37"/>
-<polygon class="wall" points="190.55,141.31 176.68,141.26 176.69,138.76 190.55,138.81"/>
 <polygon class="wall" points="129.76,101.58 129.77,98.59 132.43,98.60 132.42,101.59"/>
 <polygon class="wall" points="129.82,85.26 129.83,82.76 132.48,82.77 132.48,85.27"/>
 <polygon class="wall" points="132.24,129.25 104.96,129.15 104.97,126.65 132.25,126.75"/>
@@ -50,13 +46,13 @@
 <polygon class="wall" points="249.82,125.20 249.79,133.40 247.29,133.39 247.32,125.19"/>
 <polygon class="wall" points="94.44,137.72 79.13,137.67 79.14,135.17 94.45,135.22"/>
 <polygon class="wall" points="50.22,137.56 38.18,137.52 38.18,135.02 50.23,135.06"/>
-<polygon class="wall" points="179.20,135.06 177.95,135.05 177.96,132.55 179.21,132.56"/>
-<polygon class="wall" points="163.34,135.00 163.34,135.00 163.35,132.50 163.35,132.50"/>
-<polygon class="wall" points="140.84,134.92 129.72,134.88 129.73,132.38 140.85,132.42"/>
 <polygon class="wall" points="131.87,100.57 126.47,100.55 126.48,98.99 131.88,99.01"/>
 <polygon class="wall" points="116.71,100.52 105.53,100.48 105.53,98.92 116.72,98.96"/>
-<line class="jamb" x1="226.91" y1="135.23" x2="226.92" y2="132.73"/>
-<line class="jamb" x1="189.02" y1="135.09" x2="189.03" y2="132.59"/>
+<polygon class="wall" points="129.73,132.38 130.98,132.39 130.97,134.89 129.72,134.88"/>
+<polygon class="wall" points="149.26,132.45 149.26,132.45 149.26,134.95 149.26,134.95"/>
+<polygon class="wall" points="230.04,132.74 231.29,132.74 231.28,135.24 230.04,135.24"/>
+<polygon class="wall" points="103.67,36.23 117.03,36.23 117.03,38.73 103.67,38.73"/>
+<polygon class="wall" points="117.03,36.23 117.04,41.89 114.54,41.90 114.53,36.23"/>
 <line class="jamb" x1="143.54" y1="41.99" x2="143.55" y2="39.49"/>
 <line class="jamb" x1="129.95" y1="41.94" x2="129.95" y2="39.44"/>
 <line class="jamb" x1="228.81" y1="130.82" x2="230.69" y2="130.83"/>
@@ -69,6 +65,8 @@
 <line class="jamb" x1="92.12" y1="86.72" x2="94.62" y2="86.73"/>
 <line class="jamb" x1="92.11" y1="86.74" x2="91.07" y2="85.58"/>
 <line class="jamb" x1="83.07" y1="94.80" x2="82.04" y2="93.63"/>
+<line class="jamb" x1="106.15" y1="43.43" x2="103.65" y2="43.42"/>
+<line class="jamb" x1="106.02" y1="80.14" x2="103.52" y2="80.14"/>
 <line class="jamb" x1="129.77" y1="98.59" x2="132.43" y2="98.60"/>
 <line class="jamb" x1="129.82" y1="85.26" x2="132.48" y2="85.27"/>
 <line class="jamb" x1="97.49" y1="38.71" x2="97.50" y2="36.21"/>
@@ -77,16 +75,14 @@
 <line class="jamb" x1="249.82" y1="125.20" x2="247.32" y2="125.19"/>
 <line class="jamb" x1="79.13" y1="137.67" x2="79.14" y2="135.17"/>
 <line class="jamb" x1="50.22" y1="137.56" x2="50.23" y2="135.06"/>
-<line class="jamb" x1="177.95" y1="135.05" x2="177.96" y2="132.55"/>
-<line class="jamb" x1="163.34" y1="135.00" x2="163.35" y2="132.50"/>
-<line class="jamb" x1="163.34" y1="135.00" x2="163.35" y2="132.50"/>
-<line class="jamb" x1="149.26" y1="134.95" x2="149.26" y2="132.45"/>
-<line class="jamb" x1="149.26" y1="134.95" x2="149.27" y2="132.45"/>
-<line class="jamb" x1="140.84" y1="134.92" x2="140.85" y2="132.42"/>
 <line class="jamb" x1="126.47" y1="100.55" x2="126.48" y2="98.99"/>
 <line class="jamb" x1="116.71" y1="100.52" x2="116.72" y2="98.96"/>
-<line class="face" x1="226.91" y1="135.23" x2="189.02" y2="135.09"/>
-<line class="face" x1="226.92" y1="132.73" x2="189.03" y2="132.59"/>
+<line class="jamb" x1="130.98" y1="132.39" x2="130.97" y2="134.89"/>
+<line class="jamb" x1="149.26" y1="132.45" x2="149.26" y2="134.95"/>
+<line class="jamb" x1="149.26" y1="132.45" x2="149.26" y2="134.95"/>
+<line class="jamb" x1="163.35" y1="132.50" x2="163.34" y2="135.00"/>
+<line class="jamb" x1="163.34" y1="132.50" x2="163.33" y2="135.00"/>
+<line class="jamb" x1="230.04" y1="132.74" x2="230.04" y2="135.24"/>
 <line class="face" x1="201.01" y1="49.02" x2="210.39" y2="49.06"/>
 <line class="face" x1="201.00" y1="51.52" x2="210.38" y2="51.56"/>
 <line class="face" x1="97.49" y1="38.71" x2="73.67" y2="38.62"/>
@@ -95,12 +91,10 @@
 <line class="face" x1="247.34" y1="118.63" x2="247.32" y2="125.19"/>
 <line class="face" x1="79.13" y1="137.67" x2="50.22" y2="137.56"/>
 <line class="face" x1="79.14" y1="135.17" x2="50.23" y2="135.06"/>
-<line class="face" x1="177.95" y1="135.05" x2="163.34" y2="135.00"/>
-<line class="face" x1="177.96" y1="132.55" x2="163.35" y2="132.50"/>
-<line class="face" x1="149.26" y1="134.95" x2="140.84" y2="134.92"/>
-<line class="face" x1="149.27" y1="132.45" x2="140.85" y2="132.42"/>
-<line class="glass" x1="226.91" y1="133.79" x2="189.02" y2="133.65"/>
-<line class="glass" x1="226.91" y1="134.16" x2="189.02" y2="134.03"/>
+<line class="face" x1="130.98" y1="132.39" x2="149.26" y2="132.45"/>
+<line class="face" x1="130.97" y1="134.89" x2="149.26" y2="134.95"/>
+<line class="face" x1="163.34" y1="132.50" x2="230.04" y2="132.74"/>
+<line class="face" x1="163.33" y1="135.00" x2="230.04" y2="135.24"/>
 <line class="glass" x1="201.01" y1="50.46" x2="210.38" y2="50.49"/>
 <line class="glass" x1="201.01" y1="50.09" x2="210.38" y2="50.12"/>
 <line class="glass" x1="97.50" y1="37.27" x2="73.67" y2="37.19"/>
@@ -109,32 +103,30 @@
 <line class="glass" x1="248.78" y1="118.64" x2="248.76" y2="125.20"/>
 <line class="glass" x1="79.13" y1="136.23" x2="50.23" y2="136.13"/>
 <line class="glass" x1="79.13" y1="136.60" x2="50.23" y2="136.50"/>
-<line class="glass" x1="177.96" y1="133.62" x2="163.35" y2="133.56"/>
-<line class="glass" x1="177.95" y1="133.99" x2="163.35" y2="133.94"/>
-<line class="glass" x1="149.27" y1="133.51" x2="140.85" y2="133.49"/>
-<line class="glass" x1="149.27" y1="133.89" x2="140.85" y2="133.86"/>
-<text class="ctext" font-size="1.5" text-anchor="middle" transform="translate(121.94,55.09) rotate(-270.0) translate(0,0.5)">COUNTER 3'2" H</text>
-<text class="ctext" font-size="1.5" text-anchor="middle" transform="translate(153.58,63.29) rotate(-270.0) translate(0,0.5)">COUNTER 3'1" H</text>
-<text class="ctext" font-size="1.5" text-anchor="middle" transform="translate(160.41,68.58) rotate(-270.0) translate(0,0.5)">RAISED BAR 4'0" H</text>
+<line class="glass" x1="130.98" y1="133.83" x2="149.26" y2="133.89"/>
+<line class="glass" x1="130.98" y1="133.45" x2="149.26" y2="133.51"/>
+<line class="glass" x1="163.34" y1="133.94" x2="230.04" y2="134.17"/>
+<line class="glass" x1="163.34" y1="133.56" x2="230.04" y2="133.80"/>
+<polygon class="slider" points="105.21,43.42 105.14,62.56 105.77,62.56 105.84,43.42"/>
+<polygon class="slider" points="103.90,61.00 103.83,80.14 104.46,80.14 104.53,61.00"/>
+<text class="door" font-size="1.5" text-anchor="middle" transform="translate(100.93,61.77) rotate(-89.8) translate(0,0.5)">MIRROR SLIDING DOORS 7'9"</text>
+<text class="ctext" font-size="1.5" text-anchor="middle" transform="translate(121.94,55.28) rotate(-270.0) translate(0,0.5)">COUNTER 3'2" H</text>
+<text class="ctext" font-size="1.5" text-anchor="middle" transform="translate(153.58,63.09) rotate(-270.0) translate(0,0.5)">COUNTER 3'1" H</text>
+<text class="ctext" font-size="1.5" text-anchor="middle" transform="translate(160.41,68.75) rotate(-270.0) translate(0,0.5)">RAISED BAR 4'0" H</text>
 <text class="door" font-size="1.6" text-anchor="middle" transform="translate(136.75,41.27) rotate(-359.8)">2'10"</text>
 <text class="door" font-size="1.6" text-anchor="middle" transform="translate(229.78,123.04) rotate(-89.8)">3'6"</text>
 <text class="door" font-size="1.6" text-anchor="middle" transform="translate(175.68,50.73) rotate(0.2)">3'0"</text>
 <text class="door" font-size="1.6" text-anchor="middle" transform="translate(93.35,92.97) rotate(-89.8)">2'5"</text>
 <text class="door" font-size="1.6" text-anchor="middle" transform="translate(87.07,90.74) rotate(-41.7)">2'7"</text>
 <text class="door" font-size="1.6" text-anchor="middle" transform="translate(131.12,92.48) rotate(-89.8)">2'10"</text>
-<text class="door" font-size="1.6" text-anchor="middle" transform="translate(156.30,134.28) rotate(-359.8)">2'11"</text>
 <text class="door" font-size="1.6" text-anchor="middle" transform="translate(121.59,100.31) rotate(-359.8)">2'1"</text>
-<text class="wint" font-size="1.6" text-anchor="middle" transform="translate(207.98,131.31) rotate(-359.8)">W 7'11"</text>
+<text class="door" font-size="1.6" text-anchor="middle" transform="translate(156.30,134.28) rotate(0.2)">2'11"</text>
 <text class="wint" font-size="1.6" text-anchor="middle" transform="translate(205.69,53.99) rotate(0.2)">W 2'0"</text>
 <text class="wint" font-size="1.6" text-anchor="middle" transform="translate(85.57,41.12) rotate(-359.8)">W 5'0"</text>
 <text class="wint" font-size="1.6" text-anchor="middle" transform="translate(245.43,122.45) rotate(-89.8)">W 1'5"</text>
 <text class="wint" font-size="1.6" text-anchor="middle" transform="translate(64.69,133.76) rotate(-359.8)">GD 6'1"</text>
-<text class="wint" font-size="1.6" text-anchor="middle" transform="translate(170.66,131.18) rotate(-359.8)">W 3'1"</text>
-<text class="wint" font-size="1.6" text-anchor="middle" transform="translate(145.07,131.09) rotate(-359.8)">W 1'9"</text>
-<line class="xd" x1="230.02" y1="138.44" x2="189.31" y2="138.29"/>
-<line class="xd" x1="230.72" y1="139.14" x2="229.32" y2="137.73"/>
-<line class="xd" x1="190.00" y1="139.00" x2="188.61" y2="137.59"/>
-<text class="xdt" font-size="1.7" transform="translate(209.66,140.34) rotate(-359.8)" text-anchor="middle">8'7&quot;</text>
+<text class="wint" font-size="1.6" text-anchor="middle" transform="translate(140.13,131.07) rotate(0.2)">W 3'10"</text>
+<text class="wint" font-size="1.6" text-anchor="middle" transform="translate(196.70,131.27) rotate(0.2)">W 14'0"</text>
 <line class="xd" x1="101.86" y1="100.16" x2="101.76" y2="127.89"/>
 <line class="xd" x1="102.56" y1="99.46" x2="101.16" y2="100.85"/>
 <line class="xd" x1="102.46" y1="127.19" x2="101.06" y2="128.59"/>
@@ -151,10 +143,6 @@
 <line class="xd" x1="234.01" y1="70.85" x2="235.41" y2="69.45"/>
 <line class="xd" x1="234.08" y1="51.09" x2="235.48" y2="49.69"/>
 <text class="xdt" font-size="1.7" transform="translate(236.72,60.28) rotate(-89.8)" text-anchor="middle">4'2&quot;</text>
-<line class="xd" x1="117.00" y1="84.04" x2="117.05" y2="70.13"/>
-<line class="xd" x1="116.30" y1="84.74" x2="117.71" y2="83.34"/>
-<line class="xd" x1="116.35" y1="70.83" x2="117.76" y2="69.43"/>
-<text class="xdt" font-size="1.7" transform="translate(116.33,77.08) rotate(-89.8)" text-anchor="middle">2'11&quot;</text>
 <line class="xd" x1="97.65" y1="136.48" x2="97.78" y2="100.14"/>
 <line class="xd" x1="96.94" y1="137.18" x2="98.35" y2="135.78"/>
 <line class="xd" x1="97.07" y1="100.84" x2="98.48" y2="99.44"/>
@@ -163,22 +151,10 @@
 <line class="xd" x1="155.80" y1="44.96" x2="157.19" y2="46.37"/>
 <line class="xd" x1="229.65" y1="45.22" x2="231.04" y2="46.63"/>
 <text class="xdt" font-size="1.7" transform="translate(193.42,45.10) rotate(0.2)" text-anchor="middle">15'6&quot;</text>
-<line class="xd" x1="111.24" y1="70.11" x2="111.34" y2="40.63"/>
-<line class="xd" x1="110.53" y1="70.81" x2="111.94" y2="69.41"/>
-<line class="xd" x1="110.64" y1="41.33" x2="112.04" y2="39.93"/>
-<text class="xdt" font-size="1.7" transform="translate(110.59,55.37) rotate(-89.8)" text-anchor="middle">6'2&quot;</text>
 <line class="xd" x1="34.98" y1="136.26" x2="35.33" y2="37.24"/>
 <line class="xd" x1="34.28" y1="136.96" x2="35.68" y2="135.56"/>
 <line class="xd" x1="34.63" y1="37.94" x2="36.03" y2="36.54"/>
 <text class="xdt" font-size="1.7" transform="translate(34.45,86.75) rotate(-89.8)" text-anchor="middle">20'10&quot;</text>
-<line class="xd" x1="109.37" y1="37.50" x2="109.21" y2="84.01"/>
-<line class="xd" x1="110.07" y1="36.80" x2="108.67" y2="38.20"/>
-<line class="xd" x1="109.91" y1="83.32" x2="108.50" y2="84.71"/>
-<text class="xdt" font-size="1.7" transform="translate(111.26,60.76) rotate(-89.8)" text-anchor="middle">9'9&quot;</text>
-<line class="xd" x1="189.28" y1="144.50" x2="177.92" y2="144.46"/>
-<line class="xd" x1="189.98" y1="145.21" x2="188.59" y2="143.80"/>
-<line class="xd" x1="178.61" y1="145.17" x2="177.22" y2="143.76"/>
-<text class="xdt" font-size="1.7" transform="translate(183.59,146.46) rotate(-359.8)" text-anchor="middle">2'5&quot;</text>
 <line class="xd" x1="130.98" y1="132.44" x2="106.20" y2="132.36"/>
 <line class="xd" x1="131.68" y1="133.15" x2="130.29" y2="131.74"/>
 <line class="xd" x1="106.89" y1="133.06" x2="105.50" y2="131.65"/>
@@ -191,10 +167,6 @@
 <line class="xd" x1="105.63" y1="33.74" x2="104.24" y2="32.33"/>
 <line class="xd" x1="40.49" y1="33.51" x2="39.10" y2="32.10"/>
 <text class="xdt" font-size="1.7" transform="translate(72.37,32.22) rotate(-359.8)" text-anchor="middle">13'8&quot;</text>
-<line class="xd" x1="104.77" y1="79.63" x2="121.47" y2="79.68"/>
-<line class="xd" x1="104.07" y1="78.92" x2="105.47" y2="80.33"/>
-<line class="xd" x1="120.77" y1="78.98" x2="122.17" y2="80.39"/>
-<text class="xdt" font-size="1.7" transform="translate(113.12,78.95) rotate(0.2)" text-anchor="middle">3'6&quot;</text>
 <line class="xd" x1="93.31" y1="104.58" x2="106.29" y2="104.62"/>
 <line class="xd" x1="92.61" y1="103.87" x2="94.01" y2="105.28"/>
 <line class="xd" x1="105.59" y1="103.92" x2="106.99" y2="105.32"/>
@@ -207,30 +179,100 @@
 <line class="xd" x1="93.88" y1="141.62" x2="92.48" y2="140.21"/>
 <line class="xd" x1="40.11" y1="141.43" x2="38.72" y2="140.02"/>
 <text class="xdt" font-size="1.7" transform="translate(66.29,142.80) rotate(-359.8)" text-anchor="middle">11'3&quot;</text>
-<line class="xd" x1="177.94" y1="138.25" x2="130.96" y2="138.09"/>
-<line class="xd" x1="178.64" y1="138.96" x2="177.24" y2="137.55"/>
-<line class="xd" x1="131.66" y1="138.79" x2="130.27" y2="137.39"/>
-<text class="xdt" font-size="1.7" transform="translate(154.44,140.15) rotate(-359.8)" text-anchor="middle">9'10&quot;</text>
-<text x="176.83" y="91.46" font-size="2.7" class="hd" text-anchor="middle">KITCHEN / LIVING ROOM</text>
-<text x="176.83" y="94.56" font-size="2.3" text-anchor="middle">20'5" × 17'0"</text>
-<text x="176.83" y="97.56" font-size="2.1" fill="#555" text-anchor="middle">M1 · 381 sq ft</text>
-<text x="69.44" y="82.30" font-size="2.7" class="hd" text-anchor="middle">BEDROOM</text>
-<text x="69.44" y="85.40" font-size="2.3" text-anchor="middle">10'9" × 20'3"</text>
-<text x="69.44" y="88.40" font-size="2.1" fill="#555" text-anchor="middle">M2 · 239 sq ft</text>
-<circle cx="118.65" cy="114.08" r="2.3" fill="#fff" stroke="#1a1a1a" stroke-width="0.25"/>
-<text x="118.65" y="114.88" font-size="1.9" text-anchor="middle" class="hd">M3</text>
-<circle cx="112.24" cy="92.11" r="2.3" fill="#fff" stroke="#1a1a1a" stroke-width="0.25"/>
-<text x="112.24" y="92.91" font-size="1.9" text-anchor="middle" class="hd">M4</text>
-<circle cx="239.40" cy="101.14" r="2.3" fill="#fff" stroke="#1a1a1a" stroke-width="0.25"/>
-<text x="239.40" y="101.94" font-size="1.9" text-anchor="middle" class="hd">M5</text>
+<line class="xd" x1="130.96" y1="138.09" x2="230.02" y2="138.44"/>
+<line class="xd" x1="130.27" y1="137.39" x2="131.66" y2="138.79"/>
+<line class="xd" x1="229.32" y1="137.73" x2="230.72" y2="139.14"/>
+<text class="xdt" font-size="1.7" transform="translate(180.49,140.24) rotate(0.2)" text-anchor="middle">20'10&quot;</text>
+<line class="xd" x1="104.92" y1="33.03" x2="115.78" y2="33.03"/>
+<line class="xd" x1="104.22" y1="32.33" x2="105.62" y2="33.73"/>
+<line class="xd" x1="115.08" y1="32.33" x2="116.48" y2="33.73"/>
+<text class="xdt" font-size="1.7" transform="translate(110.35,32.33) rotate(-0.0)" text-anchor="middle">2'3&quot;</text>
+<line class="dim" x1="132.31" y1="108.79" x2="228.79" y2="108.79"/>
+<line class="dim" x1="131.21" y1="107.69" x2="133.41" y2="109.89"/>
+<line class="dim" x1="227.69" y1="107.69" x2="229.89" y2="109.89"/>
+<text class="dimt" font-size="2.0" transform="translate(209.49,108.09) rotate(0.0)" text-anchor="middle">20'3&quot;</text>
+<line class="dim" x1="116.94" y1="60.35" x2="229.01" y2="60.35"/>
+<line class="dim" x1="115.84" y1="59.25" x2="118.04" y2="61.45"/>
+<line class="dim" x1="227.91" y1="59.25" x2="230.11" y2="61.45"/>
+<text class="dimt" font-size="2.0" transform="translate(206.60,59.65) rotate(0.0)" text-anchor="middle">23'6&quot;</text>
+<line class="dim" x1="193.22" y1="132.74" x2="193.22" y2="51.62"/>
+<line class="dim" x1="192.12" y1="133.84" x2="194.32" y2="131.64"/>
+<line class="dim" x1="192.12" y1="52.72" x2="194.32" y2="50.52"/>
+<text class="dimt" font-size="2.0" transform="translate(193.92,67.85) rotate(-270.0)" text-anchor="middle">17'0&quot;</text>
+<line class="dim" x1="143.81" y1="132.48" x2="143.81" y2="42.04"/>
+<line class="dim" x1="142.71" y1="133.58" x2="144.91" y2="131.38"/>
+<line class="dim" x1="142.71" y1="43.14" x2="144.91" y2="40.94"/>
+<text class="dimt" font-size="2.0" transform="translate(144.51,114.39) rotate(-270.0)" text-anchor="middle">19'0&quot;</text>
+<line class="dim" x1="40.86" y1="60.88" x2="103.51" y2="60.88"/>
+<line class="dim" x1="39.76" y1="59.78" x2="41.96" y2="61.98"/>
+<line class="dim" x1="102.41" y1="59.78" x2="104.61" y2="61.98"/>
+<text class="dimt" font-size="2.0" transform="translate(90.98,60.18) rotate(0.0)" text-anchor="middle">13'2&quot;</text>
+<line class="dim" x1="40.68" y1="114.98" x2="91.95" y2="114.98"/>
+<line class="dim" x1="39.58" y1="113.88" x2="41.78" y2="116.08"/>
+<line class="dim" x1="90.85" y1="113.88" x2="93.05" y2="116.08"/>
+<text class="dimt" font-size="2.0" transform="translate(50.93,114.28) rotate(0.0)" text-anchor="middle">10'9&quot;</text>
+<line class="dim" x1="61.17" y1="135.18" x2="61.17" y2="38.65"/>
+<line class="dim" x1="60.07" y1="136.28" x2="62.27" y2="134.08"/>
+<line class="dim" x1="60.07" y1="39.75" x2="62.27" y2="37.55"/>
+<text class="dimt" font-size="2.0" transform="translate(61.87,115.87) rotate(-270.0)" text-anchor="middle">20'3&quot;</text>
+<line class="dim" x1="107.46" y1="114.13" x2="129.67" y2="114.13"/>
+<line class="dim" x1="106.66" y1="113.33" x2="108.26" y2="114.93"/>
+<line class="dim" x1="128.87" y1="113.33" x2="130.47" y2="114.93"/>
+<text class="dimt" font-size="1.7" transform="translate(111.90,113.43) rotate(0.0)" text-anchor="middle">4'8&quot;</text>
+<line class="dim" x1="118.79" y1="126.74" x2="118.79" y2="100.57"/>
+<line class="dim" x1="117.99" y1="127.54" x2="119.59" y2="125.94"/>
+<line class="dim" x1="117.99" y1="101.37" x2="119.59" y2="99.77"/>
+<text class="dimt" font-size="1.7" transform="translate(119.49,121.51) rotate(-270.0)" text-anchor="middle">5'6&quot;</text>
+<line class="dim" x1="94.58" y1="92.05" x2="129.77" y2="92.05"/>
+<line class="dim" x1="93.78" y1="91.25" x2="95.38" y2="92.85"/>
+<line class="dim" x1="128.97" y1="91.25" x2="130.57" y2="92.85"/>
+<text class="dimt" font-size="1.7" transform="translate(101.62,91.35) rotate(0.0)" text-anchor="middle">7'5&quot;</text>
+<line class="dim" x1="112.21" y1="99.01" x2="112.21" y2="85.26"/>
+<line class="dim" x1="111.41" y1="99.81" x2="113.01" y2="98.21"/>
+<line class="dim" x1="111.41" y1="86.06" x2="113.01" y2="84.46"/>
+<text class="dimt" font-size="1.7" transform="translate(112.91,88.01) rotate(-270.0)" text-anchor="middle">2'11&quot;</text>
+<line class="dim" x1="230.68" y1="101.09" x2="247.30" y2="101.09"/>
+<line class="dim" x1="229.88" y1="100.29" x2="231.48" y2="101.89"/>
+<line class="dim" x1="246.50" y1="100.29" x2="248.10" y2="101.89"/>
+<text class="dimt" font-size="1.7" transform="translate(234.01,100.39) rotate(0.0)" text-anchor="middle">3'6&quot;</text>
+<line class="dim" x1="239.38" y1="130.89" x2="239.38" y2="71.45"/>
+<line class="dim" x1="238.58" y1="131.69" x2="240.18" y2="130.09"/>
+<line class="dim" x1="238.58" y1="72.25" x2="240.18" y2="70.65"/>
+<text class="dimt" font-size="1.7" transform="translate(240.08,119.00) rotate(-270.0)" text-anchor="middle">12'6&quot;</text>
+<line class="dim" x1="106.06" y1="53.98" x2="114.44" y2="53.98"/>
+<line class="dim" x1="105.26" y1="53.18" x2="106.86" y2="54.78"/>
+<line class="dim" x1="113.64" y1="53.18" x2="115.24" y2="54.78"/>
+<text class="dimt" font-size="1.7" transform="translate(107.73,53.28) rotate(0.0)" text-anchor="middle">1'9&quot;</text>
+<line class="dim" x1="106.01" y1="76.83" x2="120.21" y2="76.83"/>
+<line class="dim" x1="105.21" y1="76.03" x2="106.81" y2="77.63"/>
+<line class="dim" x1="119.41" y1="76.03" x2="121.01" y2="77.63"/>
+<text class="dimt" font-size="1.7" transform="translate(108.85,76.13) rotate(0.0)" text-anchor="middle">3'0&quot;</text>
+<line class="dim" x1="110.37" y1="82.86" x2="110.37" y2="38.73"/>
+<line class="dim" x1="109.57" y1="83.66" x2="111.17" y2="82.06"/>
+<line class="dim" x1="109.57" y1="39.53" x2="111.17" y2="37.93"/>
+<text class="dimt" font-size="1.7" transform="translate(111.07,47.56) rotate(-270.0)" text-anchor="middle">9'3&quot;</text>
+<text x="173.01" y="91.34" font-size="2.7" class="hd" text-anchor="middle">KITCHEN / LIVING ROOM</text>
+<text x="173.01" y="94.44" font-size="2.3" text-anchor="middle">23'6" × 19'0"</text>
+<text x="173.01" y="97.44" font-size="2.1" fill="#555" text-anchor="middle">M1 · 381 sq ft</text>
+<text x="72.18" y="81.35" font-size="2.7" class="hd" text-anchor="middle">BEDROOM</text>
+<text x="72.18" y="84.45" font-size="2.3" text-anchor="middle">13'2" × 20'3"</text>
+<text x="72.18" y="87.45" font-size="2.1" fill="#555" text-anchor="middle">M2 · 239 sq ft</text>
+<circle cx="121.97" cy="110.37" r="2.3" fill="#fff" stroke="#1a1a1a" stroke-width="0.25"/>
+<text x="121.97" y="111.17" font-size="1.9" text-anchor="middle" class="hd">M3</text>
+<circle cx="116.02" cy="95.37" r="2.3" fill="#fff" stroke="#1a1a1a" stroke-width="0.25"/>
+<text x="116.02" y="96.17" font-size="1.9" text-anchor="middle" class="hd">M4</text>
+<circle cx="242.52" cy="97.00" r="2.3" fill="#fff" stroke="#1a1a1a" stroke-width="0.25"/>
+<text x="242.52" y="97.80" font-size="1.9" text-anchor="middle" class="hd">M5</text>
+<circle cx="113.69" cy="73.19" r="2.3" fill="#fff" stroke="#1a1a1a" stroke-width="0.25"/>
+<text x="113.69" y="73.99" font-size="1.9" text-anchor="middle" class="hd">M6</text>
 <line class="ext" x1="38.18" y1="26.00" x2="250.01" y2="26.00"/>
 <line class="ext" x1="37.08" y1="24.90" x2="39.28" y2="27.10"/>
 <line class="ext" x1="248.91" y1="24.90" x2="251.11" y2="27.10"/>
 <text class="extt" font-size="2.4" transform="translate(144.09,25.30) rotate(0.0)" text-anchor="middle">44'6&quot; overall</text>
-<line class="ext" x1="28.18" y1="141.31" x2="28.18" y2="36.00"/>
-<line class="ext" x1="27.08" y1="142.41" x2="29.28" y2="140.21"/>
+<line class="ext" x1="28.18" y1="137.72" x2="28.18" y2="36.00"/>
+<line class="ext" x1="27.08" y1="138.82" x2="29.28" y2="136.62"/>
 <line class="ext" x1="27.08" y1="37.10" x2="29.28" y2="34.90"/>
-<text class="extt" font-size="2.4" transform="translate(25.68,88.65) rotate(-270.0)" text-anchor="middle">22'1&quot; overall</text>
+<text class="extt" font-size="2.4" transform="translate(25.68,86.86) rotate(-270.0)" text-anchor="middle">21'4&quot; overall</text>
 <text x="12" y="153.45213840094152" font-size="2.6" class="hd">ROOM SCHEDULE</text>
 <text x="12" y="157.95213840094152" font-size="2" class="hd" fill="#555">#</text>
 <text x="21" y="157.95213840094152" font-size="2" class="hd" fill="#555">ROOM</text>
@@ -240,12 +282,12 @@
 <line class="grid" x1="12" y1="159.05213840094152" x2="128" y2="159.05213840094152"/>
 <text x="12" y="162.45" font-size="2.1">M1</text>
 <text x="21" y="162.45" font-size="2.1">Kitchen / Living Room</text>
-<text x="64" y="162.45" font-size="2.1">20'5&quot; × 17'0&quot;</text>
+<text x="64" y="162.45" font-size="2.1">23'6&quot; × 19'0&quot;</text>
 <text x="90" y="162.45" font-size="2.1">381</text>
 <text x="110" y="162.45" font-size="2.1">8'4&quot;</text>
 <text x="12" y="166.05" font-size="2.1">M2</text>
 <text x="21" y="166.05" font-size="2.1">Bedroom</text>
-<text x="64" y="166.05" font-size="2.1">10'9&quot; × 20'3&quot;</text>
+<text x="64" y="166.05" font-size="2.1">13'2&quot; × 20'3&quot;</text>
 <text x="90" y="166.05" font-size="2.1">239</text>
 <text x="110" y="166.05" font-size="2.1">8'2&quot;–9'8&quot; (sloped)</text>
 <text x="12" y="169.65" font-size="2.1">M3</text>
@@ -263,28 +305,33 @@
 <text x="64" y="176.85" font-size="2.1">3'6&quot; × 12'6&quot;</text>
 <text x="90" y="176.85" font-size="2.1">44</text>
 <text x="110" y="176.85" font-size="2.1">—</text>
-<line class="grid" x1="12" y1="178.05" x2="128" y2="178.05"/>
-<text x="21" y="181.05" font-size="2.1" class="hd">Level total, inside walls</text><text x="90" y="181.05" font-size="2.1" class="hd">711</text>
-<text x="21" y="184.65" font-size="2.1">Level total, including walls</text><text x="90" y="184.65" font-size="2.1">815</text>
+<text x="12" y="180.45" font-size="2.1">M6</text>
+<text x="21" y="180.45" font-size="2.1">Closet (not scanned)</text>
+<text x="64" y="180.45" font-size="2.1">3'0&quot; × 9'3&quot;</text>
+<text x="90" y="180.45" font-size="2.1">≈19</text>
+<text x="110" y="180.45" font-size="2.1">—</text>
+<line class="grid" x1="12" y1="181.65" x2="128" y2="181.65"/>
+<text x="21" y="184.65" font-size="2.1" class="hd">Level total, inside walls</text><text x="90" y="184.65" font-size="2.1" class="hd">711</text>
+<text x="21" y="188.25" font-size="2.1">Level total, including walls</text><text x="90" y="188.25" font-size="2.1">815</text>
 <text x="140" y="153.45" font-size="2.3" class="hd" fill="#1a1a1a">ALL LEVELS: 1,505 sq ft inside walls · 1,748 sq ft including walls</text>
-<text x="140" y="156.95" font-size="2.0" class="" fill="#444">(stairs counted on each level; Matterport estimates, not an ANSI Z765 / appraisal measurement)</text>
-<text x="140" y="160.45" font-size="2.0" class="" fill="#444"></text>
-<text x="140" y="163.95" font-size="2.0" class="" fill="#444">Scale 3/16&quot; = 1'-0&quot; (1:64) when printed on Letter landscape at 100%.</text>
-<text x="140" y="167.45" font-size="2.0" class="" fill="#444">Walls and doorways: Matterport's room-boundary model (centerline + thickness).</text>
-<text x="140" y="170.95" font-size="2.0" class="" fill="#444">Blue double line: window (W) or glass door (GD), width in blue. Detected from</text>
-<text x="140" y="174.45" font-size="2.0" class="" fill="#444">the 3D scan and checked against the panoramas; sill heights not shown.</text>
-<text x="140" y="177.95" font-size="2.0" class="" fill="#444">Gray: kitchen counters and raised bar (detected from the 3D scan), with height.</text>
-<text x="140" y="181.45" font-size="2.0" class="" fill="#444">Red: Matterport room width/depth measurements. Doorway widths are in gray.</text>
-<text x="140" y="184.95" font-size="2.0" class="" fill="#444">Gray outside the walls: exterior wall runs, measured along the wall centerline.</text>
-<text x="140" y="188.45" font-size="2.0" class="" fill="#444">Door swings are not in the data. Accuracy ~1%: verify on site.</text>
-<text x="140" y="191.95" font-size="2.0" class="" fill="#444">Source: https://my.matterport.com/show/?m=Tts31VHxfr8 · listings/tools/matterport</text>
-<rect x="140.00" y="197.45" width="23.81" height="1.4" fill="#222" stroke="#222" stroke-width="0.2"/>
-<rect x="163.81" y="197.45" width="23.81" height="1.4" fill="#fff" stroke="#222" stroke-width="0.2"/>
-<rect x="187.62" y="197.45" width="23.81" height="1.4" fill="#222" stroke="#222" stroke-width="0.2"/>
-<rect x="211.44" y="197.45" width="23.81" height="1.4" fill="#fff" stroke="#222" stroke-width="0.2"/>
-<text x="140.00" y="201.85" font-size="2" text-anchor="middle">0'</text>
-<text x="163.81" y="201.85" font-size="2" text-anchor="middle">5'</text>
-<text x="187.62" y="201.85" font-size="2" text-anchor="middle">10'</text>
-<text x="211.44" y="201.85" font-size="2" text-anchor="middle">15'</text>
-<text x="235.25" y="201.85" font-size="2" text-anchor="middle">20'</text>
+<text x="140" y="156.75" font-size="1.95" class="" fill="#444">(Matterport's estimates; stairs on each level; not an ANSI Z765 / appraisal measurement)</text>
+<text x="140" y="160.05" font-size="1.95" class="" fill="#444">Scale 3/16&quot; = 1'-0&quot; (1:64) when printed on Letter landscape at 100%.</text>
+<text x="140" y="163.35" font-size="1.95" class="" fill="#444">Walls and doorways: Matterport's room-boundary model. Doorway widths in gray.</text>
+<text x="140" y="166.65" font-size="1.95" class="" fill="#444">Red: clear room dimensions, wall face to wall face (each leg of an L-shaped room).</text>
+<text x="140" y="169.95" font-size="1.95" class="" fill="#444">Blue: windows (W) and glass doors (GD), from the 3D scan, checked against the</text>
+<text x="140" y="173.25" font-size="1.95" class="" fill="#444">panoramas. Gray fill: kitchen counters / raised bar from the scan, with height.</text>
+<text x="140" y="176.55" font-size="1.95" class="" fill="#444">Gray outside the walls: exterior wall runs, along the wall centerline.</text>
+<text x="140" y="179.85" font-size="1.95" class="" fill="#444">No door swings or sill heights in the data. Accuracy ~1%: verify on site.</text>
+<text x="140" y="183.15" font-size="1.95" class="" fill="#444">Deck-side glass wall: one continuous run (Matterport's model has a bump there).</text>
+<text x="140" y="186.45" font-size="1.95" class="" fill="#444">Closet M6 not scanned (mirror doors closed); its back wall is assumed.</text>
+<text x="140" y="189.75" font-size="1.95" class="" fill="#444">Source: https://my.matterport.com/show/?m=Tts31VHxfr8 · listings/tools/matterport</text>
+<rect x="140.00" y="194.55" width="23.81" height="1.4" fill="#222" stroke="#222" stroke-width="0.2"/>
+<rect x="163.81" y="194.55" width="23.81" height="1.4" fill="#fff" stroke="#222" stroke-width="0.2"/>
+<rect x="187.62" y="194.55" width="23.81" height="1.4" fill="#222" stroke="#222" stroke-width="0.2"/>
+<rect x="211.44" y="194.55" width="23.81" height="1.4" fill="#fff" stroke="#222" stroke-width="0.2"/>
+<text x="140.00" y="198.95" font-size="2" text-anchor="middle">0'</text>
+<text x="163.81" y="198.95" font-size="2" text-anchor="middle">5'</text>
+<text x="187.62" y="198.95" font-size="2" text-anchor="middle">10'</text>
+<text x="211.44" y="198.95" font-size="2" text-anchor="middle">15'</text>
+<text x="235.25" y="198.95" font-size="2" text-anchor="middle">20'</text>
 </svg>

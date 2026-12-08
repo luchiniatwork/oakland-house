@@ -42,16 +42,6 @@
   },
   {
    "level": "Floor 2",
-   "edge": "h2ihbdfmphi13eg9sc9zzs4zc",
-   "kind": "window",
-   "from": 0.2,
-   "to": 2.625,
-   "sill": 1.26,
-   "head": 2.31,
-   "source": "detected"
-  },
-  {
-   "level": "Floor 2",
    "edge": "rr5qgkcu76u1yu1p3n28u0ghb",
    "kind": "window",
    "from": 0.475,
@@ -72,23 +62,36 @@
   },
   {
    "level": "Floor 2",
-   "edge": "x1wibb1aan5qypmcex54r4hpb",
+   "edge": "deck-glass-wall",
    "kind": "window",
    "from": 0.0,
-   "to": 0.935,
-   "sill": 0.06,
-   "head": 2.56,
-   "source": "detected"
+   "to": 1.17,
+   "sill": null,
+   "head": null,
+   "source": "override",
+   "note": "Continuous glass from the bathroom corner to the stair, except the deck door (Matterport doorway)."
   },
   {
    "level": "Floor 2",
-   "edge": "x1wibb1aan5qypmcex54r4hpb",
+   "edge": "deck-glass-wall",
    "kind": "window",
-   "from": 1.836,
-   "to": 2.375,
-   "sill": 1.41,
-   "head": 2.26,
-   "source": "detected"
+   "from": 2.071,
+   "to": 6.34,
+   "sill": null,
+   "head": null,
+   "source": "override",
+   "note": "Continuous glass from the bathroom corner to the stair, except the deck door (Matterport doorway)."
+  },
+  {
+   "level": "Floor 2",
+   "edge": "dyzgfu33wxp6udz5ht85za7nb",
+   "kind": "mirror doors",
+   "from": 0.38,
+   "to": 2.73,
+   "sill": null,
+   "head": null,
+   "source": "override",
+   "note": "Two mirrored sliding panels (panos 34-36); extent from the wall's scan elevation."
   },
   {
    "level": "Floor 2",
@@ -132,24 +135,24 @@
    "poly": [
     [
      3.681,
-     0.491
+     0.48
     ],
     [
      3.081,
-     0.491
+     0.48
     ],
     [
      3.081,
-     -1.234
+     -1.245
     ],
     [
      3.681,
-     -1.234
+     -1.245
     ]
    ],
    "labelAt": [
     3.381,
-    -0.371
+    -0.383
    ],
    "labelAngle": 90.0
   },
@@ -160,24 +163,24 @@
    "poly": [
     [
      5.706,
-     0.366
+     0.38
     ],
     [
      5.106,
-     0.391
+     0.38
     ],
     [
      5.106,
-     -2.159
+     -2.145
     ],
     [
      5.706,
-     -2.159
+     -2.145
     ]
    ],
    "labelAt": [
     5.406,
-    -0.896
+    -0.883
    ],
    "labelAngle": 90.0
   },
@@ -187,41 +190,41 @@
    "height": 1.22,
    "poly": [
     [
-     6.156,
-     -2.334
-    ],
-    [
-     6.156,
-     -2.159
-    ],
-    [
-     5.981,
-     -2.159
-    ],
-    [
-     5.981,
-     -0.134
+     5.706,
+     -0.145
     ],
     [
      5.706,
-     -0.134
-    ],
-    [
-     5.706,
-     -2.159
+     -2.145
     ],
     [
      4.781,
-     -2.159
+     -2.145
     ],
     [
      4.781,
-     -2.334
+     -2.345
+    ],
+    [
+     6.131,
+     -2.345
+    ],
+    [
+     6.131,
+     -2.145
+    ],
+    [
+     5.981,
+     -2.145
+    ],
+    [
+     5.981,
+     -0.145
     ]
    ],
    "labelAt": [
     5.843,
-    -1.234
+    -1.245
    ],
    "labelAngle": 90.0
   }

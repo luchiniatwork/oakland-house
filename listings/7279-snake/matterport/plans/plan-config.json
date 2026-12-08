@@ -5,7 +5,55 @@
     { "floor": "Floor 2", "title": "MAIN LEVEL", "roomPrefix": "M" },
     { "floor": "Floor 1", "title": "LOWER LEVEL", "roomPrefix": "L" }
   ],
+  "walls": [
+    {
+      "replace": [
+        "x1wibb1aan5qypmcex54r4hpb",
+        "tb1ch61fp862esryzn4i3swca",
+        "ifdd6hbte3q4wzc5f189w6pia",
+        "45cxg2u76447c18tpfpiwgp3b",
+        "h2ihbdfmphi13eg9sc9zzs4zc"
+      ],
+      "id": "deck-glass-wall",
+      "note": "Living room, deck side: one straight run of windows end to end. Matterport's model puts a 0.73 x 0.40 m bump ('pillar') in it that isn't there."
+    },
+    {
+      "add": [[2.292, 0.756], [2.987, 0.756], [2.987, 0.554]],
+      "id": "closet-back",
+      "floor": "Floor 2",
+      "thickness": 0.16,
+      "note": "Back wall of the main-bedroom closet. Never scanned (doors closed): assumed in line with the bedroom's back wall."
+    }
+  ],
+  "spaces": [
+    {
+      "floor": "Floor 2",
+      "name": "Closet",
+      "edges": [
+        "dyzgfu33wxp6udz5ht85za7nb",
+        "w8kk7iaefhqrxnyudfhx5hbsd",
+        "n4rh8ittyxz8nfa55fsrscf7d",
+        "1pryt7y5r128b76g6anntufpb",
+        "inw1fw69t5zi973ub8tkw4bbb",
+        "closet-back-1",
+        "closet-back-2"
+      ],
+      "note": "Main-bedroom closet behind mirrored sliding doors (panos 34-36). Matterport has no room here: the mirrors make the scanner see a reflected room."
+    }
+  ],
   "openings": [
+    {
+      "edge": "deck-glass-wall",
+      "kind": "window",
+      "note": "Continuous glass from the bathroom corner to the stair, except the deck door (Matterport doorway)."
+    },
+    {
+      "edge": "dyzgfu33wxp6udz5ht85za7nb",
+      "kind": "mirror doors",
+      "from": 0.38,
+      "to": 2.73,
+      "note": "Two mirrored sliding panels (panos 34-36); extent from the wall's scan elevation."
+    },
     {
       "edge": "p3mwefdrbkkibc9s938y1f2wb",
       "kind": "door",
@@ -27,5 +75,9 @@
       "to": 3.52,
       "note": "Narrow window at the stair, off the living room (pano 24). Textured flat on the wall plane, so not detectable."
     }
+  ],
+  "sheetNotes": [
+    "Deck-side glass wall: one continuous run (Matterport's model has a bump there).",
+    "Closet M6 not scanned (mirror doors closed); its back wall is assumed."
   ]
 }

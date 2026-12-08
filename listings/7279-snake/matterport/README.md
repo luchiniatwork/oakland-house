@@ -44,24 +44,42 @@ Made with [`listings/tools/matterport`](../../tools/matterport/README.md):
 listings/tools/matterport/matterport.sh Tts31VHxfr8 listings/7279-snake/matterport
 ```
 
-**Walls, doorways, room sizes** come from Matterport's room-boundary model
-(wall centerlines with thickness, doorways, room outlines and measurements).
+**Walls, doorways** come from Matterport's room-boundary model (wall
+centerlines with thickness, doorways, room outlines).
+
+**Room dimensions** (red): every room, wall face to wall face, one line per
+leg of an L-shaped room (main bedroom: 13'2" along the closet, 10'9" past it;
+kitchen/living: 23'6" through the galley, 20'3" past the bathroom). Where
+Matterport measured a room itself, the numbers match.
 
 **Windows and glass doors** are not in Matterport's data. They were detected
 from the textured 3D scan and checked against the panoramas:
 
 | Level | Room | Openings |
 |---|---|---|
-| Main | Kitchen / living | Window wall to the deck (7'11"); glass sidelights either side of the deck door (3'1", 1'9"); narrow window right of the front door (2'0"); back door at the end of the galley (2'10") |
-| Main | Bedroom M2 | Window (5'0"); French glass doors to the deck (6'1") |
+| Main | Kitchen / living | One continuous glass wall to the deck, corner to corner (3'10" + the 2'11" deck door + 14'0"); narrow window right of the front door (2'0"); back door at the end of the galley (2'10") |
+| Main | Bedroom M2 | Window (5'0"); French glass doors to the deck (6'1"); mirrored sliding closet doors (7'9") |
 | Main | Staircase M5 | Narrow window (1'5") |
 | Lower | Living room L1 | Two windows (3'10", 6'2") |
 | Lower | Bedrooms L2, L3 | One window each (5'4", 5'3") |
 
-Three of these were added by hand in `plans/plan-config.json`, because the scan
-textures them too poorly to detect: the narrow window by the front door, the
-stair window (both flat on the wall plane, like framed art), and the galley back
-door (Matterport doesn't mark it as a doorway; the scan saw only its glass panel).
+Hand corrections in `plans/plan-config.json`, each checked against the panoramas:
+
+- **Deck glass wall.** Matterport's wall model puts a 0.73 × 0.40 m bump in the
+  middle of the living room's deck-side glass, which reads as a pillar and splits
+  the glass in two. The wall is drawn straight and glazed end to end, keeping the
+  deck door.
+- **Main-bedroom closet (M6).** Matterport has no room here: with the mirrored
+  doors closed, the scanner saw a reflected room instead. The closet is drawn
+  from the walls around it, about 1'9" deep along the doors and 3'0" at the
+  hallway end, 9'3" long. Its back wall was never scanned and is assumed to be in
+  line with the bedroom's back wall. The area (≈19 sq ft) is an estimate and is
+  not in Matterport's totals.
+- **Three openings the scan textures too poorly to detect:** the narrow window by
+  the front door, the stair window (both flat on the wall plane, like framed
+  art), and the galley back door (Matterport doesn't mark it as a doorway; the
+  scan saw only its glass panel).
+
 Window widths include the frame (±10 cm).
 
 **Kitchen**: a galley with counters on both sides (3'2" and 3'1" high) and a
