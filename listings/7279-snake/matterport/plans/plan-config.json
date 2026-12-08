@@ -1,0 +1,31 @@
+{
+  "title": "7279 SNAKE RD, OAKLAND CA 94611",
+  "scanDate": "2026-11-11",
+  "levels": [
+    { "floor": "Floor 2", "title": "MAIN LEVEL", "roomPrefix": "M" },
+    { "floor": "Floor 1", "title": "LOWER LEVEL", "roomPrefix": "L" }
+  ],
+  "openings": [
+    {
+      "edge": "p3mwefdrbkkibc9s938y1f2wb",
+      "kind": "door",
+      "from": 0.83,
+      "to": 1.70,
+      "note": "Kitchen galley end wall: back door with a glass panel (pano 26). The detector saw only the glass panel and called it a window."
+    },
+    {
+      "edge": "3cgpq46yi8us1f5kir7w5m5kb",
+      "kind": "window",
+      "from": 2.85,
+      "to": 3.45,
+      "note": "Narrow window right of the front door (pano 24). Textured flat on the wall plane, so not detectable."
+    },
+    {
+      "edge": "q91kpp1m9zth0ccwgy24qgscc",
+      "kind": "window",
+      "from": 3.10,
+      "to": 3.52,
+      "note": "Narrow window at the stair, off the living room (pano 24). Textured flat on the wall plane, so not detectable."
+    }
+  ]
+}

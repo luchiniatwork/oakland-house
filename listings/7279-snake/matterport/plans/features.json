@@ -1,0 +1,229 @@
+{
+ "openings": [
+  {
+   "level": "Floor 1",
+   "edge": "nxwkqtz43q3sq3633hgzmnxib",
+   "kind": "window",
+   "from": 0.75,
+   "to": 2.35,
+   "sill": 1.24,
+   "head": 2.01,
+   "source": "detected"
+  },
+  {
+   "level": "Floor 1",
+   "edge": "1zfpae6fm1r4n2wtasnucyasb",
+   "kind": "window",
+   "from": 0.725,
+   "to": 1.9,
+   "sill": 1.36,
+   "head": 1.94,
+   "source": "detected"
+  },
+  {
+   "level": "Floor 1",
+   "edge": "1zfpae6fm1r4n2wtasnucyasb",
+   "kind": "window",
+   "from": 2.95,
+   "to": 4.825,
+   "sill": 0.89,
+   "head": 2.14,
+   "source": "detected"
+  },
+  {
+   "level": "Floor 1",
+   "edge": "986kiwbmeckq3kd315ywiz1nb",
+   "kind": "window",
+   "from": 0.425,
+   "to": 2.05,
+   "sill": 1.16,
+   "head": 2.09,
+   "source": "detected"
+  },
+  {
+   "level": "Floor 2",
+   "edge": "h2ihbdfmphi13eg9sc9zzs4zc",
+   "kind": "window",
+   "from": 0.2,
+   "to": 2.625,
+   "sill": 1.26,
+   "head": 2.31,
+   "source": "detected"
+  },
+  {
+   "level": "Floor 2",
+   "edge": "rr5qgkcu76u1yu1p3n28u0ghb",
+   "kind": "window",
+   "from": 0.475,
+   "to": 2.0,
+   "sill": 0.86,
+   "head": 2.11,
+   "source": "detected"
+  },
+  {
+   "level": "Floor 2",
+   "edge": "u1pgcszm3cb3fs6qgchqd13hc",
+   "kind": "glass door",
+   "from": 0.9,
+   "to": 2.75,
+   "sill": 0.24,
+   "head": 2.14,
+   "source": "detected"
+  },
+  {
+   "level": "Floor 2",
+   "edge": "x1wibb1aan5qypmcex54r4hpb",
+   "kind": "window",
+   "from": 0.0,
+   "to": 0.935,
+   "sill": 0.06,
+   "head": 2.56,
+   "source": "detected"
+  },
+  {
+   "level": "Floor 2",
+   "edge": "x1wibb1aan5qypmcex54r4hpb",
+   "kind": "window",
+   "from": 1.836,
+   "to": 2.375,
+   "sill": 1.41,
+   "head": 2.26,
+   "source": "detected"
+  },
+  {
+   "level": "Floor 2",
+   "edge": "p3mwefdrbkkibc9s938y1f2wb",
+   "kind": "door",
+   "from": 0.83,
+   "to": 1.7,
+   "sill": null,
+   "head": null,
+   "source": "override",
+   "note": "Kitchen galley end wall: back door with a glass panel (pano 26). The detector saw only the glass panel and called it a window."
+  },
+  {
+   "level": "Floor 2",
+   "edge": "3cgpq46yi8us1f5kir7w5m5kb",
+   "kind": "window",
+   "from": 2.85,
+   "to": 3.45,
+   "sill": null,
+   "head": null,
+   "source": "override",
+   "note": "Narrow window right of the front door (pano 24). Textured flat on the wall plane, so not detectable."
+  },
+  {
+   "level": "Floor 2",
+   "edge": "q91kpp1m9zth0ccwgy24qgscc",
+   "kind": "window",
+   "from": 3.1,
+   "to": 3.52,
+   "sill": null,
+   "head": null,
+   "source": "override",
+   "note": "Narrow window at the stair, off the living room (pano 24). Textured flat on the wall plane, so not detectable."
+  }
+ ],
+ "counters": [
+  {
+   "level": "Floor 2",
+   "kind": "counter",
+   "height": 0.97,
+   "poly": [
+    [
+     3.681,
+     0.491
+    ],
+    [
+     3.081,
+     0.491
+    ],
+    [
+     3.081,
+     -1.234
+    ],
+    [
+     3.681,
+     -1.234
+    ]
+   ],
+   "labelAt": [
+    3.381,
+    -0.371
+   ],
+   "labelAngle": 90.0
+  },
+  {
+   "level": "Floor 2",
+   "kind": "counter",
+   "height": 0.93,
+   "poly": [
+    [
+     5.706,
+     0.366
+    ],
+    [
+     5.106,
+     0.391
+    ],
+    [
+     5.106,
+     -2.159
+    ],
+    [
+     5.706,
+     -2.159
+    ]
+   ],
+   "labelAt": [
+    5.406,
+    -0.896
+   ],
+   "labelAngle": 90.0
+  },
+  {
+   "level": "Floor 2",
+   "kind": "raised bar",
+   "height": 1.22,
+   "poly": [
+    [
+     6.156,
+     -2.334
+    ],
+    [
+     6.156,
+     -2.159
+    ],
+    [
+     5.981,
+     -2.159
+    ],
+    [
+     5.981,
+     -0.134
+    ],
+    [
+     5.706,
+     -0.134
+    ],
+    [
+     5.706,
+     -2.159
+    ],
+    [
+     4.781,
+     -2.159
+    ],
+    [
+     4.781,
+     -2.334
+    ]
+   ],
+   "labelAt": [
+    5.843,
+    -1.234
+   ],
+   "labelAngle": 90.0
+  }
+ ]
+}

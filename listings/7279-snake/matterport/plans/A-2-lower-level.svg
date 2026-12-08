@@ -1,0 +1,321 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="279.4mm" height="215.9mm" viewBox="0 0 279.4 215.9">
+<style>text{font-family:DejaVu Sans, Helvetica, Arial, sans-serif;fill:#1a1a1a;stroke:#fff;stroke-width:0.7;stroke-linejoin:round;paint-order:stroke} .wall{fill:#1f1f1f;stroke:none} .jamb{stroke:#1f1f1f;stroke-width:0.25} .face{stroke:#1f1f1f;stroke-width:0.22} .glass{stroke:#2a6fb0;stroke-width:0.22} .wint{fill:#2a6fb0} .door{fill:#666} .counter{fill:#ececec;stroke:#6b6b6b;stroke-width:0.2} .bar{fill:#d4d4d4;stroke:#555;stroke-width:0.22} .ctext{fill:#555} .dim{stroke:#b3261e;stroke-width:0.18} .dimt{fill:#b3261e} .ext{stroke:#333;stroke-width:0.2} .extt{fill:#222} .xd{stroke:#777;stroke-width:0.15} .xdt{fill:#555} .grid{stroke:#999;stroke-width:0.15;fill:none} .hd{font-weight:bold}</style>
+<rect width="279.4" height="215.9" fill="#fff"/>
+<rect x="6" y="6" width="267.4" height="203.9" fill="none" stroke="#222" stroke-width="0.5"/>
+<text x="12" y="15" font-size="5" class="hd">7279 SNAKE RD, OAKLAND CA 94611 — LOWER LEVEL</text>
+<text x="12" y="20.5" font-size="2.6" fill="#555">Measured floor plan from the Matterport scan of 2026-11-11 · Matterport Floor 1 · sheet A-2 of A-2</text>
+<polygon class="wall" points="133.22,89.75 130.37,89.74 130.38,86.93 133.23,86.94"/>
+<polygon class="wall" points="119.31,89.70 87.25,89.59 87.26,86.78 119.32,86.89"/>
+<polygon class="wall" points="249.83,38.96 249.82,41.46 247.32,41.45 247.33,38.95"/>
+<polygon class="wall" points="249.78,54.14 249.50,133.39 247.00,133.38 247.28,54.13"/>
+<polygon class="wall" points="94.69,38.09 94.67,43.58 92.17,43.57 92.19,38.08"/>
+<polygon class="wall" points="94.98,40.59 29.73,40.36 29.74,37.86 94.99,38.09"/>
+<polygon class="wall" points="134.34,38.69 134.32,43.80 131.67,43.79 131.68,38.68"/>
+<polygon class="wall" points="92.48,41.07 134.25,41.22 134.24,43.72 92.47,43.57"/>
+<polygon class="wall" points="172.60,69.06 193.41,69.13 193.40,71.63 172.59,71.56"/>
+<polygon class="wall" points="95.23,58.55 95.18,71.60 92.06,71.59 92.10,58.54"/>
+<polygon class="wall" points="155.37,69.00 155.36,72.03 152.86,72.02 152.87,68.99"/>
+<polygon class="wall" points="155.31,87.02 155.30,89.67 152.80,89.66 152.81,87.01"/>
+<polygon class="wall" points="133.15,87.02 133.08,108.01 130.42,108.00 130.49,87.01"/>
+<polygon class="wall" points="94.91,61.37 87.50,61.34 87.51,58.84 94.92,58.87"/>
+<polygon class="wall" points="131.76,38.76 175.20,38.91 175.19,41.41 131.75,41.26"/>
+<polygon class="wall" points="229.12,38.89 249.83,38.96 249.82,41.46 229.11,41.39"/>
+<polygon class="wall" points="193.50,42.08 193.48,47.87 190.98,47.86 191.00,42.07"/>
+<polygon class="wall" points="193.44,61.65 193.40,71.63 190.90,71.62 190.94,61.64"/>
+<polygon class="wall" points="86.70,67.17 95.67,67.20 95.65,71.26 86.69,71.23"/>
+<polygon class="wall" points="231.54,62.74 228.74,62.73 228.74,60.23 231.55,60.24"/>
+<polygon class="wall" points="214.30,62.68 211.77,62.67 211.78,60.17 214.30,60.18"/>
+<polygon class="wall" points="33.49,37.87 33.41,61.15 30.91,61.14 30.99,37.86"/>
+<polygon class="wall" points="87.23,138.45 100.20,138.49 100.19,140.99 87.22,140.95"/>
+<polygon class="wall" points="125.20,138.58 132.89,138.61 132.88,141.11 125.19,141.08"/>
+<polygon class="wall" points="191.00,42.07 214.34,42.16 214.34,44.66 191.00,44.57"/>
+<polygon class="wall" points="134.93,71.40 129.92,71.38 129.94,67.32 134.94,67.34"/>
+<polygon class="wall" points="119.07,71.34 91.59,71.25 91.61,67.18 119.08,67.28"/>
+<polygon class="wall" points="214.36,38.83 214.34,44.66 211.84,44.65 211.86,38.83"/>
+<polygon class="wall" points="211.86,38.83 231.62,38.89 231.61,41.39 211.85,41.33"/>
+<polygon class="wall" points="229.37,62.26 229.38,57.96 230.95,57.96 230.93,62.27"/>
+<polygon class="wall" points="229.44,41.44 229.45,39.36 231.01,39.36 231.00,41.44"/>
+<polygon class="wall" points="231.60,130.83 231.56,141.45 229.06,141.44 229.10,130.82"/>
+<polygon class="wall" points="155.36,71.50 152.86,71.49 152.87,68.99 155.37,69.00"/>
+<polygon class="wall" points="141.62,71.45 131.65,71.42 131.66,68.92 141.63,68.95"/>
+<polygon class="wall" points="89.99,86.86 89.81,137.78 87.16,137.77 87.34,86.85"/>
+<polygon class="wall" points="230.94,60.71 230.68,132.86 229.12,132.85 229.37,60.70"/>
+<polygon class="wall" points="228.80,130.82 249.51,130.89 249.50,133.39 228.79,133.32"/>
+<polygon class="wall" points="211.74,71.69 211.78,60.17 214.28,60.18 214.24,71.70"/>
+<polygon class="wall" points="130.39,138.60 142.97,138.64 142.96,141.14 130.38,141.10"/>
+<polygon class="wall" points="161.33,138.71 177.74,138.76 177.73,141.26 161.32,141.21"/>
+<polygon class="wall" points="207.03,138.87 231.27,138.95 231.26,141.45 207.02,141.37"/>
+<polygon class="wall" points="175.20,38.91 175.09,71.57 172.59,71.56 172.70,38.91"/>
+<polygon class="wall" points="130.42,86.93 155.46,87.02 155.45,89.83 130.41,89.74"/>
+<polygon class="wall" points="214.24,71.70 190.90,71.62 190.91,69.12 214.25,69.20"/>
+<polygon class="wall" points="131.20,71.65 131.31,40.97 134.28,40.98 134.17,71.66"/>
+<polygon class="wall" points="32.16,58.64 31.89,137.50 29.39,137.49 29.66,58.64"/>
+<polygon class="wall" points="90.00,61.35 68.75,61.27 68.76,58.77 90.01,58.85"/>
+<polygon class="wall" points="54.43,61.22 29.66,61.14 29.66,58.64 54.44,58.72"/>
+<polygon class="wall" points="87.14,141.02 87.17,135.12 89.82,135.12 89.80,141.03"/>
+<polygon class="wall" points="155.31,87.17 155.23,108.01 152.73,108.00 152.81,87.16"/>
+<polygon class="wall" points="89.73,137.70 81.84,137.67 81.85,135.17 89.74,135.20"/>
+<polygon class="wall" points="56.45,137.58 29.39,137.49 29.39,134.99 56.46,135.09"/>
+<polygon class="wall" points="87.39,71.34 87.43,58.76 90.09,58.77 90.05,71.35"/>
+<polygon class="wall" points="214.34,42.16 214.33,44.86 211.83,44.85 211.84,42.15"/>
+<polygon class="wall" points="214.30,55.94 214.27,62.68 211.77,62.67 211.80,55.94"/>
+<polygon class="wall" points="130.51,105.42 155.24,105.51 155.23,108.01 130.50,107.92"/>
+<polygon class="wall" points="152.87,68.99 175.10,69.07 175.09,71.57 152.86,71.49"/>
+<polygon class="wall" points="92.09,61.67 92.17,40.76 95.29,40.77 95.22,61.68"/>
+<polygon class="wall" points="90.06,68.69 90.04,73.40 87.38,73.39 87.40,68.68"/>
+<polygon class="wall" points="89.99,86.38 89.98,89.52 87.33,89.51 87.34,86.37"/>
+<polygon class="wall" points="133.09,105.35 132.96,141.18 130.30,141.17 130.43,105.34"/>
+<line class="jamb" x1="130.37" y1="89.74" x2="130.38" y2="86.93"/>
+<line class="jamb" x1="119.31" y1="89.70" x2="119.32" y2="86.89"/>
+<line class="jamb" x1="249.82" y1="41.46" x2="247.32" y2="41.45"/>
+<line class="jamb" x1="249.78" y1="54.14" x2="247.28" y2="54.13"/>
+<line class="jamb" x1="155.36" y1="72.03" x2="152.86" y2="72.02"/>
+<line class="jamb" x1="155.31" y1="87.02" x2="152.81" y2="87.01"/>
+<line class="jamb" x1="193.48" y1="47.87" x2="190.98" y2="47.86"/>
+<line class="jamb" x1="193.44" y1="61.65" x2="190.94" y2="61.64"/>
+<line class="jamb" x1="228.74" y1="62.73" x2="228.74" y2="60.23"/>
+<line class="jamb" x1="214.30" y1="62.68" x2="214.30" y2="60.18"/>
+<line class="jamb" x1="100.20" y1="138.49" x2="100.19" y2="140.99"/>
+<line class="jamb" x1="125.20" y1="138.58" x2="125.19" y2="141.08"/>
+<line class="jamb" x1="129.92" y1="71.38" x2="129.94" y2="67.32"/>
+<line class="jamb" x1="119.07" y1="71.34" x2="119.08" y2="67.28"/>
+<line class="jamb" x1="229.38" y1="57.96" x2="230.95" y2="57.96"/>
+<line class="jamb" x1="229.44" y1="41.44" x2="231.00" y2="41.44"/>
+<line class="jamb" x1="152.86" y1="71.49" x2="152.87" y2="68.99"/>
+<line class="jamb" x1="141.62" y1="71.45" x2="141.63" y2="68.95"/>
+<line class="jamb" x1="142.97" y1="138.64" x2="142.96" y2="141.14"/>
+<line class="jamb" x1="161.33" y1="138.71" x2="161.32" y2="141.21"/>
+<line class="jamb" x1="177.74" y1="138.76" x2="177.73" y2="141.26"/>
+<line class="jamb" x1="207.03" y1="138.87" x2="207.02" y2="141.37"/>
+<line class="jamb" x1="68.75" y1="61.27" x2="68.76" y2="58.77"/>
+<line class="jamb" x1="54.43" y1="61.22" x2="54.44" y2="58.72"/>
+<line class="jamb" x1="81.84" y1="137.67" x2="81.85" y2="135.17"/>
+<line class="jamb" x1="56.45" y1="137.58" x2="56.46" y2="135.09"/>
+<line class="jamb" x1="214.33" y1="44.86" x2="211.83" y2="44.85"/>
+<line class="jamb" x1="214.30" y1="55.94" x2="211.80" y2="55.94"/>
+<line class="jamb" x1="90.04" y1="73.40" x2="87.38" y2="73.39"/>
+<line class="jamb" x1="89.99" y1="86.38" x2="87.34" y2="86.37"/>
+<line class="face" x1="100.20" y1="138.49" x2="125.20" y2="138.58"/>
+<line class="face" x1="100.19" y1="140.99" x2="125.19" y2="141.08"/>
+<line class="face" x1="142.97" y1="138.64" x2="161.33" y2="138.71"/>
+<line class="face" x1="142.96" y1="141.14" x2="161.32" y2="141.21"/>
+<line class="face" x1="177.74" y1="138.76" x2="207.03" y2="138.87"/>
+<line class="face" x1="177.73" y1="141.26" x2="207.02" y2="141.37"/>
+<line class="face" x1="81.84" y1="137.67" x2="56.45" y2="137.58"/>
+<line class="face" x1="81.85" y1="135.17" x2="56.46" y2="135.09"/>
+<line class="glass" x1="100.19" y1="139.93" x2="125.19" y2="140.02"/>
+<line class="glass" x1="100.20" y1="139.55" x2="125.20" y2="139.64"/>
+<line class="glass" x1="142.96" y1="140.08" x2="161.32" y2="140.14"/>
+<line class="glass" x1="142.97" y1="139.70" x2="161.33" y2="139.77"/>
+<line class="glass" x1="177.73" y1="140.20" x2="207.03" y2="140.30"/>
+<line class="glass" x1="177.73" y1="139.83" x2="207.03" y2="139.93"/>
+<line class="glass" x1="81.85" y1="136.24" x2="56.46" y2="136.15"/>
+<line class="glass" x1="81.85" y1="136.61" x2="56.46" y2="136.52"/>
+<text class="door" font-size="1.6" text-anchor="middle" transform="translate(124.84,88.86) rotate(-359.8)">2'4"</text>
+<text class="door" font-size="1.6" text-anchor="middle" transform="translate(248.55,48.35) rotate(-89.8)">2'8"</text>
+<text class="door" font-size="1.6" text-anchor="middle" transform="translate(154.08,80.07) rotate(-89.8)">3'2"</text>
+<text class="door" font-size="1.6" text-anchor="middle" transform="translate(192.21,55.31) rotate(-89.8)">2'11"</text>
+<text class="door" font-size="1.6" text-anchor="middle" transform="translate(221.52,62.01) rotate(-359.8)">3'0"</text>
+<text class="door" font-size="1.6" text-anchor="middle" transform="translate(124.50,69.88) rotate(-359.8)">2'3"</text>
+<text class="door" font-size="1.6" text-anchor="middle" transform="translate(230.19,50.25) rotate(-89.8)">3'6"</text>
+<text class="door" font-size="1.6" text-anchor="middle" transform="translate(147.25,70.77) rotate(-359.8)">2'4"</text>
+<text class="door" font-size="1.6" text-anchor="middle" transform="translate(61.59,60.55) rotate(-359.8)">3'0"</text>
+<text class="door" font-size="1.6" text-anchor="middle" transform="translate(213.06,50.95) rotate(-89.8)">2'4"</text>
+<text class="door" font-size="1.6" text-anchor="middle" transform="translate(88.69,80.44) rotate(-89.8)">2'9"</text>
+<text class="wint" font-size="1.6" text-anchor="middle" transform="translate(112.71,137.18) rotate(0.2)">W 5'3"</text>
+<text class="wint" font-size="1.6" text-anchor="middle" transform="translate(152.16,137.32) rotate(0.2)">W 3'10"</text>
+<text class="wint" font-size="1.6" text-anchor="middle" transform="translate(192.39,137.46) rotate(0.2)">W 6'2"</text>
+<text class="wint" font-size="1.6" text-anchor="middle" transform="translate(69.16,133.78) rotate(-359.8)">W 5'4"</text>
+<line class="xd" x1="253.02" y1="40.22" x2="252.70" y2="132.15"/>
+<line class="xd" x1="253.73" y1="39.52" x2="252.32" y2="40.92"/>
+<line class="xd" x1="253.41" y1="131.45" x2="252.00" y2="132.85"/>
+<text class="xdt" font-size="1.7" transform="translate(254.84,86.19) rotate(-89.8)" text-anchor="middle">19'4&quot;</text>
+<line class="xd" x1="93.75" y1="34.88" x2="31.00" y2="34.66"/>
+<line class="xd" x1="94.45" y1="35.59" x2="93.05" y2="34.18"/>
+<line class="xd" x1="31.70" y1="35.36" x2="30.30" y2="33.96"/>
+<text class="xdt" font-size="1.7" transform="translate(62.38,34.07) rotate(-359.8)" text-anchor="middle">13'2&quot;</text>
+<line class="xd" x1="93.74" y1="37.87" x2="133.01" y2="38.01"/>
+<line class="xd" x1="93.04" y1="37.17" x2="94.44" y2="38.58"/>
+<line class="xd" x1="132.32" y1="37.31" x2="133.71" y2="38.71"/>
+<text class="xdt" font-size="1.7" transform="translate(113.38,37.24) rotate(0.2)" text-anchor="middle">8'3&quot;</text>
+<line class="xd" x1="173.86" y1="65.86" x2="192.17" y2="65.93"/>
+<line class="xd" x1="173.16" y1="65.16" x2="174.56" y2="66.57"/>
+<line class="xd" x1="191.47" y1="65.22" x2="192.87" y2="66.63"/>
+<text class="xdt" font-size="1.7" transform="translate(183.02,65.20) rotate(0.2)" text-anchor="middle">3'10&quot;</text>
+<line class="xd" x1="133.02" y1="35.57" x2="173.96" y2="35.71"/>
+<line class="xd" x1="132.33" y1="34.86" x2="133.72" y2="36.27"/>
+<line class="xd" x1="173.27" y1="35.01" x2="174.66" y2="36.41"/>
+<text class="xdt" font-size="1.7" transform="translate(153.50,34.94) rotate(0.2)" text-anchor="middle">8'7&quot;</text>
+<line class="xd" x1="230.38" y1="35.69" x2="248.59" y2="35.75"/>
+<line class="xd" x1="229.69" y1="34.99" x2="231.08" y2="36.39"/>
+<line class="xd" x1="247.89" y1="35.05" x2="249.29" y2="36.46"/>
+<text class="xdt" font-size="1.7" transform="translate(239.49,35.02) rotate(0.2)" text-anchor="middle">3'10&quot;</text>
+<line class="xd" x1="187.80" y1="43.31" x2="187.71" y2="70.36"/>
+<line class="xd" x1="188.50" y1="42.62" x2="187.10" y2="44.01"/>
+<line class="xd" x1="188.41" y1="69.66" x2="187.00" y2="71.06"/>
+<text class="xdt" font-size="1.7" transform="translate(187.05,56.83) rotate(-89.8)" text-anchor="middle">5'8&quot;</text>
+<line class="xd" x1="27.78" y1="39.10" x2="27.71" y2="59.88"/>
+<line class="xd" x1="28.49" y1="38.40" x2="27.08" y2="39.80"/>
+<line class="xd" x1="28.41" y1="59.18" x2="27.01" y2="60.58"/>
+<text class="xdt" font-size="1.7" transform="translate(27.05,49.49) rotate(-89.8)" text-anchor="middle">4'4&quot;</text>
+<line class="xd" x1="88.46" y1="144.15" x2="131.62" y2="144.30"/>
+<line class="xd" x1="87.76" y1="143.45" x2="89.16" y2="144.85"/>
+<line class="xd" x1="130.92" y1="143.60" x2="132.32" y2="145.00"/>
+<text class="xdt" font-size="1.7" transform="translate(110.03,146.20) rotate(0.2)" text-anchor="middle">9'1&quot;</text>
+<line class="xd" x1="192.27" y1="38.88" x2="213.10" y2="38.95"/>
+<line class="xd" x1="191.57" y1="38.18" x2="192.96" y2="39.58"/>
+<line class="xd" x1="212.41" y1="38.25" x2="213.80" y2="39.65"/>
+<text class="xdt" font-size="1.7" transform="translate(202.69,38.21) rotate(0.2)" text-anchor="middle">4'5&quot;</text>
+<line class="xd" x1="213.12" y1="35.63" x2="230.38" y2="35.69"/>
+<line class="xd" x1="212.42" y1="34.93" x2="213.81" y2="36.33"/>
+<line class="xd" x1="229.69" y1="34.99" x2="231.08" y2="36.39"/>
+<text class="xdt" font-size="1.7" transform="translate(221.75,34.96) rotate(0.2)" text-anchor="middle">3'8&quot;</text>
+<line class="xd" x1="230.03" y1="136.52" x2="248.24" y2="136.59"/>
+<line class="xd" x1="229.33" y1="135.82" x2="230.73" y2="137.22"/>
+<line class="xd" x1="247.54" y1="135.88" x2="248.93" y2="137.29"/>
+<text class="xdt" font-size="1.7" transform="translate(239.13,138.53) rotate(0.2)" text-anchor="middle">3'10&quot;</text>
+<line class="xd" x1="131.62" y1="144.30" x2="230.00" y2="144.65"/>
+<line class="xd" x1="130.92" y1="143.60" x2="132.32" y2="145.00"/>
+<line class="xd" x1="229.30" y1="143.94" x2="230.70" y2="145.35"/>
+<text class="xdt" font-size="1.7" transform="translate(180.80,146.45) rotate(0.2)" text-anchor="middle">20'8&quot;</text>
+<line class="xd" x1="178.40" y1="40.18" x2="178.29" y2="70.33"/>
+<line class="xd" x1="179.10" y1="39.48" x2="177.70" y2="40.87"/>
+<line class="xd" x1="179.00" y1="69.63" x2="177.59" y2="71.03"/>
+<text class="xdt" font-size="1.7" transform="translate(180.32,55.26) rotate(-89.8)" text-anchor="middle">6'4&quot;</text>
+<line class="xd" x1="26.46" y1="59.87" x2="26.19" y2="136.23"/>
+<line class="xd" x1="27.16" y1="59.18" x2="25.76" y2="60.57"/>
+<line class="xd" x1="26.89" y1="135.53" x2="25.49" y2="136.93"/>
+<text class="xdt" font-size="1.7" transform="translate(25.63,98.05) rotate(-89.8)" text-anchor="middle">16'0&quot;</text>
+<line class="xd" x1="88.47" y1="140.90" x2="30.62" y2="140.69"/>
+<line class="xd" x1="89.17" y1="141.60" x2="87.78" y2="140.20"/>
+<line class="xd" x1="31.32" y1="141.40" x2="29.93" y2="139.99"/>
+<text class="xdt" font-size="1.7" transform="translate(59.54,142.77) rotate(-359.8)" text-anchor="middle">12'2&quot;</text>
+<line class="dim" x1="32.03" y1="98.07" x2="87.30" y2="98.27"/>
+<line class="dim" x1="30.93" y1="96.97" x2="33.12" y2="99.18"/>
+<line class="dim" x1="86.20" y1="97.16" x2="88.39" y2="99.37"/>
+<text class="dimt" font-size="2.1" transform="translate(43.08,97.41) rotate(0.2)" text-anchor="middle">11'7&quot;</text>
+<line class="dim" x1="59.83" y1="61.24" x2="59.57" y2="135.10"/>
+<line class="dim" x1="60.93" y1="60.15" x2="58.73" y2="62.34"/>
+<line class="dim" x1="60.67" y1="134.00" x2="58.46" y2="136.19"/>
+<text class="dimt" font-size="2.1" transform="translate(58.92,120.32) rotate(-89.8)" text-anchor="middle">15'6&quot;</text>
+<line class="dim" x1="89.90" y1="113.95" x2="130.40" y2="114.09"/>
+<line class="dim" x1="88.80" y1="112.84" x2="90.99" y2="115.05"/>
+<line class="dim" x1="129.30" y1="112.99" x2="131.50" y2="115.19"/>
+<text class="dimt" font-size="2.1" transform="translate(98.00,113.28) rotate(0.2)" text-anchor="middle">8'6&quot;</text>
+<line class="dim" x1="110.06" y1="138.53" x2="110.23" y2="89.67"/>
+<line class="dim" x1="108.96" y1="139.62" x2="111.17" y2="137.43"/>
+<line class="dim" x1="109.13" y1="90.77" x2="111.34" y2="88.57"/>
+<text class="dimt" font-size="2.1" transform="translate(109.40,128.75) rotate(-89.8)" text-anchor="middle">10'3&quot;</text>
+<text x="186.95" y="104.18" font-size="2.7" class="hd" text-anchor="middle">LIVING ROOM</text>
+<text x="186.95" y="107.28" font-size="2.3" text-anchor="middle">15'6" × 14'3"</text>
+<text x="186.95" y="110.28" font-size="2.1" fill="#555" text-anchor="middle">L1 · 255 sq ft</text>
+<text x="69.39" y="90.86" font-size="2.7" class="hd" text-anchor="middle">BEDROOM</text>
+<text x="69.39" y="93.96" font-size="2.3" text-anchor="middle">11'7" × 15'6"</text>
+<text x="69.39" y="96.96" font-size="2.1" fill="#555" text-anchor="middle">L2 · 180 sq ft</text>
+<text x="120.26" y="106.65" font-size="2.7" class="hd" text-anchor="middle">BEDROOM</text>
+<text x="120.26" y="109.75" font-size="2.3" text-anchor="middle">8'6" × 10'3"</text>
+<text x="120.26" y="112.75" font-size="2.1" fill="#555" text-anchor="middle">L3 · 87 sq ft</text>
+<circle cx="121.39" cy="79.22" r="2.3" fill="#fff" stroke="#1a1a1a" stroke-width="0.25"/>
+<text x="121.39" y="80.02" font-size="1.9" text-anchor="middle" class="hd">L4</text>
+<circle cx="239.31" cy="86.14" r="2.3" fill="#fff" stroke="#1a1a1a" stroke-width="0.25"/>
+<text x="239.31" y="86.94" font-size="1.9" text-anchor="middle" class="hd">L5</text>
+<circle cx="62.32" cy="49.61" r="2.3" fill="#fff" stroke="#1a1a1a" stroke-width="0.25"/>
+<text x="62.32" y="50.41" font-size="1.9" text-anchor="middle" class="hd">L6</text>
+<circle cx="153.43" cy="55.17" r="2.3" fill="#fff" stroke="#1a1a1a" stroke-width="0.25"/>
+<text x="153.43" y="55.97" font-size="1.9" text-anchor="middle" class="hd">L7</text>
+<circle cx="113.31" cy="56.25" r="2.3" fill="#fff" stroke="#1a1a1a" stroke-width="0.25"/>
+<text x="113.31" y="57.05" font-size="1.9" text-anchor="middle" class="hd">L8</text>
+<circle cx="202.62" cy="56.89" r="2.3" fill="#fff" stroke="#1a1a1a" stroke-width="0.25"/>
+<text x="202.62" y="57.69" font-size="1.9" text-anchor="middle" class="hd">L9</text>
+<circle cx="221.70" cy="50.78" r="2.3" fill="#fff" stroke="#1a1a1a" stroke-width="0.25"/>
+<text x="221.70" y="51.58" font-size="1.9" text-anchor="middle" class="hd">L10</text>
+<line class="ext" x1="29.39" y1="27.86" x2="249.83" y2="27.86"/>
+<line class="ext" x1="28.29" y1="26.76" x2="30.49" y2="28.96"/>
+<line class="ext" x1="248.73" y1="26.76" x2="250.93" y2="28.96"/>
+<text class="extt" font-size="2.4" transform="translate(139.61,27.16) rotate(0.0)" text-anchor="middle">46'3&quot; overall</text>
+<line class="ext" x1="19.39" y1="141.45" x2="19.39" y2="37.86"/>
+<line class="ext" x1="18.29" y1="142.55" x2="20.49" y2="140.35"/>
+<line class="ext" x1="18.29" y1="38.96" x2="20.49" y2="36.76"/>
+<text class="extt" font-size="2.4" transform="translate(16.89,89.65) rotate(-270.0)" text-anchor="middle">21'9&quot; overall</text>
+<text x="12" y="153.45213840094152" font-size="2.6" class="hd">ROOM SCHEDULE</text>
+<text x="12" y="157.95213840094152" font-size="2" class="hd" fill="#555">#</text>
+<text x="21" y="157.95213840094152" font-size="2" class="hd" fill="#555">ROOM</text>
+<text x="64" y="157.95213840094152" font-size="2" class="hd" fill="#555">W × D</text>
+<text x="90" y="157.95213840094152" font-size="2" class="hd" fill="#555">AREA sq ft</text>
+<text x="110" y="157.95213840094152" font-size="2" class="hd" fill="#555">CEILING</text>
+<line class="grid" x1="12" y1="159.05213840094152" x2="128" y2="159.05213840094152"/>
+<text x="12" y="162.45" font-size="2.1">L1</text>
+<text x="21" y="162.45" font-size="2.1">Living Room</text>
+<text x="64" y="162.45" font-size="2.1">15'6&quot; × 14'3&quot;</text>
+<text x="90" y="162.45" font-size="2.1">255</text>
+<text x="110" y="162.45" font-size="2.1">8'4&quot;</text>
+<text x="12" y="166.05" font-size="2.1">L2</text>
+<text x="21" y="166.05" font-size="2.1">Bedroom</text>
+<text x="64" y="166.05" font-size="2.1">11'7&quot; × 15'6&quot;</text>
+<text x="90" y="166.05" font-size="2.1">180</text>
+<text x="110" y="166.05" font-size="2.1">8'3&quot;</text>
+<text x="12" y="169.65" font-size="2.1">L3</text>
+<text x="21" y="169.65" font-size="2.1">Bedroom</text>
+<text x="64" y="169.65" font-size="2.1">8'6&quot; × 10'3&quot;</text>
+<text x="90" y="169.65" font-size="2.1">87</text>
+<text x="110" y="169.65" font-size="2.1">8'1&quot;</text>
+<text x="12" y="173.25" font-size="2.1">L4</text>
+<text x="21" y="173.25" font-size="2.1">Hallway</text>
+<text x="64" y="173.25" font-size="2.1">13'2&quot; × 3'3&quot;</text>
+<text x="90" y="173.25" font-size="2.1">43</text>
+<text x="110" y="173.25" font-size="2.1">8'4&quot;</text>
+<text x="12" y="176.85" font-size="2.1">L5</text>
+<text x="21" y="176.85" font-size="2.1">Staircase</text>
+<text x="64" y="176.85" font-size="2.1">3'5&quot; × 18'9&quot;</text>
+<text x="90" y="176.85" font-size="2.1">64</text>
+<text x="110" y="176.85" font-size="2.1">—</text>
+<text x="12" y="180.45" font-size="2.1">L6</text>
+<text x="21" y="180.45" font-size="2.1">Closet</text>
+<text x="64" y="180.45" font-size="2.1">12'4&quot; × 3'10&quot;</text>
+<text x="90" y="180.45" font-size="2.1">47</text>
+<text x="110" y="180.45" font-size="2.1">7'3&quot;</text>
+<text x="12" y="184.05" font-size="2.1">L7</text>
+<text x="21" y="184.05" font-size="2.1">Hallway</text>
+<text x="64" y="184.05" font-size="2.1">8'1&quot; × 5'10&quot;</text>
+<text x="90" y="184.05" font-size="2.1">47</text>
+<text x="110" y="184.05" font-size="2.1">7'3&quot;</text>
+<text x="12" y="187.65" font-size="2.1">L8</text>
+<text x="21" y="187.65" font-size="2.1">Bathroom</text>
+<text x="64" y="187.65" font-size="2.1">7'7&quot; × 5'0&quot;</text>
+<text x="90" y="187.65" font-size="2.1">38</text>
+<text x="110" y="187.65" font-size="2.1">7'3&quot;</text>
+<text x="12" y="191.25" font-size="2.1">L9</text>
+<text x="21" y="191.25" font-size="2.1">Closet</text>
+<text x="64" y="191.25" font-size="2.1">3'10&quot; × 5'2&quot;</text>
+<text x="90" y="191.25" font-size="2.1">20</text>
+<text x="110" y="191.25" font-size="2.1">6'11&quot;</text>
+<text x="12" y="194.85" font-size="2.1">L10</text>
+<text x="21" y="194.85" font-size="2.1">Hallway</text>
+<text x="64" y="194.85" font-size="2.1">3'2&quot; × 3'11&quot;</text>
+<text x="90" y="194.85" font-size="2.1">13</text>
+<text x="110" y="194.85" font-size="2.1">6'11&quot;</text>
+<line class="grid" x1="12" y1="196.05" x2="128" y2="196.05"/>
+<text x="21" y="199.05" font-size="2.1" class="hd">Level total, inside walls</text><text x="90" y="199.05" font-size="2.1" class="hd">794</text>
+<text x="21" y="202.65" font-size="2.1">Level total, including walls</text><text x="90" y="202.65" font-size="2.1">933</text>
+<text x="140" y="153.45" font-size="2.3" class="hd" fill="#1a1a1a">ALL LEVELS: 1,505 sq ft inside walls · 1,748 sq ft including walls</text>
+<text x="140" y="156.95" font-size="2.0" class="" fill="#444">(stairs counted on each level; Matterport estimates, not an ANSI Z765 / appraisal measurement)</text>
+<text x="140" y="160.45" font-size="2.0" class="" fill="#444"></text>
+<text x="140" y="163.95" font-size="2.0" class="" fill="#444">Scale 3/16&quot; = 1'-0&quot; (1:64) when printed on Letter landscape at 100%.</text>
+<text x="140" y="167.45" font-size="2.0" class="" fill="#444">Walls and doorways: Matterport's room-boundary model (centerline + thickness).</text>
+<text x="140" y="170.95" font-size="2.0" class="" fill="#444">Blue double line: window (W) or glass door (GD), width in blue. Detected from</text>
+<text x="140" y="174.45" font-size="2.0" class="" fill="#444">the 3D scan and checked against the panoramas; sill heights not shown.</text>
+<text x="140" y="177.95" font-size="2.0" class="" fill="#444">Gray: kitchen counters and raised bar (detected from the 3D scan), with height.</text>
+<text x="140" y="181.45" font-size="2.0" class="" fill="#444">Red: Matterport room width/depth measurements. Doorway widths are in gray.</text>
+<text x="140" y="184.95" font-size="2.0" class="" fill="#444">Gray outside the walls: exterior wall runs, measured along the wall centerline.</text>
+<text x="140" y="188.45" font-size="2.0" class="" fill="#444">Door swings are not in the data. Accuracy ~1%: verify on site.</text>
+<text x="140" y="191.95" font-size="2.0" class="" fill="#444">Source: https://my.matterport.com/show/?m=Tts31VHxfr8 · listings/tools/matterport</text>
+<rect x="140.00" y="197.45" width="23.81" height="1.4" fill="#222" stroke="#222" stroke-width="0.2"/>
+<rect x="163.81" y="197.45" width="23.81" height="1.4" fill="#fff" stroke="#222" stroke-width="0.2"/>
+<rect x="187.62" y="197.45" width="23.81" height="1.4" fill="#222" stroke="#222" stroke-width="0.2"/>
+<rect x="211.44" y="197.45" width="23.81" height="1.4" fill="#fff" stroke="#222" stroke-width="0.2"/>
+<text x="140.00" y="201.85" font-size="2" text-anchor="middle">0'</text>
+<text x="163.81" y="201.85" font-size="2" text-anchor="middle">5'</text>
+<text x="187.62" y="201.85" font-size="2" text-anchor="middle">10'</text>
+<text x="211.44" y="201.85" font-size="2" text-anchor="middle">15'</text>
+<text x="235.25" y="201.85" font-size="2" text-anchor="middle">20'</text>
+</svg>

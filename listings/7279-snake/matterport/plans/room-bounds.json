@@ -1,0 +1,3206 @@
+{
+ "floors": [
+  {
+   "id": "tsmq1wak12rhgn0mawksxcwcd",
+   "label": "Floor 1",
+   "sequence": 0,
+   "meshId": 0,
+   "dimensionEstimates": {
+    "area": 73.75266068444067,
+    "areaIndoor": 73.75266068444067,
+    "areaIndoorWithWalls": 86.71904795689655,
+    "width": null,
+    "depth": null,
+    "height": null,
+    "lowerElevation": null,
+    "units": "metric",
+    "widthData": null,
+    "depthData": null
+   },
+   "vertices": [
+    {
+     "id": "na501eu0x8f46zmx458dea75d",
+     "position": {
+      "x": 7.874879823568865,
+      "y": -1.349194298516872
+     }
+    },
+    {
+     "id": "xarb0wfsng8auaw8t2auk7r8d",
+     "position": {
+      "x": 9.215304156902357,
+      "y": 0.5896959718559152
+     }
+    },
+    {
+     "id": "zawfaei16awtz628fezszexsa",
+     "position": {
+      "x": 1.2401093947580564,
+      "y": -5.577875082433269
+     }
+    },
+    {
+     "id": "zi4bf6pbtpq1u8grygm1gx6hc",
+     "position": {
+      "x": -2.4621830569413743,
+      "y": -5.56478610189908
+     }
+    },
+    {
+     "id": "52xwm249b9ie7tx4ek4bnhrad",
+     "position": {
+      "x": 1.5712151603649953,
+      "y": -0.6923189471130482
+     }
+    },
+    {
+     "id": "9iiwfszsdh3xcgdiqgt4dcemd",
+     "position": {
+      "x": 6.7028398467761265,
+      "y": -1.3453422674562727
+     }
+    },
+    {
+     "id": "autrbeyh05zkn3tziicus06da",
+     "position": {
+      "x": 1.2393745160568683,
+      "y": -5.7859742358060195
+     }
+    },
+    {
+     "id": "bu1k7htciqbrn7ccsq55wr7yc",
+     "position": {
+      "x": 9.20858446816989,
+      "y": -1.35366869431609
+     }
+    },
+    {
+     "id": "q30te93kytme6fexxa44kgq4d",
+     "position": {
+      "x": 5.440285790025676,
+      "y": -1.3410018649256161
+     }
+    },
+    {
+     "id": "rbt8qkuapafgh9wb0hseausba",
+     "position": {
+      "x": 1.2573530216457178,
+      "y": -0.6912086508855523
+     }
+    },
+    {
+     "id": "5ug5rcuwwq98tt6ekw6iary5d",
+     "position": {
+      "x": 9.210551041867781,
+      "y": -0.7764372117899334
+     }
+    },
+    {
+     "id": "7u4wh8xb70taaybgd8si7q5pa",
+     "position": {
+      "x": 10.315596916559475,
+      "y": -0.7803025460912307
+     }
+    },
+    {
+     "id": "93k3yqcphz53wxxiqy55w42ub",
+     "position": {
+      "x": 10.299806728914168,
+      "y": -5.297831143370754
+     }
+    },
+    {
+     "id": "b4bw6q78r4pkdkqkmae8s7pdb",
+     "position": {
+      "x": 4.08934599350085,
+      "y": 0.5937269341513722
+     }
+    },
+    {
+     "id": "iw96b23p9ggsdi373zgidqm4d",
+     "position": {
+      "x": 11.485610902830174,
+      "y": 0.5817689894712372
+     }
+    },
+    {
+     "id": "kcynq4g50r873a4uuxw68ikyc",
+     "position": {
+      "x": 11.465020487862681,
+      "y": -5.301873229835129
+     }
+    },
+    {
+     "id": "y4rb4ebktx3f421igf5mq956a",
+     "position": {
+      "x": 1.2551093076919755,
+      "y": -1.326275665913536
+     }
+    },
+    {
+     "id": "04x2h644rs5itn2iq6di7am8b",
+     "position": {
+      "x": 1.5759247075888165,
+      "y": 0.637530768244772
+     }
+    },
+    {
+     "id": "3wimcyrmyf3nqdnzxasxsr4ba",
+     "position": {
+      "x": 1.5752399932872496,
+      "y": 0.44605364058202
+     }
+    },
+    {
+     "id": "nxf34zibtd3x9swwixc4hhmna",
+     "position": {
+      "x": 1.5689702835232022,
+      "y": -1.3273855437447128
+     }
+    },
+    {
+     "id": "tdu0pq9minxz4p8ftmkfapcid",
+     "position": {
+      "x": -2.444906617486359,
+      "y": -0.6781121209894406
+     }
+    },
+    {
+     "id": "0d5b59qge9kk71p8ahcpxyipc",
+     "position": {
+      "x": 1.250999769141845,
+      "y": -2.4891657892331946
+     }
+    },
+    {
+     "id": "2xxuign3k7tie0tnqq2sg56sa",
+     "position": {
+      "x": 4.009091871085946,
+      "y": -3.672539449359993
+     }
+    },
+    {
+     "id": "9dbmmyrfqncrtdq32ubdwe9ya",
+     "position": {
+      "x": 6.709579016682377,
+      "y": 0.5845969977194991
+     }
+    },
+    {
+     "id": "h6u8h8aiehfa8twzg3cyff32c",
+     "position": {
+      "x": 4.013223422115328,
+      "y": -2.498906076003135
+     }
+    },
+    {
+     "id": "hyrqssxw5akfnrps5az70nfzd",
+     "position": {
+      "x": 10.320369796606903,
+      "y": 0.5858470007410963
+     }
+    },
+    {
+     "id": "ze7smfger80m2zitbatwi2ehd",
+     "position": {
+      "x": 5.432035710589338,
+      "y": -3.677543536644785
+     }
+    },
+    {
+     "id": "7p44uqh8s2wn0kwhurxa77x7a",
+     "position": {
+      "x": 4.0825565236663595,
+      "y": -1.3362333524663152
+     }
+    },
+    {
+     "id": "c78ss979m9hyn9api0ut4g58a",
+     "position": {
+      "x": 4.08879872247415,
+      "y": 0.4372171690858993
+     }
+    },
+    {
+     "id": "fq2em227ungmgkhns0t6gbuyb",
+     "position": {
+      "x": 5.436185703777129,
+      "y": -2.503930233149156
+     }
+    },
+    {
+     "id": "m74hd4kwat7t9g4xr4sm567rc",
+     "position": {
+      "x": 4.00164311990078,
+      "y": -5.795673564268991
+     }
+    },
+    {
+     "id": "sff5znpm6iqyau1azyw8dx73b",
+     "position": {
+      "x": -2.440170419560876,
+      "y": 0.651744637470472
+     }
+    },
+    {
+     "id": "kgmwpq71b1zrrwqgc7s9h5nsb",
+     "position": {
+      "x": 9.21456875713375,
+      "y": 0.377151392074945
+     }
+    },
+    {
+     "id": "zgndpgu0g0pf0bkweq90ndyec",
+     "position": {
+      "x": 7.880868243415232,
+      "y": 0.3817710073593976
+     }
+    },
+    {
+     "id": "yh9qtx7ua1d8wyc5gdn8hbw1b",
+     "position": {
+      "x": 10.297960563098822,
+      "y": -5.8177722810031165
+     }
+    }
+   ],
+   "edges": [
+    {
+     "id": "ga62kwy6gyxsywtihb72k5fzb",
+     "type": "wall",
+     "thickness": 0.18,
+     "centerLineBias": 0.5,
+     "vertices": [
+      {
+       "id": "h6u8h8aiehfa8twzg3cyff32c"
+      },
+      {
+       "id": "0d5b59qge9kk71p8ahcpxyipc"
+      }
+     ],
+     "openings": [
+      {
+       "id": "2rrqcwqk4r7qxu7qt9p5ma3rb",
+       "type": "doorway",
+       "width": 0.7076338030190793,
+       "height": 2.0969173908233643,
+       "lowerElevation": -0.04118216037750244,
+       "relativeCenter": 0.16160191971106252
+      }
+     ]
+    },
+    {
+     "id": "qiwtegdh3xyfr3pysemxeuk7a",
+     "type": "wall",
+     "thickness": 0.16,
+     "centerLineBias": 0.5,
+     "vertices": [
+      {
+       "id": "iw96b23p9ggsdi373zgidqm4d"
+      },
+      {
+       "id": "kcynq4g50r873a4uuxw68ikyc"
+      }
+     ],
+     "openings": [
+      {
+       "id": "3yu68r0fydzmkyeyy8ast91cb",
+       "type": "doorway",
+       "width": 0.811708150215185,
+       "height": 2.121999979019165,
+       "lowerElevation": -0.030999988317489624,
+       "relativeCenter": 0.08257658656989197
+      }
+     ]
+    },
+    {
+     "id": "6ab7tas6uucdeg6x5pwurh5yb",
+     "type": "wall",
+     "thickness": 0.16,
+     "centerLineBias": 0.38,
+     "vertices": [
+      {
+       "id": "04x2h644rs5itn2iq6di7am8b"
+      },
+      {
+       "id": "3wimcyrmyf3nqdnzxasxsr4ba"
+      }
+     ],
+     "openings": []
+    },
+    {
+     "id": "9iira36rwa8xxcak5e7b243fa",
+     "type": "wall",
+     "thickness": 0.16,
+     "centerLineBias": 0.5,
+     "vertices": [
+      {
+       "id": "04x2h644rs5itn2iq6di7am8b"
+      },
+      {
+       "id": "sff5znpm6iqyau1azyw8dx73b"
+      }
+     ],
+     "openings": []
+    },
+    {
+     "id": "bkkukq8h3rx9gbng01z8at0ka",
+     "type": "wall",
+     "thickness": 0.17,
+     "centerLineBias": 0.5,
+     "vertices": [
+      {
+       "id": "b4bw6q78r4pkdkqkmae8s7pdb"
+      },
+      {
+       "id": "c78ss979m9hyn9api0ut4g58a"
+      }
+     ],
+     "openings": []
+    },
+    {
+     "id": "dbdmbz90k79xu7pntrxqhgecd",
+     "type": "wall",
+     "thickness": 0.16,
+     "centerLineBias": 0.5,
+     "vertices": [
+      {
+       "id": "3wimcyrmyf3nqdnzxasxsr4ba"
+      },
+      {
+       "id": "c78ss979m9hyn9api0ut4g58a"
+      }
+     ],
+     "openings": []
+    },
+    {
+     "id": "kb3ug90ys0n624fak8z0uggyd",
+     "type": "wall",
+     "thickness": 0.16,
+     "centerLineBias": 0.5,
+     "vertices": [
+      {
+       "id": "9iiwfszsdh3xcgdiqgt4dcemd"
+      },
+      {
+       "id": "na501eu0x8f46zmx458dea75d"
+      }
+     ],
+     "openings": []
+    },
+    {
+     "id": "y3sdb6thewun3qzqp3wrh78xd",
+     "type": "wall",
+     "thickness": 0.2,
+     "centerLineBias": 0.5,
+     "vertices": [
+      {
+       "id": "52xwm249b9ie7tx4ek4bnhrad"
+      },
+      {
+       "id": "nxf34zibtd3x9swwixc4hhmna"
+      }
+     ],
+     "openings": []
+    },
+    {
+     "id": "z39mxa90hdrcbt2gyr1yft57d",
+     "type": "wall",
+     "thickness": 0.16,
+     "centerLineBias": 0.5,
+     "vertices": [
+      {
+       "id": "q30te93kytme6fexxa44kgq4d"
+      },
+      {
+       "id": "fq2em227ungmgkhns0t6gbuyb"
+      }
+     ],
+     "openings": [
+      {
+       "id": "067kyrctbxnia50bb2bpib2ud",
+       "type": "doorway",
+       "width": 0.9592283620385886,
+       "height": 2.575000047683716,
+       "lowerElevation": -0.08899998664855957,
+       "relativeCenter": 0.5101924444629105
+      }
+     ]
+    },
+    {
+     "id": "4b4egbqwundznb87h1i8is49d",
+     "type": "wall",
+     "thickness": 0.17,
+     "centerLineBias": 0.5,
+     "vertices": [
+      {
+       "id": "h6u8h8aiehfa8twzg3cyff32c"
+      },
+      {
+       "id": "2xxuign3k7tie0tnqq2sg56sa"
+      }
+     ],
+     "openings": []
+    },
+    {
+     "id": "8ku6a1u6gi7wz6czqt42hh64b",
+     "type": "wall",
+     "thickness": 0.16,
+     "centerLineBias": 0.5,
+     "vertices": [
+      {
+       "id": "52xwm249b9ie7tx4ek4bnhrad"
+      },
+      {
+       "id": "rbt8qkuapafgh9wb0hseausba"
+      }
+     ],
+     "openings": []
+    },
+    {
+     "id": "awbys8cfazezi3d9zknww0yxd",
+     "type": "wall",
+     "thickness": 0.16,
+     "centerLineBias": 0.5,
+     "vertices": [
+      {
+       "id": "b4bw6q78r4pkdkqkmae8s7pdb"
+      },
+      {
+       "id": "9dbmmyrfqncrtdq32ubdwe9ya"
+      }
+     ],
+     "openings": []
+    },
+    {
+     "id": "54ceqxn60z2ru6fgs4bn99isa",
+     "type": "wall",
+     "thickness": 0.16,
+     "centerLineBias": 0.5,
+     "vertices": [
+      {
+       "id": "hyrqssxw5akfnrps5az70nfzd"
+      },
+      {
+       "id": "iw96b23p9ggsdi373zgidqm4d"
+      }
+     ],
+     "openings": []
+    },
+    {
+     "id": "cnwkhs1e1r5m3s1htgx9ew4db",
+     "type": "wall",
+     "thickness": 0.16,
+     "centerLineBias": 0.5,
+     "vertices": [
+      {
+       "id": "zgndpgu0g0pf0bkweq90ndyec"
+      },
+      {
+       "id": "na501eu0x8f46zmx458dea75d"
+      }
+     ],
+     "openings": [
+      {
+       "id": "zwa7u5zgxgqwhsyg4xatf3y3b",
+       "type": "doorway",
+       "width": 0.8820098727091381,
+       "height": 2.127499997615814,
+       "lowerElevation": -0.036500006914138794,
+       "relativeCenter": 0.42252660781712204
+      }
+     ]
+    },
+    {
+     "id": "fn8p83x6731ikg2ztn6c5p9nd",
+     "type": "wall",
+     "thickness": 0.26,
+     "centerLineBias": 0.7000000000000001,
+     "vertices": [
+      {
+       "id": "y4rb4ebktx3f421igf5mq956a"
+      },
+      {
+       "id": "nxf34zibtd3x9swwixc4hhmna"
+      }
+     ],
+     "openings": []
+    },
+    {
+     "id": "kdutb02nrsdubis3bsq25k3mb",
+     "type": "wall",
+     "thickness": 0.16,
+     "centerLineBias": 0.5,
+     "vertices": [
+      {
+       "id": "7u4wh8xb70taaybgd8si7q5pa"
+      },
+      {
+       "id": "5ug5rcuwwq98tt6ekw6iary5d"
+      }
+     ],
+     "openings": [
+      {
+       "id": "03qd2bzxwkt8a64buzcfu4u1c",
+       "type": "doorway",
+       "width": 0.9241837842304418,
+       "height": 2.0581682920455933,
+       "lowerElevation": -0.05683887004852295,
+       "relativeCenter": 0.5081116583451035
+      }
+     ]
+    },
+    {
+     "id": "kn0e35e677hf8xqxr78zxkxhd",
+     "type": "wall",
+     "thickness": 0.16,
+     "centerLineBias": 1.0,
+     "vertices": [
+      {
+       "id": "sff5znpm6iqyau1azyw8dx73b"
+      },
+      {
+       "id": "tdu0pq9minxz4p8ftmkfapcid"
+      }
+     ],
+     "openings": []
+    },
+    {
+     "id": "nxwkqtz43q3sq3633hgzmnxib",
+     "type": "wall",
+     "thickness": 0.16,
+     "centerLineBias": 0.5,
+     "vertices": [
+      {
+       "id": "autrbeyh05zkn3tziicus06da"
+      },
+      {
+       "id": "m74hd4kwat7t9g4xr4sm567rc"
+      }
+     ],
+     "openings": []
+    },
+    {
+     "id": "wnzrpte4rtyrzr56ehuycb4mc",
+     "type": "wall",
+     "thickness": 0.16,
+     "centerLineBias": 0.5,
+     "vertices": [
+      {
+       "id": "zgndpgu0g0pf0bkweq90ndyec"
+      },
+      {
+       "id": "kgmwpq71b1zrrwqgc7s9h5nsb"
+      }
+     ],
+     "openings": []
+    },
+    {
+     "id": "w5f9trz2wkdw8un18kgis8sra",
+     "type": "wall",
+     "thickness": 0.26,
+     "centerLineBias": 0.3,
+     "vertices": [
+      {
+       "id": "7p44uqh8s2wn0kwhurxa77x7a"
+      },
+      {
+       "id": "nxf34zibtd3x9swwixc4hhmna"
+      }
+     ],
+     "openings": [
+      {
+       "id": "m43rtuen5gfx9e3buuimyqhkc",
+       "type": "doorway",
+       "width": 0.6945972634012004,
+       "height": 2.1107614636421204,
+       "lowerElevation": -0.03376138210296631,
+       "relativeCenter": 0.21390733360473388
+      }
+     ]
+    },
+    {
+     "id": "mp4sk319i33bxmr0rex7ybxkc",
+     "type": "wall",
+     "thickness": 0.16,
+     "centerLineBias": 0.5,
+     "vertices": [
+      {
+       "id": "xarb0wfsng8auaw8t2auk7r8d"
+      },
+      {
+       "id": "kgmwpq71b1zrrwqgc7s9h5nsb"
+      }
+     ],
+     "openings": []
+    },
+    {
+     "id": "uybzcfsdddcgkq8n1gdd6stpd",
+     "type": "wall",
+     "thickness": 0.16,
+     "centerLineBias": 0.5,
+     "vertices": [
+      {
+       "id": "xarb0wfsng8auaw8t2auk7r8d"
+      },
+      {
+       "id": "hyrqssxw5akfnrps5az70nfzd"
+      }
+     ],
+     "openings": []
+    },
+    {
+     "id": "x6ut7654180h2ty887640sdta",
+     "type": "wall",
+     "thickness": 0.1,
+     "centerLineBias": 0.59,
+     "vertices": [
+      {
+       "id": "7u4wh8xb70taaybgd8si7q5pa"
+      },
+      {
+       "id": "hyrqssxw5akfnrps5az70nfzd"
+      }
+     ],
+     "openings": [
+      {
+       "id": "97i3g9c4yy68498q5wtqdctzb",
+       "type": "doorway",
+       "width": 1.0574318447448845,
+       "height": 2.1238347589969635,
+       "lowerElevation": -0.0472334623336792,
+       "relativeCenter": 0.5521674717305598
+      }
+     ]
+    },
+    {
+     "id": "y6ub44ygpabeudkf11040k3hc",
+     "type": "wall",
+     "thickness": 0.16,
+     "centerLineBias": 0.62,
+     "vertices": [
+      {
+       "id": "93k3yqcphz53wxxiqy55w42ub"
+      },
+      {
+       "id": "yh9qtx7ua1d8wyc5gdn8hbw1b"
+      }
+     ],
+     "openings": []
+    },
+    {
+     "id": "0y3g7sue8ph7ty8ytx1y7x1sb",
+     "type": "wall",
+     "thickness": 0.16,
+     "centerLineBias": 0.5,
+     "vertices": [
+      {
+       "id": "q30te93kytme6fexxa44kgq4d"
+      },
+      {
+       "id": "7p44uqh8s2wn0kwhurxa77x7a"
+      }
+     ],
+     "openings": [
+      {
+       "id": "rmtxcktguwk98n8mnuycaawzd",
+       "type": "doorway",
+       "width": 0.7194379788713865,
+       "height": 2.13700008392334,
+       "lowerElevation": -0.046000003814697266,
+       "relativeCenter": 0.32386232738562015
+      }
+     ]
+    },
+    {
+     "id": "9ybr30mecnp365wpz1xnrx09c",
+     "type": "wall",
+     "thickness": 0.17,
+     "centerLineBias": 0.5,
+     "vertices": [
+      {
+       "id": "0d5b59qge9kk71p8ahcpxyipc"
+      },
+      {
+       "id": "zawfaei16awtz628fezszexsa"
+      }
+     ],
+     "openings": []
+    },
+    {
+     "id": "aqb62xi13awz5zh6tyie3ag1b",
+     "type": "wall",
+     "thickness": 0.1,
+     "centerLineBias": 0.41000000000000003,
+     "vertices": [
+      {
+       "id": "7u4wh8xb70taaybgd8si7q5pa"
+      },
+      {
+       "id": "93k3yqcphz53wxxiqy55w42ub"
+      }
+     ],
+     "openings": []
+    },
+    {
+     "id": "qq9kkwwd3pdf2ah43aearfi3a",
+     "type": "wall",
+     "thickness": 0.16,
+     "centerLineBias": 0.5,
+     "vertices": [
+      {
+       "id": "93k3yqcphz53wxxiqy55w42ub"
+      },
+      {
+       "id": "kcynq4g50r873a4uuxw68ikyc"
+      }
+     ],
+     "openings": []
+    },
+    {
+     "id": "0zw0pkr988ba7rwfhpi9wsn5a",
+     "type": "wall",
+     "thickness": 0.16,
+     "centerLineBias": 0.5,
+     "vertices": [
+      {
+       "id": "bu1k7htciqbrn7ccsq55wr7yc"
+      },
+      {
+       "id": "5ug5rcuwwq98tt6ekw6iary5d"
+      }
+     ],
+     "openings": []
+    },
+    {
+     "id": "1zfpae6fm1r4n2wtasnucyasb",
+     "type": "wall",
+     "thickness": 0.16,
+     "centerLineBias": 0.5,
+     "vertices": [
+      {
+       "id": "m74hd4kwat7t9g4xr4sm567rc"
+      },
+      {
+       "id": "yh9qtx7ua1d8wyc5gdn8hbw1b"
+      }
+     ],
+     "openings": []
+    },
+    {
+     "id": "2qx32ws1xb5ges2i1p249g5fd",
+     "type": "wall",
+     "thickness": 0.16,
+     "centerLineBias": 0.5,
+     "vertices": [
+      {
+       "id": "9dbmmyrfqncrtdq32ubdwe9ya"
+      },
+      {
+       "id": "9iiwfszsdh3xcgdiqgt4dcemd"
+      }
+     ],
+     "openings": []
+    },
+    {
+     "id": "57cmzmmtmwrskyby4ihneipfb",
+     "type": "wall",
+     "thickness": 0.18,
+     "centerLineBias": 0.5,
+     "vertices": [
+      {
+       "id": "h6u8h8aiehfa8twzg3cyff32c"
+      },
+      {
+       "id": "fq2em227ungmgkhns0t6gbuyb"
+      }
+     ],
+     "openings": []
+    },
+    {
+     "id": "b82eg0r1wf2cztztinnzdk9xb",
+     "type": "wall",
+     "thickness": 0.16,
+     "centerLineBias": 0.5,
+     "vertices": [
+      {
+       "id": "bu1k7htciqbrn7ccsq55wr7yc"
+      },
+      {
+       "id": "na501eu0x8f46zmx458dea75d"
+      }
+     ],
+     "openings": []
+    },
+    {
+     "id": "gr7upyr91f25ezuc179yig1wd",
+     "type": "wall",
+     "thickness": 0.19,
+     "centerLineBias": 0.5700000000000001,
+     "vertices": [
+      {
+       "id": "7p44uqh8s2wn0kwhurxa77x7a"
+      },
+      {
+       "id": "c78ss979m9hyn9api0ut4g58a"
+      }
+     ],
+     "openings": []
+    },
+    {
+     "id": "xgg610w1m12qteimbrezpxatd",
+     "type": "wall",
+     "thickness": 0.16,
+     "centerLineBias": 0.5,
+     "vertices": [
+      {
+       "id": "tdu0pq9minxz4p8ftmkfapcid"
+      },
+      {
+       "id": "zi4bf6pbtpq1u8grygm1gx6hc"
+      }
+     ],
+     "openings": []
+    },
+    {
+     "id": "x8rmnziknrh1tzucin789f02a",
+     "type": "wall",
+     "thickness": 0.16,
+     "centerLineBias": 0.5,
+     "vertices": [
+      {
+       "id": "rbt8qkuapafgh9wb0hseausba"
+      },
+      {
+       "id": "tdu0pq9minxz4p8ftmkfapcid"
+      }
+     ],
+     "openings": [
+      {
+       "id": "b1psesahfrnqhb3i61spt74eb",
+       "type": "doorway",
+       "width": 0.9162791673186398,
+       "height": 2.0885368287563324,
+       "lowerElevation": -0.007641911506652832,
+       "relativeCenter": 0.4696049935121114
+      }
+     ]
+    },
+    {
+     "id": "y8kr2s2h8w9gicbazdxmgi1za",
+     "type": "wall",
+     "thickness": 0.17,
+     "centerLineBias": 0.5,
+     "vertices": [
+      {
+       "id": "autrbeyh05zkn3tziicus06da"
+      },
+      {
+       "id": "zawfaei16awtz628fezszexsa"
+      }
+     ],
+     "openings": []
+    },
+    {
+     "id": "7rq2z9w0uniqf2ry3396pwmcd",
+     "type": "wall",
+     "thickness": 0.16,
+     "centerLineBias": 0.5,
+     "vertices": [
+      {
+       "id": "fq2em227ungmgkhns0t6gbuyb"
+      },
+      {
+       "id": "ze7smfger80m2zitbatwi2ehd"
+      }
+     ],
+     "openings": []
+    },
+    {
+     "id": "986kiwbmeckq3kd315ywiz1nb",
+     "type": "wall",
+     "thickness": 0.16,
+     "centerLineBias": 0.5,
+     "vertices": [
+      {
+       "id": "zawfaei16awtz628fezszexsa"
+      },
+      {
+       "id": "zi4bf6pbtpq1u8grygm1gx6hc"
+      }
+     ],
+     "openings": []
+    },
+    {
+     "id": "a1xfi6dtdn4nb18m0buczpacc",
+     "type": "wall",
+     "thickness": 0.17,
+     "centerLineBias": 0.5,
+     "vertices": [
+      {
+       "id": "y4rb4ebktx3f421igf5mq956a"
+      },
+      {
+       "id": "rbt8qkuapafgh9wb0hseausba"
+      }
+     ],
+     "openings": []
+    },
+    {
+     "id": "h1iz903cdmqxgknrqs4rddyyc",
+     "type": "wall",
+     "thickness": 0.16,
+     "centerLineBias": 0.5,
+     "vertices": [
+      {
+       "id": "kgmwpq71b1zrrwqgc7s9h5nsb"
+      },
+      {
+       "id": "5ug5rcuwwq98tt6ekw6iary5d"
+      }
+     ],
+     "openings": [
+      {
+       "id": "zfq9u3wbydd60umurt7cnc5ud",
+       "type": "doorway",
+       "width": 0.7093539051159051,
+       "height": 1.9890970587730408,
+       "lowerElevation": -0.03876852989196777,
+       "relativeCenter": 0.38821995895075506
+      }
+     ]
+    },
+    {
+     "id": "n9pq9yzas4gn23p0rkie2e0fd",
+     "type": "wall",
+     "thickness": 0.16,
+     "centerLineBias": 0.5,
+     "vertices": [
+      {
+       "id": "2xxuign3k7tie0tnqq2sg56sa"
+      },
+      {
+       "id": "ze7smfger80m2zitbatwi2ehd"
+      }
+     ],
+     "openings": []
+    },
+    {
+     "id": "rh5a3qwb3k9w6x9iuhday89hc",
+     "type": "wall",
+     "thickness": 0.16,
+     "centerLineBias": 0.5,
+     "vertices": [
+      {
+       "id": "q30te93kytme6fexxa44kgq4d"
+      },
+      {
+       "id": "9iiwfszsdh3xcgdiqgt4dcemd"
+      }
+     ],
+     "openings": []
+    },
+    {
+     "id": "u9793cgwafmu2ymuxhge6eb7b",
+     "type": "wall",
+     "thickness": 0.2,
+     "centerLineBias": 0.5,
+     "vertices": [
+      {
+       "id": "52xwm249b9ie7tx4ek4bnhrad"
+      },
+      {
+       "id": "3wimcyrmyf3nqdnzxasxsr4ba"
+      }
+     ],
+     "openings": []
+    },
+    {
+     "id": "0hsgbmf80tun0wcxi034nf17c",
+     "type": "wall",
+     "thickness": 0.17,
+     "centerLineBias": 0.5,
+     "vertices": [
+      {
+       "id": "y4rb4ebktx3f421igf5mq956a"
+      },
+      {
+       "id": "0d5b59qge9kk71p8ahcpxyipc"
+      }
+     ],
+     "openings": [
+      {
+       "id": "nhdd5utggn12634d5a6y4b9zb",
+       "type": "doorway",
+       "width": 0.8307654361561729,
+       "height": 2.111999988555908,
+       "lowerElevation": -0.019999980926513672,
+       "relativeCenter": 0.5432981685790216
+      }
+     ]
+    },
+    {
+     "id": "9sbccw3trsas38217y6azhgtc",
+     "type": "wall",
+     "thickness": 0.17,
+     "centerLineBias": 0.5,
+     "vertices": [
+      {
+       "id": "2xxuign3k7tie0tnqq2sg56sa"
+      },
+      {
+       "id": "m74hd4kwat7t9g4xr4sm567rc"
+      }
+     ],
+     "openings": []
+    }
+   ],
+   "rooms": [
+    {
+     "id": "b2kez6wsw32fm2x3ui593u3hc",
+     "index": null,
+     "label": null,
+     "meshId": 18,
+     "classifications": [
+      {
+       "label": "Void"
+      }
+     ],
+     "dimensionEstimates": {
+      "area": 1.2626039821117558,
+      "areaIndoor": null,
+      "areaIndoorWithWalls": null,
+      "width": 1.257961894866467,
+      "depth": 1.0036306430569455,
+      "height": null,
+      "lowerElevation": null,
+      "units": "metric",
+      "widthData": {
+       "points": [
+        {
+         "x": 4.096152513905185,
+         "y": -3.0860156762869555
+        },
+        {
+         "x": 5.354106579188576,
+         "y": -3.0904539837371385
+        }
+       ]
+      },
+      "depthData": {
+       "points": [
+        {
+         "x": 4.724381624044215,
+         "y": -2.591422576624379
+        },
+        {
+         "x": 4.720845108655775,
+         "y": -3.5950469888134235
+        }
+       ]
+      }
+     },
+     "dimensions": null,
+     "ceiling": {
+      "minHeight": null,
+      "maxHeight": null
+     },
+     "boundary": {
+      "edges": [
+       {
+        "id": "4b4egbqwundznb87h1i8is49d"
+       },
+       {
+        "id": "57cmzmmtmwrskyby4ihneipfb"
+       },
+       {
+        "id": "7rq2z9w0uniqf2ry3396pwmcd"
+       },
+       {
+        "id": "n9pq9yzas4gn23p0rkie2e0fd"
+       }
+      ]
+     },
+     "holes": []
+    },
+    {
+     "id": "n2yqr30509t7i8whfdf2htwic",
+     "index": null,
+     "label": null,
+     "meshId": 20,
+     "classifications": [
+      {
+       "label": "Void"
+      }
+     ],
+     "dimensionEstimates": {
+      "area": 0.05635424911870712,
+      "areaIndoor": null,
+      "areaIndoorWithWalls": null,
+      "width": null,
+      "depth": null,
+      "height": null,
+      "lowerElevation": null,
+      "units": "metric",
+      "widthData": {
+       "points": []
+      },
+      "depthData": {
+       "points": []
+      }
+     },
+     "dimensions": null,
+     "ceiling": {
+      "minHeight": null,
+      "maxHeight": null
+     },
+     "boundary": {
+      "edges": [
+       {
+        "id": "y3sdb6thewun3qzqp3wrh78xd"
+       },
+       {
+        "id": "8ku6a1u6gi7wz6czqt42hh64b"
+       },
+       {
+        "id": "fn8p83x6731ikg2ztn6c5p9nd"
+       },
+       {
+        "id": "a1xfi6dtdn4nb18m0buczpacc"
+       }
+      ]
+     },
+     "holes": []
+    },
+    {
+     "id": "613htqkzf66zz7hf7n8kzszed",
+     "index": 0,
+     "label": null,
+     "meshId": 2,
+     "classifications": [
+      {
+       "label": "Living Room"
+      }
+     ],
+     "dimensionEstimates": {
+      "area": 23.698830392792523,
+      "areaIndoor": 23.698830392792523,
+      "areaIndoorWithWalls": 26.020234883077737,
+      "width": null,
+      "depth": null,
+      "height": 2.5399999618530273,
+      "lowerElevation": -0.1465,
+      "units": "metric",
+      "widthData": {
+       "points": []
+      },
+      "depthData": {
+       "points": []
+      }
+     },
+     "dimensions": {
+      "areaFloor": 24.6643009185791,
+      "areaFloorIndoor": 24.6643009185791,
+      "areaCeiling": null,
+      "areaWall": 98.1233901977539,
+      "width": 4.71384334564209,
+      "depth": 4.333900451660156,
+      "height": null,
+      "volume": null
+     },
+     "ceiling": {
+      "minHeight": 8.326590405859948,
+      "maxHeight": 8.326590405859948
+     },
+     "boundary": {
+      "edges": [
+       {
+        "id": "kb3ug90ys0n624fak8z0uggyd"
+       },
+       {
+        "id": "z39mxa90hdrcbt2gyr1yft57d"
+       },
+       {
+        "id": "kdutb02nrsdubis3bsq25k3mb"
+       },
+       {
+        "id": "y6ub44ygpabeudkf11040k3hc"
+       },
+       {
+        "id": "aqb62xi13awz5zh6tyie3ag1b"
+       },
+       {
+        "id": "0zw0pkr988ba7rwfhpi9wsn5a"
+       },
+       {
+        "id": "1zfpae6fm1r4n2wtasnucyasb"
+       },
+       {
+        "id": "b82eg0r1wf2cztztinnzdk9xb"
+       },
+       {
+        "id": "7rq2z9w0uniqf2ry3396pwmcd"
+       },
+       {
+        "id": "n9pq9yzas4gn23p0rkie2e0fd"
+       },
+       {
+        "id": "rh5a3qwb3k9w6x9iuhday89hc"
+       },
+       {
+        "id": "9sbccw3trsas38217y6azhgtc"
+       }
+      ]
+     },
+     "holes": []
+    },
+    {
+     "id": "cdz3fkt38kae7tapstpt0eaeb",
+     "index": 1,
+     "label": null,
+     "meshId": 3,
+     "classifications": [
+      {
+       "label": "Bedroom"
+      }
+     ],
+     "dimensionEstimates": {
+      "area": 16.71975844208257,
+      "areaIndoor": 16.71975844208257,
+      "areaIndoorWithWalls": 18.782328549130433,
+      "width": 3.537299195952645,
+      "depth": 4.726700687877705,
+      "height": 2.509999990463257,
+      "lowerElevation": -0.023,
+      "units": "metric",
+      "widthData": {
+       "points": [
+        {
+         "x": -2.3735371759893775,
+         "y": -3.1217419358678318
+        },
+        {
+         "x": 1.163739955420749,
+         "y": -3.1342358259816065
+        }
+       ]
+      },
+      "depthData": {
+       "points": [
+        {
+         "x": -0.5940573838277796,
+         "y": -0.7646618102585458
+        },
+        {
+         "x": -0.610772817099285,
+         "y": -5.491332941940347
+        }
+       ]
+      }
+     },
+     "dimensions": {
+      "areaFloor": 17.286399841308594,
+      "areaFloorIndoor": 17.286399841308594,
+      "areaCeiling": null,
+      "areaWall": 71.07990264892578,
+      "width": 3.535924196243286,
+      "depth": 4.708033084869385,
+      "height": null,
+      "volume": null
+     },
+     "ceiling": {
+      "minHeight": 8.223135289893895,
+      "maxHeight": 8.223135289893895
+     },
+     "boundary": {
+      "edges": [
+       {
+        "id": "9ybr30mecnp365wpz1xnrx09c"
+       },
+       {
+        "id": "xgg610w1m12qteimbrezpxatd"
+       },
+       {
+        "id": "x8rmnziknrh1tzucin789f02a"
+       },
+       {
+        "id": "986kiwbmeckq3kd315ywiz1nb"
+       },
+       {
+        "id": "a1xfi6dtdn4nb18m0buczpacc"
+       },
+       {
+        "id": "0hsgbmf80tun0wcxi034nf17c"
+       }
+      ]
+     },
+     "holes": []
+    },
+    {
+     "id": "xy2x8mpaaqknp7q2c3nnbw1ma",
+     "index": 2,
+     "label": null,
+     "meshId": 4,
+     "classifications": [
+      {
+       "label": "Bedroom"
+      }
+     ],
+     "dimensionEstimates": {
+      "area": 8.105544035187634,
+      "areaIndoor": 8.105544035187634,
+      "areaIndoorWithWalls": 9.348507476765457,
+      "width": 2.5922632292770302,
+      "depth": 3.1268083850440096,
+      "height": 2.4700000286102295,
+      "lowerElevation": -0.174,
+      "units": "metric",
+      "widthData": {
+       "points": [
+        {
+         "x": 1.3301978217221802,
+         "y": -4.137868084974838
+        },
+        {
+         "x": 3.922444996862184,
+         "y": -4.146991288384179
+        }
+       ]
+      },
+      "depthData": {
+       "points": [
+        {
+         "x": 2.620791635575898,
+         "y": -5.710834679145142
+        },
+        {
+         "x": 2.6317941990368583,
+         "y": -2.584045651983441
+        }
+       ]
+      }
+     },
+     "dimensions": {
+      "areaFloor": 8.609700202941895,
+      "areaFloorIndoor": 8.609700202941895,
+      "areaCeiling": null,
+      "areaWall": 44.2802619934082,
+      "width": 3.206670045852661,
+      "depth": null,
+      "height": null,
+      "volume": null
+     },
+     "ceiling": {
+      "minHeight": 8.131482194634229,
+      "maxHeight": 8.131482194634229
+     },
+     "boundary": {
+      "edges": [
+       {
+        "id": "ga62kwy6gyxsywtihb72k5fzb"
+       },
+       {
+        "id": "4b4egbqwundznb87h1i8is49d"
+       },
+       {
+        "id": "nxwkqtz43q3sq3633hgzmnxib"
+       },
+       {
+        "id": "9ybr30mecnp365wpz1xnrx09c"
+       },
+       {
+        "id": "y8kr2s2h8w9gicbazdxmgi1za"
+       },
+       {
+        "id": "9sbccw3trsas38217y6azhgtc"
+       }
+      ]
+     },
+     "holes": []
+    },
+    {
+     "id": "tt6gm2a0463x9wmnx7rn6gugc",
+     "index": 3,
+     "label": null,
+     "meshId": 5,
+     "classifications": [
+      {
+       "label": "Hallway"
+      }
+     ],
+     "dimensionEstimates": {
+      "area": 3.9972682387725857,
+      "areaIndoor": 3.9972682387725857,
+      "areaIndoorWithWalls": 4.867012598372195,
+      "width": 4.020207183912721,
+      "depth": 0.9929164902438115,
+      "height": 2.5399999618530273,
+      "lowerElevation": -0.07,
+      "units": "metric",
+      "widthData": {
+       "points": [
+        {
+         "x": 5.358238558752617,
+         "y": -1.922207290972501
+        },
+        {
+         "x": 1.3380564191676223,
+         "y": -1.9080169370211655
+        }
+       ]
+      },
+      "depthData": {
+       "points": [
+        {
+         "x": 3.347414698724693,
+         "y": -1.4136287125077267
+        },
+        {
+         "x": 3.3439164554668466,
+         "y": -2.4065390402273037
+        }
+       ]
+      }
+     },
+     "dimensions": {
+      "areaFloor": 4.957099914550781,
+      "areaFloorIndoor": 4.957099914550781,
+      "areaCeiling": null,
+      "areaWall": 26.103681564331055,
+      "width": 4.002984046936035,
+      "depth": 0.9939163327217102,
+      "height": 2.5399999618530273,
+      "volume": 12.591033935546875
+     },
+     "ceiling": {
+      "minHeight": 8.331351371013223,
+      "maxHeight": 8.331351371013223
+     },
+     "boundary": {
+      "edges": [
+       {
+        "id": "ga62kwy6gyxsywtihb72k5fzb"
+       },
+       {
+        "id": "z39mxa90hdrcbt2gyr1yft57d"
+       },
+       {
+        "id": "fn8p83x6731ikg2ztn6c5p9nd"
+       },
+       {
+        "id": "w5f9trz2wkdw8un18kgis8sra"
+       },
+       {
+        "id": "0y3g7sue8ph7ty8ytx1y7x1sb"
+       },
+       {
+        "id": "57cmzmmtmwrskyby4ihneipfb"
+       },
+       {
+        "id": "0hsgbmf80tun0wcxi034nf17c"
+       }
+      ]
+     },
+     "holes": []
+    },
+    {
+     "id": "h26t7ky77ew74yb0pg8qqf5rd",
+     "index": 4,
+     "label": null,
+     "meshId": 6,
+     "classifications": [
+      {
+       "label": "Staircase"
+      }
+     ],
+     "dimensionEstimates": {
+      "area": 5.978397597233677,
+      "areaIndoor": 5.978397597233677,
+      "areaIndoorWithWalls": 7.522612594865773,
+      "width": 1.044234505805081,
+      "depth": 5.723696162113077,
+      "height": null,
+      "lowerElevation": -0.058,
+      "units": "metric",
+      "widthData": {
+       "points": [
+        {
+         "x": 10.35108119720215,
+         "y": -2.356120183130477
+        },
+        {
+         "x": 11.395309317107497,
+         "y": -2.3597721295877836
+        }
+       ]
+      },
+      "depthData": {
+       "points": [
+        {
+         "x": 10.90266544141415,
+         "y": 0.5037996840979297
+        },
+        {
+         "x": 10.882722258481364,
+         "y": -5.219861733704706
+        }
+       ]
+      }
+     },
+     "dimensions": {
+      "areaFloor": 6.094699859619141,
+      "areaFloorIndoor": 6.094699859619141,
+      "areaCeiling": null,
+      "areaWall": 35.27116012573242,
+      "width": 0.9948712587356567,
+      "depth": 5.716765880584717,
+      "height": null,
+      "volume": null
+     },
+     "ceiling": {
+      "minHeight": -0.6754989915275573,
+      "maxHeight": -0.6754989915275573
+     },
+     "boundary": {
+      "edges": [
+       {
+        "id": "qiwtegdh3xyfr3pysemxeuk7a"
+       },
+       {
+        "id": "54ceqxn60z2ru6fgs4bn99isa"
+       },
+       {
+        "id": "x6ut7654180h2ty887640sdta"
+       },
+       {
+        "id": "aqb62xi13awz5zh6tyie3ag1b"
+       },
+       {
+        "id": "qq9kkwwd3pdf2ah43aearfi3a"
+       }
+      ]
+     },
+     "holes": []
+    },
+    {
+     "id": "3m54yff1z7crxaywd8if9rb0d",
+     "index": 5,
+     "label": null,
+     "meshId": 7,
+     "classifications": [
+      {
+       "label": "Closet"
+      }
+     ],
+     "dimensionEstimates": {
+      "area": 4.401025524470538,
+      "areaIndoor": 4.401025524470538,
+      "areaIndoorWithWalls": 5.91316000847352,
+      "width": 3.7561335925592396,
+      "depth": 1.1698616232417278,
+      "height": 2.200000047683716,
+      "lowerElevation": -0.011,
+      "units": "metric",
+      "widthData": {
+       "points": [
+        {
+         "x": 1.4735771293194861,
+         "y": -0.027064767475568074
+        },
+        {
+         "x": -2.282532776136842,
+         "y": -0.013725229071390954
+        }
+       ]
+      },
+      "depthData": {
+       "points": [
+        {
+         "x": -0.43240804356154516,
+         "y": 0.5646364268114202
+        },
+        {
+         "x": -0.43654738305976837,
+         "y": -0.605217873262862
+        }
+       ]
+      }
+     },
+     "dimensions": {
+      "areaFloor": 4.730299949645996,
+      "areaFloorIndoor": 4.730299949645996,
+      "areaCeiling": null,
+      "areaWall": 28.271223068237305,
+      "width": 3.7570877075195312,
+      "depth": 1.1511750221252441,
+      "height": 2.200000047683716,
+      "volume": 10.406660079956055
+     },
+     "ceiling": {
+      "minHeight": 7.205195170261674,
+      "maxHeight": 7.205195170261674
+     },
+     "boundary": {
+      "edges": [
+       {
+        "id": "6ab7tas6uucdeg6x5pwurh5yb"
+       },
+       {
+        "id": "9iira36rwa8xxcak5e7b243fa"
+       },
+       {
+        "id": "8ku6a1u6gi7wz6czqt42hh64b"
+       },
+       {
+        "id": "kn0e35e677hf8xqxr78zxkxhd"
+       },
+       {
+        "id": "x8rmnziknrh1tzucin789f02a"
+       },
+       {
+        "id": "u9793cgwafmu2ymuxhge6eb7b"
+       }
+      ]
+     },
+     "holes": []
+    },
+    {
+     "id": "2qdmc5i9byxi79ry1pxdkqzea",
+     "index": 6,
+     "label": null,
+     "meshId": 8,
+     "classifications": [
+      {
+       "label": "Hallway"
+      }
+     ],
+     "dimensionEstimates": {
+      "area": 4.351403488573276,
+      "areaIndoor": 4.351403488573276,
+      "areaIndoorWithWalls": 5.440807511258529,
+      "width": 2.4552740415973493,
+      "depth": 1.7699616295813856,
+      "height": 2.200000047683716,
+      "lowerElevation": -0.048,
+      "units": "metric",
+      "widthData": {
+       "points": [
+        {
+         "x": 4.170963420584343,
+         "y": -0.3715147590909662
+        },
+        {
+         "x": 6.626222381456865,
+         "y": -0.38012024553664536
+        }
+       ]
+      },
+      "depthData": {
+       "points": [
+        {
+         "x": 5.399172587487728,
+         "y": 0.509157191363811
+        },
+        {
+         "x": 5.393012531894289,
+         "y": -1.26079371866321
+        }
+       ]
+      }
+     },
+     "dimensions": {
+      "areaFloor": 4.452000141143799,
+      "areaFloorIndoor": 4.452000141143799,
+      "areaCeiling": null,
+      "areaWall": 25.612712860107422,
+      "width": 2.4470036029815674,
+      "depth": 1.7410386800765991,
+      "height": null,
+      "volume": null
+     },
+     "ceiling": {
+      "minHeight": 7.236222136995047,
+      "maxHeight": 7.236222136995047
+     },
+     "boundary": {
+      "edges": [
+       {
+        "id": "bkkukq8h3rx9gbng01z8at0ka"
+       },
+       {
+        "id": "awbys8cfazezi3d9zknww0yxd"
+       },
+       {
+        "id": "0y3g7sue8ph7ty8ytx1y7x1sb"
+       },
+       {
+        "id": "2qx32ws1xb5ges2i1p249g5fd"
+       },
+       {
+        "id": "gr7upyr91f25ezuc179yig1wd"
+       },
+       {
+        "id": "rh5a3qwb3k9w6x9iuhday89hc"
+       }
+      ]
+     },
+     "holes": []
+    },
+    {
+     "id": "a5f9age4zzxewres6iqux2emc",
+     "index": 7,
+     "label": null,
+     "meshId": 9,
+     "classifications": [
+      {
+       "label": "Bathroom"
+      }
+     ],
+     "dimensionEstimates": {
+      "area": 3.4910184809111455,
+      "areaIndoor": 3.4910184809111455,
+      "areaIndoorWithWalls": 4.652423454147631,
+      "width": 2.3052880368010564,
+      "depth": 1.5114558869539754,
+      "height": 2.2100000381469727,
+      "lowerElevation": -0.031,
+      "units": "metric",
+      "widthData": {
+       "points": [
+        {
+         "x": 3.977385128296096,
+         "y": -0.44914203503752925
+        },
+        {
+         "x": 1.672111434591213,
+         "y": -0.44101001620363056
+        }
+       ]
+      },
+      "depthData": {
+       "points": [
+        {
+         "x": 2.8317364273887864,
+         "y": 0.3616387152285861
+        },
+        {
+         "x": 2.826419524030634,
+         "y": -1.1498078199642765
+        }
+       ]
+      }
+     },
+     "dimensions": {
+      "areaFloor": 3.670099973678589,
+      "areaFloorIndoor": 3.670099973678589,
+      "areaCeiling": null,
+      "areaWall": 22.787391662597656,
+      "width": 2.3361380100250244,
+      "depth": 1.5942326784133911,
+      "height": null,
+      "volume": null
+     },
+     "ceiling": {
+      "minHeight": 7.242995296745449,
+      "maxHeight": 7.242995296745449
+     },
+     "boundary": {
+      "edges": [
+       {
+        "id": "dbdmbz90k79xu7pntrxqhgecd"
+       },
+       {
+        "id": "y3sdb6thewun3qzqp3wrh78xd"
+       },
+       {
+        "id": "w5f9trz2wkdw8un18kgis8sra"
+       },
+       {
+        "id": "gr7upyr91f25ezuc179yig1wd"
+       },
+       {
+        "id": "u9793cgwafmu2ymuxhge6eb7b"
+       }
+      ]
+     },
+     "holes": []
+    },
+    {
+     "id": "19ab05tns5h6y4qm42esqqpea",
+     "index": 8,
+     "label": null,
+     "meshId": 10,
+     "classifications": [
+      {
+       "label": "Closet"
+      }
+     ],
+     "dimensionEstimates": {
+      "area": 1.8437601076578216,
+      "areaIndoor": 1.8437601076578216,
+      "areaIndoorWithWalls": 2.553673308114088,
+      "width": 1.173710328521086,
+      "depth": 1.5709030463523368,
+      "height": 2.119999885559082,
+      "lowerElevation": -0.063,
+      "units": "metric",
+      "widthData": {
+       "points": [
+        {
+         "x": 9.131577997926371,
+         "y": -0.48798205690461594
+        },
+        {
+         "x": 7.957874688992621,
+         "y": -0.4839227620100862
+        }
+       ]
+      },
+      "depthData": {
+       "points": [
+        {
+         "x": 8.547399585715006,
+         "y": 0.2994255138372306
+        },
+        {
+         "x": 8.542043921256898,
+         "y": -1.2714684029812362
+        }
+       ]
+      }
+     },
+     "dimensions": {
+      "areaFloor": 2.125499963760376,
+      "areaFloorIndoor": 2.125499963760376,
+      "areaCeiling": null,
+      "areaWall": 12.748995780944824,
+      "width": 1.173416018486023,
+      "depth": 1.5309159755706787,
+      "height": null,
+      "volume": null
+     },
+     "ceiling": {
+      "minHeight": 6.943932929747104,
+      "maxHeight": 6.943932929747104
+     },
+     "boundary": {
+      "edges": [
+       {
+        "id": "cnwkhs1e1r5m3s1htgx9ew4db"
+       },
+       {
+        "id": "wnzrpte4rtyrzr56ehuycb4mc"
+       },
+       {
+        "id": "0zw0pkr988ba7rwfhpi9wsn5a"
+       },
+       {
+        "id": "b82eg0r1wf2cztztinnzdk9xb"
+       },
+       {
+        "id": "h1iz903cdmqxgknrqs4rddyyc"
+       }
+      ]
+     },
+     "holes": []
+    },
+    {
+     "id": "m8npxsuk79xy21dd09x9wtped",
+     "index": 9,
+     "label": null,
+     "meshId": 11,
+     "classifications": [
+      {
+       "label": "Hallway"
+      }
+     ],
+     "dimensionEstimates": {
+      "area": 1.1656543767589018,
+      "areaIndoor": 1.1656543767589018,
+      "areaIndoorWithWalls": 1.618287572691194,
+      "width": 0.9660624887313871,
+      "depth": 1.20614966828137,
+      "height": 2.119999885559082,
+      "lowerElevation": -0.052,
+      "units": "metric",
+      "widthData": {
+       "points": [
+        {
+         "x": 9.292922188281793,
+         "y": -0.09364894086199771
+        },
+        {
+         "x": 10.258978805626475,
+         "y": -0.09701705879818645
+        }
+       ]
+      },
+      "depthData": {
+       "points": [
+        {
+         "x": 9.763353823415095,
+         "y": -0.6983662603895943
+        },
+        {
+         "x": 9.767563814791032,
+         "y": 0.5077760605111662
+        }
+       ]
+      }
+     },
+     "dimensions": {
+      "areaFloor": 1.4305000305175781,
+      "areaFloorIndoor": 1.4305000305175781,
+      "areaCeiling": null,
+      "areaWall": 5.813162803649902,
+      "width": 0.9223684072494507,
+      "depth": 1.1508086919784546,
+      "height": 2.119999885559082,
+      "volume": 3.0326600074768066
+     },
+     "ceiling": {
+      "minHeight": 7.007573454380632,
+      "maxHeight": 7.007573454380632
+     },
+     "boundary": {
+      "edges": [
+       {
+        "id": "kdutb02nrsdubis3bsq25k3mb"
+       },
+       {
+        "id": "mp4sk319i33bxmr0rex7ybxkc"
+       },
+       {
+        "id": "uybzcfsdddcgkq8n1gdd6stpd"
+       },
+       {
+        "id": "x6ut7654180h2ty887640sdta"
+       },
+       {
+        "id": "h1iz903cdmqxgknrqs4rddyyc"
+       }
+      ]
+     },
+     "holes": []
+    }
+   ]
+  },
+  {
+   "id": "pd0i1c4yq9w0y2zsb07ed23sb",
+   "label": "Floor 2",
+   "sequence": 1,
+   "meshId": 1,
+   "dimensionEstimates": {
+    "area": 66.09015484093851,
+    "areaIndoor": 66.09015484093851,
+    "areaIndoorWithWalls": 75.67645808273778,
+    "width": null,
+    "depth": null,
+    "height": null,
+    "lowerElevation": null,
+    "units": "metric",
+    "widthData": null,
+    "depthData": null
+   },
+   "vertices": [
+    {
+     "id": "faaauzkpitfgmqtxdfcwqfk1a",
+     "position": {
+      "x": 2.2812888830099296,
+      "y": -2.2210078203607724
+     }
+    },
+    {
+     "id": "ia7tnrbi09hkxb59yn97p68ea",
+     "position": {
+      "x": 2.9808307654460444,
+      "y": -1.3331274234953456
+     }
+    },
+    {
+     "id": "y2echfyazixbqys8778yb2xca",
+     "position": {
+      "x": -1.899643255981462,
+      "y": -5.56681886781391
+     }
+    },
+    {
+     "id": "bunaw2dyp42s9bie778ifia0a",
+     "position": {
+      "x": 1.5533223361948352,
+      "y": -2.218458203318456
+     }
+    },
+    {
+     "id": "dkunk4pinak98xqmpetbi7x8d",
+     "position": {
+      "x": 7.693511931780665,
+      "y": -5.411159291724861
+     }
+    },
+    {
+     "id": "hb96euyn1qzs3z5hh2nbkt1eb",
+     "position": {
+      "x": -1.8773157776638234,
+      "y": 0.7705314973884957
+     }
+    },
+    {
+     "id": "ukt5ni5spguwhghdgh045t7ma",
+     "position": {
+      "x": 3.9607343398879498,
+      "y": -5.0367770244568435
+     }
+    },
+    {
+     "id": "uuu0x9fctiuezsa20pf9ia1gb",
+     "position": {
+      "x": 11.497485403963557,
+      "y": -1.3378261946186443
+     }
+    },
+    {
+     "id": "3k4bmgx5mkfxss7r986b1pz9b",
+     "position": {
+      "x": 10.318034343236976,
+      "y": -0.06923038938369638
+     }
+    },
+    {
+     "id": "9uh1yf9bgdsxygpaqpxqn0kib",
+     "position": {
+      "x": 3.970520749852524,
+      "y": -2.226918100309188
+     }
+    },
+    {
+     "id": "cm86ytzeg4db6hhu8tg8t0h0d",
+     "position": {
+      "x": 6.96598011110076,
+      "y": -5.408599808654296
+     }
+    },
+    {
+     "id": "gwafem59wizp33bi15w53ytmb",
+     "position": {
+      "x": 10.313621429186378,
+      "y": -1.3336922271724256
+     }
+    },
+    {
+     "id": "n4y3hq4w7z7mg109ue3yuaq0c",
+     "position": {
+      "x": 10.299721953103512,
+      "y": -5.298059029819946
+     }
+    },
+    {
+     "id": "pmk9yka4g0caynykwp1421msb",
+     "position": {
+      "x": 1.5414390796650705,
+      "y": -5.5789448375278425
+     }
+    },
+    {
+     "id": "ywdricibx83xybu13pt8wr97b",
+     "position": {
+      "x": 6.964517532160471,
+      "y": -5.806062886521069
+     }
+    },
+    {
+     "id": "5wp8xfa8hgnbfp4ucm4drakpb",
+     "position": {
+      "x": 2.291764451615022,
+      "y": 0.7558582479382885
+     }
+    },
+    {
+     "id": "6cynetq0zyu1h49n9qatcrsqc",
+     "position": {
+      "x": 11.483619440870648,
+      "y": -5.302211547502828
+     }
+    },
+    {
+     "id": "edy165c4qxezuabmgcuy5y21d",
+     "position": {
+      "x": 3.3499414053234235,
+      "y": -2.2247451431080467
+     }
+    },
+    {
+     "id": "up5zsbanfdpq0tgdrtrtgh50a",
+     "position": {
+      "x": 3.966911410283617,
+      "y": -3.2616658526879228
+     }
+    },
+    {
+     "id": "8prkzta06zaei1d6nbfdip5na",
+     "position": {
+      "x": 5.593604722354764,
+      "y": 0.5444409811498768
+     }
+    },
+    {
+     "id": "965h4m2hxgzw9nadg24ewynyb",
+     "position": {
+      "x": 0.8410730031007498,
+      "y": -2.853174684790727
+     }
+    },
+    {
+     "id": "tqii1fft43q9ddmunwm4a5mrc",
+     "position": {
+      "x": 2.987478353827383,
+      "y": 0.5536251618267191
+     }
+    },
+    {
+     "id": "bg2ge5fzm7af1ce3ad1cf67yd",
+     "position": {
+      "x": 1.5496519003872302,
+      "y": -3.2532051081272892
+     }
+    },
+    {
+     "id": "d0b4nqtteuuynkb0cac74acnc",
+     "position": {
+      "x": 3.959470176178204,
+      "y": -5.398014303375668
+     }
+    },
+    {
+     "id": "irrzpipeb31p63ksxkqqa1rzc",
+     "position": {
+      "x": 7.6920571521261065,
+      "y": -5.808609388534824
+     }
+    },
+    {
+     "id": "g12705xzddq60f0mkws1tmy3d",
+     "position": {
+      "x": 3.353069987587232,
+      "y": -1.334420899372031
+     }
+    },
+    {
+     "id": "g14n2nbqeuhagcgq05371mexa",
+     "position": {
+      "x": 5.591453556489439,
+      "y": -0.05266439718006424
+     }
+    },
+    {
+     "id": "g9dccxz87it3nf2zy6wraa0ad",
+     "position": {
+      "x": 10.299290647099044,
+      "y": -5.420332234961736
+     }
+    },
+    {
+     "id": "412p83mdw129fq5d8ab0u5s6c",
+     "position": {
+      "x": 2.3743603230279064,
+      "y": -5.031224361758791
+     }
+    },
+    {
+     "id": "91ybabqi7marwu2um7m9n4u8d",
+     "position": {
+      "x": 2.3805399533785847,
+      "y": -3.2561337066925593
+     }
+    }
+   ],
+   "edges": [
+    {
+     "id": "h2ihbdfmphi13eg9sc9zzs4zc",
+     "type": "wall",
+     "thickness": 0.16,
+     "centerLineBias": 0.5,
+     "vertices": [
+      {
+       "id": "g9dccxz87it3nf2zy6wraa0ad"
+      },
+      {
+       "id": "dkunk4pinak98xqmpetbi7x8d"
+      }
+     ],
+     "openings": []
+    },
+    {
+     "id": "ktsawhwne50sb5weeq45ytxrd",
+     "type": "wall",
+     "thickness": 0.15,
+     "centerLineBias": 0.5,
+     "vertices": [
+      {
+       "id": "9uh1yf9bgdsxygpaqpxqn0kib"
+      },
+      {
+       "id": "edy165c4qxezuabmgcuy5y21d"
+      }
+     ],
+     "openings": []
+    },
+    {
+     "id": "22fr3w9ue2bt9s1n92r6dnpyc",
+     "type": "wall",
+     "thickness": 0.16,
+     "centerLineBias": 0.5,
+     "vertices": [
+      {
+       "id": "g14n2nbqeuhagcgq05371mexa"
+      },
+      {
+       "id": "8prkzta06zaei1d6nbfdip5na"
+      }
+     ],
+     "openings": []
+    },
+    {
+     "id": "6tuyqfwm8yny19hhnb7zxaama",
+     "type": "wall",
+     "thickness": 0.16,
+     "centerLineBias": 0.5,
+     "vertices": [
+      {
+       "id": "91ybabqi7marwu2um7m9n4u8d"
+      },
+      {
+       "id": "412p83mdw129fq5d8ab0u5s6c"
+      }
+     ],
+     "openings": []
+    },
+    {
+     "id": "p3mwefdrbkkibc9s938y1f2wb",
+     "type": "wall",
+     "thickness": 0.16,
+     "centerLineBias": 0.5,
+     "vertices": [
+      {
+       "id": "8prkzta06zaei1d6nbfdip5na"
+      },
+      {
+       "id": "tqii1fft43q9ddmunwm4a5mrc"
+      }
+     ],
+     "openings": []
+    },
+    {
+     "id": "tb1ch61fp862esryzn4i3swca",
+     "type": "wall",
+     "thickness": 0.16,
+     "centerLineBias": 0.5,
+     "vertices": [
+      {
+       "id": "cm86ytzeg4db6hhu8tg8t0h0d"
+      },
+      {
+       "id": "ywdricibx83xybu13pt8wr97b"
+      }
+     ],
+     "openings": []
+    },
+    {
+     "id": "xkq3ukq6wb1xa2etc7czeh67b",
+     "type": "wall",
+     "thickness": 0.16,
+     "centerLineBias": 0.5,
+     "vertices": [
+      {
+       "id": "uuu0x9fctiuezsa20pf9ia1gb"
+      },
+      {
+       "id": "gwafem59wizp33bi15w53ytmb"
+      }
+     ],
+     "openings": []
+    },
+    {
+     "id": "4b36e9sr5rehdk0527bzknuaa",
+     "type": "wall",
+     "thickness": 0.16,
+     "centerLineBias": 0.5,
+     "vertices": [
+      {
+       "id": "gwafem59wizp33bi15w53ytmb"
+      },
+      {
+       "id": "3k4bmgx5mkfxss7r986b1pz9b"
+      }
+     ],
+     "openings": []
+    },
+    {
+     "id": "n4rh8ittyxz8nfa55fsrscf7d",
+     "type": "wall",
+     "thickness": 0.16,
+     "centerLineBias": 0.5,
+     "vertices": [
+      {
+       "id": "edy165c4qxezuabmgcuy5y21d"
+      },
+      {
+       "id": "g12705xzddq60f0mkws1tmy3d"
+      }
+     ],
+     "openings": []
+    },
+    {
+     "id": "p4w77gq3is76dgcbpdbiuxkpa",
+     "type": "wall",
+     "thickness": 0.15,
+     "centerLineBias": 0.5,
+     "vertices": [
+      {
+       "id": "faaauzkpitfgmqtxdfcwqfk1a"
+      },
+      {
+       "id": "bunaw2dyp42s9bie778ifia0a"
+      }
+     ],
+     "openings": []
+    },
+    {
+     "id": "z487hkg0xfy1kk07eefdaq19a",
+     "type": "wall",
+     "thickness": 0.12,
+     "centerLineBias": 0.66,
+     "vertices": [
+      {
+       "id": "n4y3hq4w7z7mg109ue3yuaq0c"
+      },
+      {
+       "id": "gwafem59wizp33bi15w53ytmb"
+      }
+     ],
+     "openings": [
+      {
+       "id": "6ub62thqq1brhzfs04ee72bed",
+       "type": "doorway",
+       "width": 1.0673376361839255,
+       "height": 1.95377516746521,
+       "lowerElevation": 2.8980400562286377,
+       "relativeCenter": 0.15479519560594496
+      }
+     ]
+    },
+    {
+     "id": "zc1s8yq07xp310c7ssexf9gmb",
+     "type": "wall",
+     "thickness": 0.16,
+     "centerLineBias": 0.5,
+     "vertices": [
+      {
+       "id": "pmk9yka4g0caynykwp1421msb"
+      },
+      {
+       "id": "bg2ge5fzm7af1ce3ad1cf67yd"
+      }
+     ],
+     "openings": []
+    },
+    {
+     "id": "3cgpq46yi8us1f5kir7w5m5kb",
+     "type": "wall",
+     "thickness": 0.16,
+     "centerLineBias": 0.5,
+     "vertices": [
+      {
+       "id": "g14n2nbqeuhagcgq05371mexa"
+      },
+      {
+       "id": "3k4bmgx5mkfxss7r986b1pz9b"
+      }
+     ],
+     "openings": [
+      {
+       "id": "bmb5rgpem5tzzh0x5h420rkfb",
+       "type": "doorway",
+       "width": 0.920508407398331,
+       "height": 2.060000032186508,
+       "lowerElevation": 3.0099999010562897,
+       "relativeCenter": 0.2600350318616984
+      }
+     ]
+    },
+    {
+     "id": "3m9u3ehm2sgu0ik89gzw0edxa",
+     "type": "wall",
+     "thickness": 0.16,
+     "centerLineBias": 0.5,
+     "vertices": [
+      {
+       "id": "bg2ge5fzm7af1ce3ad1cf67yd"
+      },
+      {
+       "id": "bunaw2dyp42s9bie778ifia0a"
+      }
+     ],
+     "openings": [
+      {
+       "id": "4yx7282yktpzd05s6xbasynia",
+       "type": "doorway",
+       "width": 0.7286361374253153,
+       "height": 2.0695914030075073,
+       "lowerElevation": 3.083656072616577,
+       "relativeCenter": 0.47680688119852077
+      }
+     ]
+    },
+    {
+     "id": "inw1fw69t5zi973ub8tkw4bbb",
+     "type": "wall",
+     "thickness": 0.16,
+     "centerLineBias": 0.5,
+     "vertices": [
+      {
+       "id": "ia7tnrbi09hkxb59yn97p68ea"
+      },
+      {
+       "id": "tqii1fft43q9ddmunwm4a5mrc"
+      }
+     ],
+     "openings": []
+    },
+    {
+     "id": "qd5frsns0n0e9nz5sehkx609a",
+     "type": "wall",
+     "thickness": 0.16,
+     "centerLineBias": 0.5,
+     "vertices": [
+      {
+       "id": "y2echfyazixbqys8778yb2xca"
+      },
+      {
+       "id": "hb96euyn1qzs3z5hh2nbkt1eb"
+      }
+     ],
+     "openings": []
+    },
+    {
+     "id": "45cxg2u76447c18tpfpiwgp3b",
+     "type": "wall",
+     "thickness": 0.16,
+     "centerLineBias": 0.5,
+     "vertices": [
+      {
+       "id": "irrzpipeb31p63ksxkqqa1rzc"
+      },
+      {
+       "id": "dkunk4pinak98xqmpetbi7x8d"
+      }
+     ],
+     "openings": []
+    },
+    {
+     "id": "cy982b2r8qp80f41gzgnbcdhb",
+     "type": "wall",
+     "thickness": 0.1,
+     "centerLineBias": 0.79,
+     "vertices": [
+      {
+       "id": "bunaw2dyp42s9bie778ifia0a"
+      },
+      {
+       "id": "965h4m2hxgzw9nadg24ewynyb"
+      }
+     ],
+     "openings": [
+      {
+       "id": "9dwwf9zpdmgb2p87hwrd0dwad",
+       "type": "doorway",
+       "width": 0.7747261866433988,
+       "height": 2.137999951839447,
+       "lowerElevation": 3.0929999947547913,
+       "relativeCenter": 0.5939697563956845
+      }
+     ]
+    },
+    {
+     "id": "dyzgfu33wxp6udz5ht85za7nb",
+     "type": "wall",
+     "thickness": 0.16,
+     "centerLineBias": 0.5,
+     "vertices": [
+      {
+       "id": "5wp8xfa8hgnbfp4ucm4drakpb"
+      },
+      {
+       "id": "faaauzkpitfgmqtxdfcwqfk1a"
+      }
+     ],
+     "openings": []
+    },
+    {
+     "id": "iyepq0g1b4q8a15rym8dk1ghb",
+     "type": "wall",
+     "thickness": 0.17,
+     "centerLineBias": 0.5,
+     "vertices": [
+      {
+       "id": "ukt5ni5spguwhghdgh045t7ma"
+      },
+      {
+       "id": "d0b4nqtteuuynkb0cac74acnc"
+      }
+     ],
+     "openings": []
+    },
+    {
+     "id": "1pryt7y5r128b76g6anntufpb",
+     "type": "wall",
+     "thickness": 0.16,
+     "centerLineBias": 0.5,
+     "vertices": [
+      {
+       "id": "ia7tnrbi09hkxb59yn97p68ea"
+      },
+      {
+       "id": "g12705xzddq60f0mkws1tmy3d"
+      }
+     ],
+     "openings": []
+    },
+    {
+     "id": "ifdd6hbte3q4wzc5f189w6pia",
+     "type": "wall",
+     "thickness": 0.16,
+     "centerLineBias": 0.5,
+     "vertices": [
+      {
+       "id": "irrzpipeb31p63ksxkqqa1rzc"
+      },
+      {
+       "id": "ywdricibx83xybu13pt8wr97b"
+      }
+     ],
+     "openings": []
+    },
+    {
+     "id": "kz1b9qdgm6fgyez4nnan1fnsc",
+     "type": "wall",
+     "thickness": 0.17,
+     "centerLineBias": 0.5,
+     "vertices": [
+      {
+       "id": "up5zsbanfdpq0tgdrtrtgh50a"
+      },
+      {
+       "id": "9uh1yf9bgdsxygpaqpxqn0kib"
+      }
+     ],
+     "openings": [
+      {
+       "id": "gibue148f72042z8zk5stqzib",
+       "type": "doorway",
+       "width": 0.8531820264797111,
+       "height": 2.023017466068268,
+       "lowerElevation": 3.0393424034118652,
+       "relativeCenter": 0.515223797113447
+      }
+     ]
+    },
+    {
+     "id": "wfpg60zp0rsb020632bfkk99b",
+     "type": "wall",
+     "thickness": 0.16,
+     "centerLineBias": 0.5,
+     "vertices": [
+      {
+       "id": "ukt5ni5spguwhghdgh045t7ma"
+      },
+      {
+       "id": "412p83mdw129fq5d8ab0u5s6c"
+      }
+     ],
+     "openings": []
+    },
+    {
+     "id": "z72bs0bxc2cz3kq0wzz8p8m7a",
+     "type": "wall",
+     "thickness": 0.16,
+     "centerLineBias": 0.5,
+     "vertices": [
+      {
+       "id": "n4y3hq4w7z7mg109ue3yuaq0c"
+      },
+      {
+       "id": "g9dccxz87it3nf2zy6wraa0ad"
+      }
+     ],
+     "openings": []
+    },
+    {
+     "id": "a09ch7bebazzmhpekpfb19y1c",
+     "type": "wall",
+     "thickness": 0.17,
+     "centerLineBias": 0.5,
+     "vertices": [
+      {
+       "id": "up5zsbanfdpq0tgdrtrtgh50a"
+      },
+      {
+       "id": "ukt5ni5spguwhghdgh045t7ma"
+      }
+     ],
+     "openings": []
+    },
+    {
+     "id": "nrbm28b6ezfaekmhwphkuf9db",
+     "type": "wall",
+     "thickness": 0.16,
+     "centerLineBias": 0.5,
+     "vertices": [
+      {
+       "id": "n4y3hq4w7z7mg109ue3yuaq0c"
+      },
+      {
+       "id": "6cynetq0zyu1h49n9qatcrsqc"
+      }
+     ],
+     "openings": []
+    },
+    {
+     "id": "rr5qgkcu76u1yu1p3n28u0ghb",
+     "type": "wall",
+     "thickness": 0.16,
+     "centerLineBias": 0.5,
+     "vertices": [
+      {
+       "id": "5wp8xfa8hgnbfp4ucm4drakpb"
+      },
+      {
+       "id": "hb96euyn1qzs3z5hh2nbkt1eb"
+      }
+     ],
+     "openings": []
+    },
+    {
+     "id": "w8kk7iaefhqrxnyudfhx5hbsd",
+     "type": "wall",
+     "thickness": 0.15,
+     "centerLineBias": 0.5,
+     "vertices": [
+      {
+       "id": "faaauzkpitfgmqtxdfcwqfk1a"
+      },
+      {
+       "id": "edy165c4qxezuabmgcuy5y21d"
+      }
+     ],
+     "openings": []
+    },
+    {
+     "id": "7gy3hr271mft4msqg6mt382ca",
+     "type": "wall",
+     "thickness": 0.16,
+     "centerLineBias": 0.5,
+     "vertices": [
+      {
+       "id": "bg2ge5fzm7af1ce3ad1cf67yd"
+      },
+      {
+       "id": "91ybabqi7marwu2um7m9n4u8d"
+      }
+     ],
+     "openings": []
+    },
+    {
+     "id": "q91kpp1m9zth0ccwgy24qgscc",
+     "type": "wall",
+     "thickness": 0.16,
+     "centerLineBias": 0.5,
+     "vertices": [
+      {
+       "id": "uuu0x9fctiuezsa20pf9ia1gb"
+      },
+      {
+       "id": "6cynetq0zyu1h49n9qatcrsqc"
+      }
+     ],
+     "openings": []
+    },
+    {
+     "id": "u1pgcszm3cb3fs6qgchqd13hc",
+     "type": "wall",
+     "thickness": 0.16,
+     "centerLineBias": 0.5,
+     "vertices": [
+      {
+       "id": "pmk9yka4g0caynykwp1421msb"
+      },
+      {
+       "id": "y2echfyazixbqys8778yb2xca"
+      }
+     ],
+     "openings": []
+    },
+    {
+     "id": "x1wibb1aan5qypmcex54r4hpb",
+     "type": "wall",
+     "thickness": 0.16,
+     "centerLineBias": 0.5,
+     "vertices": [
+      {
+       "id": "cm86ytzeg4db6hhu8tg8t0h0d"
+      },
+      {
+       "id": "d0b4nqtteuuynkb0cac74acnc"
+      }
+     ],
+     "openings": [
+      {
+       "id": "5qryxbzed9wq22nzf4udnhtea",
+       "type": "doorway",
+       "width": 0.9012319262384907,
+       "height": 1.881999984383583,
+       "lowerElevation": 2.9889999628067017,
+       "relativeCenter": 0.46095549857314144
+      }
+     ]
+    },
+    {
+     "id": "2s4uu8t48fydm4umcwc1ba8kb",
+     "type": "wall",
+     "thickness": 0.1,
+     "centerLineBias": 0.2,
+     "vertices": [
+      {
+       "id": "up5zsbanfdpq0tgdrtrtgh50a"
+      },
+      {
+       "id": "91ybabqi7marwu2um7m9n4u8d"
+      }
+     ],
+     "openings": [
+      {
+       "id": "e50niwg8i854bh5g0bkgk5apb",
+       "type": "doorway",
+       "width": 0.6246953601096152,
+       "height": 2.0214880108833313,
+       "lowerElevation": 3.044011950492859,
+       "relativeCenter": 0.38332450439736127
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "id": "b4qtykzcazp4iumkamm7y7h2b",
+     "index": 10,
+     "label": null,
+     "meshId": 12,
+     "classifications": [
+      {
+       "label": "Kitchen"
+      },
+      {
+       "label": "Living Room"
+      }
+     ],
+     "dimensionEstimates": {
+      "area": 35.431074591270345,
+      "areaIndoor": 35.431074591270345,
+      "areaIndoorWithWalls": 39.21516443313983,
+      "width": null,
+      "depth": null,
+      "height": null,
+      "lowerElevation": 2.209,
+      "units": "metric",
+      "widthData": {
+       "points": []
+      },
+      "depthData": {
+       "points": []
+      }
+     },
+     "dimensions": {
+      "areaFloor": 36.0359001159668,
+      "areaFloorIndoor": 36.0359001159668,
+      "areaCeiling": null,
+      "areaWall": 121.14405822753906,
+      "width": 6.224663734436035,
+      "depth": 5.184437274932861,
+      "height": null,
+      "volume": null
+     },
+     "ceiling": {
+      "minHeight": 8.35015262331009,
+      "maxHeight": 8.35015262331009
+     },
+     "boundary": {
+      "edges": [
+       {
+        "id": "h2ihbdfmphi13eg9sc9zzs4zc"
+       },
+       {
+        "id": "ktsawhwne50sb5weeq45ytxrd"
+       },
+       {
+        "id": "22fr3w9ue2bt9s1n92r6dnpyc"
+       },
+       {
+        "id": "p3mwefdrbkkibc9s938y1f2wb"
+       },
+       {
+        "id": "tb1ch61fp862esryzn4i3swca"
+       },
+       {
+        "id": "4b36e9sr5rehdk0527bzknuaa"
+       },
+       {
+        "id": "n4rh8ittyxz8nfa55fsrscf7d"
+       },
+       {
+        "id": "z487hkg0xfy1kk07eefdaq19a"
+       },
+       {
+        "id": "3cgpq46yi8us1f5kir7w5m5kb"
+       },
+       {
+        "id": "inw1fw69t5zi973ub8tkw4bbb"
+       },
+       {
+        "id": "45cxg2u76447c18tpfpiwgp3b"
+       },
+       {
+        "id": "iyepq0g1b4q8a15rym8dk1ghb"
+       },
+       {
+        "id": "1pryt7y5r128b76g6anntufpb"
+       },
+       {
+        "id": "ifdd6hbte3q4wzc5f189w6pia"
+       },
+       {
+        "id": "kz1b9qdgm6fgyez4nnan1fnsc"
+       },
+       {
+        "id": "z72bs0bxc2cz3kq0wzz8p8m7a"
+       },
+       {
+        "id": "a09ch7bebazzmhpekpfb19y1c"
+       },
+       {
+        "id": "x1wibb1aan5qypmcex54r4hpb"
+       }
+      ]
+     },
+     "holes": []
+    },
+    {
+     "id": "ediidma5zg15dufx3n0qyq21a",
+     "index": 11,
+     "label": null,
+     "meshId": 13,
+     "classifications": [
+      {
+       "label": "Bedroom"
+      }
+     ],
+     "dimensionEstimates": {
+      "area": 22.24671401945292,
+      "areaIndoor": 22.24671401945292,
+      "areaIndoorWithWalls": 25.53411602207405,
+      "width": null,
+      "depth": null,
+      "height": null,
+      "lowerElevation": 2.175,
+      "units": "metric",
+      "widthData": {
+       "points": []
+      },
+      "depthData": {
+       "points": []
+      }
+     },
+     "dimensions": {
+      "areaFloor": 23.04210090637207,
+      "areaFloorIndoor": 23.04210090637207,
+      "areaCeiling": null,
+      "areaWall": 103.13241577148438,
+      "width": 3.267488956451416,
+      "depth": 6.170041561126709,
+      "height": null,
+      "volume": null
+     },
+     "ceiling": {
+      "minHeight": 8.164614628857548,
+      "maxHeight": 9.641368062344975
+     },
+     "boundary": {
+      "edges": [
+       {
+        "id": "p4w77gq3is76dgcbpdbiuxkpa"
+       },
+       {
+        "id": "zc1s8yq07xp310c7ssexf9gmb"
+       },
+       {
+        "id": "3m9u3ehm2sgu0ik89gzw0edxa"
+       },
+       {
+        "id": "qd5frsns0n0e9nz5sehkx609a"
+       },
+       {
+        "id": "cy982b2r8qp80f41gzgnbcdhb"
+       },
+       {
+        "id": "dyzgfu33wxp6udz5ht85za7nb"
+       },
+       {
+        "id": "rr5qgkcu76u1yu1p3n28u0ghb"
+       },
+       {
+        "id": "u1pgcszm3cb3fs6qgchqd13hc"
+       }
+      ]
+     },
+     "holes": []
+    },
+    {
+     "id": "wbpb7dkfuwnikd1kq2a9hz70a",
+     "index": 12,
+     "label": null,
+     "meshId": 14,
+     "classifications": [
+      {
+       "label": "Bathroom"
+      }
+     ],
+     "dimensionEstimates": {
+      "area": 2.384899150061616,
+      "areaIndoor": 2.384899150061616,
+      "areaIndoorWithWalls": 3.0849247687247114,
+      "width": 1.4213824186356059,
+      "depth": 1.6751116652925693,
+      "height": 2.7200000286102295,
+      "lowerElevation": 3.023,
+      "units": "metric",
+      "widthData": {
+       "points": [
+        {
+         "x": 2.457450292664875,
+         "y": -4.143962881121945
+        },
+        {
+         "x": 3.8788241018393292,
+         "y": -4.148910062067408
+        }
+       ]
+      },
+      "depthData": {
+       "points": [
+        {
+         "x": 3.173667202522574,
+         "y": -3.278894570504909
+        },
+        {
+         "x": 3.167814801455299,
+         "y": -4.953996012388651
+        }
+       ]
+      }
+     },
+     "dimensions": {
+      "areaFloor": 2.660799980163574,
+      "areaFloorIndoor": 2.660799980163574,
+      "areaCeiling": null,
+      "areaWall": 15.3588228225708,
+      "width": 1.3688987493515015,
+      "depth": 1.6277034282684326,
+      "height": null,
+      "volume": null
+     },
+     "ceiling": {
+      "minHeight": 8.93335280257225,
+      "maxHeight": 8.93335280257225
+     },
+     "boundary": {
+      "edges": [
+       {
+        "id": "6tuyqfwm8yny19hhnb7zxaama"
+       },
+       {
+        "id": "wfpg60zp0rsb020632bfkk99b"
+       },
+       {
+        "id": "a09ch7bebazzmhpekpfb19y1c"
+       },
+       {
+        "id": "2s4uu8t48fydm4umcwc1ba8kb"
+       }
+      ]
+     },
+     "holes": []
+    },
+    {
+     "id": "n81qfe51azs8iexnbqwspye6c",
+     "index": 13,
+     "label": null,
+     "meshId": 15,
+     "classifications": [
+      {
+       "label": "Hallway"
+      }
+     ],
+     "dimensionEstimates": {
+      "area": 1.9815184386935116,
+      "areaIndoor": 1.9815184386935116,
+      "areaIndoorWithWalls": 2.6358718745416105,
+      "width": 2.2522437670317457,
+      "depth": 0.8797537303496474,
+      "height": 2.6499998569488525,
+      "lowerElevation": 3.049,
+      "units": "metric",
+      "widthData": {
+       "points": [
+        {
+         "x": 1.6315019638316504,
+         "y": -2.73609438168346
+        },
+        {
+         "x": 3.88373179644942,
+         "y": -2.7440169570150075
+        }
+       ]
+      },
+      "depthData": {
+       "points": [
+        {
+         "x": 2.7585799281560073,
+         "y": -3.17743587592898
+        },
+        {
+         "x": 2.7616590544151967,
+         "y": -2.2976875340461436
+        }
+       ]
+      }
+     },
+     "dimensions": {
+      "areaFloor": 2.0494000911712646,
+      "areaFloorIndoor": 2.0494000911712646,
+      "areaCeiling": null,
+      "areaWall": 15.228482246398926,
+      "width": 2.1850736141204834,
+      "depth": 0.8377715349197388,
+      "height": null,
+      "volume": null
+     },
+     "ceiling": {
+      "minHeight": 8.684697391548157,
+      "maxHeight": 8.684697391548157
+     },
+     "boundary": {
+      "edges": [
+       {
+        "id": "ktsawhwne50sb5weeq45ytxrd"
+       },
+       {
+        "id": "p4w77gq3is76dgcbpdbiuxkpa"
+       },
+       {
+        "id": "3m9u3ehm2sgu0ik89gzw0edxa"
+       },
+       {
+        "id": "kz1b9qdgm6fgyez4nnan1fnsc"
+       },
+       {
+        "id": "w8kk7iaefhqrxnyudfhx5hbsd"
+       },
+       {
+        "id": "7gy3hr271mft4msqg6mt382ca"
+       },
+       {
+        "id": "2s4uu8t48fydm4umcwc1ba8kb"
+       }
+      ]
+     },
+     "holes": []
+    },
+    {
+     "id": "kuc0fpmsgqxff63egrxrycfud",
+     "index": 14,
+     "label": null,
+     "meshId": 16,
+     "classifications": [
+      {
+       "label": "Staircase"
+      }
+     ],
+     "dimensionEstimates": {
+      "area": 4.04594864146011,
+      "areaIndoor": 4.04594864146011,
+      "areaIndoorWithWalls": 5.206380984257589,
+      "width": 1.0630879813668697,
+      "depth": 3.8044003852782717,
+      "height": null,
+      "lowerElevation": 2.9835,
+      "units": "metric",
+      "widthData": {
+       "points": [
+        {
+         "x": 10.347479834740284,
+         "y": -3.3160187059743125
+        },
+        {
+         "x": 11.410561297802866,
+         "y": -3.319741476368131
+        }
+       ]
+      },
+      "depthData": {
+       "points": [
+        {
+         "x": 10.905274080204451,
+         "y": -1.4157541150417698
+        },
+        {
+         "x": 10.891959853385503,
+         "y": -5.220131202407016
+        }
+       ]
+      }
+     },
+     "dimensions": {
+      "areaFloor": 4.174200057983398,
+      "areaFloorIndoor": 4.174200057983398,
+      "areaCeiling": null,
+      "areaWall": 6.5338239669799805,
+      "width": null,
+      "depth": null,
+      "height": null,
+      "volume": null
+     },
+     "ceiling": {
+      "minHeight": null,
+      "maxHeight": null
+     },
+     "boundary": {
+      "edges": [
+       {
+        "id": "xkq3ukq6wb1xa2etc7czeh67b"
+       },
+       {
+        "id": "z487hkg0xfy1kk07eefdaq19a"
+       },
+       {
+        "id": "nrbm28b6ezfaekmhwphkuf9db"
+       },
+       {
+        "id": "q91kpp1m9zth0ccwgy24qgscc"
+       }
+      ]
+     },
+     "holes": []
+    }
+   ]
+  }
+ ]
+}

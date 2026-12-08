@@ -10,7 +10,9 @@
 listings/*/matterport/**/*.jpg filter=lfs diff=lfs merge=lfs -text
 listings/*/matterport/**/*.png filter=lfs diff=lfs merge=lfs -text
 
-# 3D model binaries (Matterport mesh, glTF, KTX2 textures) -> Git LFS.
+# 3D model files (Matterport mesh, glTF, OBJ, KTX2 textures) -> Git LFS.
+# OBJ is text but large and generated; its diffs are useless.
 *.dam  filter=lfs diff=lfs merge=lfs -text
 *.glb  filter=lfs diff=lfs merge=lfs -text
+*.obj  filter=lfs diff=lfs merge=lfs -text
 *.ktx2 filter=lfs diff=lfs merge=lfs -text

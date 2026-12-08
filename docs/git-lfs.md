@@ -7,7 +7,7 @@ These files go through **Git LFS**. The rules are in the root
 |---|---|
 | Every PDF (`*.pdf`, `*.PDF`) | Disclosure packages, ratified offer documents, insurance quotes, reports |
 | Images in a Matterport archive (`listings/*/matterport/**/*.jpg`, `*.png`) | 360° panoramas, tour stills, floor plans |
-| 3D model files (`*.dam`, `*.glb`, `*.ktx2`) | Matterport mesh, glTF tiles, textures |
+| 3D model files (`*.dam`, `*.glb`, `*.obj`, `*.ktx2`) | Matterport mesh, exported glTF/OBJ models, textures |
 
 Git history stores a small pointer for each of these files. The real file
 lives on the GitHub LFS server and in `.git/lfs/objects`, which all worktrees

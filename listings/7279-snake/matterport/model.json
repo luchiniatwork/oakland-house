@@ -15,16 +15,19 @@
     "public_mode": "full"
   },
   "unitType": "imperial",
+  "floorsNote": "Floor 1 = lower level (bedrooms, family room, yard access); Floor 2 = main/entry level (kitchen-living, deck). Rooms labelled by Matterport auto-classification.",
   "floors": [
     {
       "id": "tsmq1wak12rhgn0mawksxcwcd",
       "label": "Floor 1",
-      "sequence": 0
+      "sequence": 0,
+      "elevation": -0.033
     },
     {
       "id": "pd0i1c4yq9w0y2zsb07ed23sb",
       "label": "Floor 2",
-      "sequence": 1
+      "sequence": 1,
+      "elevation": 3.011
     }
   ],
   "rooms": [
@@ -924,6 +927,5 @@
       "resolution": "500k"
     }
   ],
-  "textures": 3,
-  "floorsNote": "Floor 1 = lower level (bedrooms, family room, yard access); Floor 2 = main/entry level (kitchen-living, deck). Rooms labelled by Matterport auto-classification."
+  "textures": 3
 }
