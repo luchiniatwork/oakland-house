@@ -5,7 +5,8 @@ Turns a public Matterport tour into files that outlive the listing:
 - the tour's 360° panoramas and stills
 - a textured 3D model in standard formats (glTF `.glb`, OBJ)
 - measured floor plans (PDF, SVG, DXF): walls, doorways, windows, glass doors,
-  kitchen counters, room sizes and areas, exterior wall lengths, room schedule
+  mirror/sliding closet doors, kitchen counters, wall-to-wall dimensions of every
+  room (each leg of an L-shaped room), areas, exterior wall lengths, room schedule
 
 Example output: [`listings/7279-snake/matterport/`](../../7279-snake/matterport/README.md).
 
@@ -58,6 +59,12 @@ All from the public tour, through Matterport's showcase APIs (no login):
 - **Counters**: up-facing mesh surfaces at counter height (0.84–1.06 m) and
   raised-bar height (1.10–1.40 m) in rooms Matterport classifies as Kitchen,
   fitted as straight runs and L-shapes.
+- **Room dimensions** (red): clear spans, wall face to wall face, computed from
+  the wall model. Along each axis the span is constant over "bands" of the room:
+  one for a rectangle, one per leg of an L. The room's longest span each way is
+  always drawn, plus every other leg at least 0.9 m deep. They match Matterport's
+  own width/depth measurements where it has them. The label's W × D is the
+  longest span each way.
 
 ## Check the detections, then fix them in `plan-config.json`
 
@@ -86,12 +93,26 @@ cannot be told apart from framed art, so they need an override. Overrides go in
 ```
 
 - `levels`: sheet order (A-1 first), title, room-number prefix.
-- `openings`: `kind` is `window`, `glass door`, `door` or `none` (removes a false
+- `openings`: `kind` is `window`, `glass door`, `door`, `mirror doors` (bypass
+  sliding doors, e.g. mirrored closet doors) or `none` (removes a false
   detection). `from`/`to` are meters along the edge from its first vertex, the
-  same scale as the review sheet (2.5 cm per pixel). An override replaces any
-  detection it overlaps.
+  same scale as the review sheet (2.5 cm per pixel); leave both out for the whole
+  wall. An override replaces any detection it overlaps; windows and glass doors
+  skip Matterport doorways.
+- `walls` (handled by `edits.py`) fixes Matterport's wall model:
+  - `{"replace": [edge ids], "id": "deck-glass-wall"}` turns a chain of walls into
+    one straight wall, for example where Matterport put a bump into a straight
+    glass wall. Its doorways are carried over.
+  - `{"add": [[x, y], ...], "id": "closet-back", "floor": "Floor 2"}` adds walls
+    the scan never saw. Edge ids become `closet-back-1`, `-2`, ...
+- `spaces`: `{"floor", "name": "Closet", "edges": [...]}` declares an unscanned
+  space enclosed by those walls, such as a closet behind closed or mirrored doors
+  (mirrors make the scanner see a reflected room instead). It is numbered and
+  dimensioned like a room, with an estimated area.
+- `sheetNotes`: extra lines for the notes block.
 
-Then re-run `features blueprint render`.
+Model coordinates for `add` come from `plans/room-bounds.json` (vertex
+positions, meters). Then re-run `features blueprint render`.
 
 ## Limits
 

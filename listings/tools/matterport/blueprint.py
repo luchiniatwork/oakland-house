@@ -20,6 +20,10 @@ import math
 import os
 import sys
 
+sys.dont_write_bytecode = True                        # no __pycache__ in the repo
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import edits  # noqa: E402  (hand corrections from plan-config.json)
+
 OUT = sys.argv[1]
 PLANS = os.path.join(OUT, "plans")
 M_PER_IN = 0.0254
@@ -28,12 +32,12 @@ SCALE = 1000 / 64              # paper mm per model meter (3/16" = 1'-0")
 PAGE_W, PAGE_H = 279.4, 215.9  # Letter landscape, mm
 FONT = "DejaVu Sans, Helvetica, Arial, sans-serif"
 
-bounds = json.load(open(os.path.join(PLANS, "room-bounds.json")))
+cfg_path = os.path.join(PLANS, "plan-config.json")
+config = json.load(open(cfg_path)) if os.path.exists(cfg_path) else {}
+bounds = edits.apply(json.load(open(os.path.join(PLANS, "room-bounds.json"))), config)
 meta = json.load(open(os.path.join(OUT, "model.json")))
 feat_path = os.path.join(PLANS, "features.json")
 features = json.load(open(feat_path)) if os.path.exists(feat_path) else {"openings": [], "counters": []}
-cfg_path = os.path.join(PLANS, "plan-config.json")
-config = json.load(open(cfg_path)) if os.path.exists(cfg_path) else {}
 locs = meta.get("locations", [])
 addr = meta.get("address") or {}
 TITLE = config.get("title") or " ".join(filter(None, [addr.get("address_1"), addr.get("city"), addr.get("state"), addr.get("zip")])).upper()
@@ -141,6 +145,89 @@ def label_point(poly, room_id, avoid_segs, box):
     return max(scored)[1] if scored else c0
 
 
+def dominant_angle(f, V):
+    bins = {}
+    for e in f["edges"]:
+        (x0, y0), (x1, y1) = V[e["vertices"][0]["id"]], V[e["vertices"][1]["id"]]
+        a = round(math.degrees(math.atan2(y1 - y0, x1 - x0))) % 90
+        bins[a] = bins.get(a, 0) + math.hypot(x1 - x0, y1 - y0)
+    return math.radians(max(bins, key=bins.get)) if bins else 0.0
+
+
+def room_faces(poly, eids, V, E):
+    """Boundary walls of a room as (p0, p1, normal, distance centerline -> face on the room side)."""
+    segs = []
+    for i in eids:
+        e = E[i]
+        p0, p1 = V[e["vertices"][0]["id"]], V[e["vertices"][1]["id"]]
+        L, d, n = edge_frame(p0, p1)
+        mid = ((p0[0] + p1[0]) / 2, (p0[1] + p1[1]) / 2); pr = e["thickness"] / 2 + 0.05
+        left = inside((mid[0] + n[0] * pr, mid[1] + n[1] * pr), poly)
+        segs.append((p0, p1, n, e["centerLineBias"] * e["thickness"] if left else (1 - e["centerLineBias"]) * e["thickness"]))
+    return segs
+
+
+def clear_lines(poly, segs, axes):
+    """Clear room dimensions, wall face to wall face. Along each axis the clear span is constant over
+    'bands' of the room (one band for a rectangle, one per leg for an L-shape); one line per band
+    at least 40 cm thick and 50 cm long, through the band's middle. Returns {axis: [(a, b, length)]}."""
+    def cast(p, u):
+        best = None
+        for p0, p1, n, face in segs:
+            dx, dy = p1[0] - p0[0], p1[1] - p0[1]
+            den = u[0] * (-dy) + u[1] * dx
+            if abs(den) < 1e-9:
+                continue
+            s = ((p0[0] - p[0]) * (-dy) + (p0[1] - p[1]) * dx) / den
+            t = ((p0[0] - p[0]) * (-u[1]) + (p0[1] - p[1]) * u[0]) / den
+            if s > 1e-6 and -1e-6 <= t <= 1 + 1e-6 and (best is None or s < best[0]):
+                best = (s, s - face / max(0.3, abs(u[0] * n[0] + u[1] * n[1])))
+        return best[1] if best else None
+    out = {}
+    for k, ax in enumerate(axes):
+        perp = (-ax[1], ax[0])
+        offs = [p[0] * perp[0] + p[1] * perp[1] for p in poly]
+        alongs = [p[0] * ax[0] + p[1] * ax[1] for p in poly]
+        bands, active = [], []
+        o = min(offs) + 0.0125
+        while o < max(offs):
+            found, t = [], min(alongs) + 0.03
+            while t < max(alongs):
+                q = (ax[0] * t + perp[0] * o, ax[1] * t + perp[1] * o)
+                if inside(q, poly) and inset_dist(q, poly) > 0.03:
+                    f1, b1 = cast(q, ax), cast(q, (-ax[0], -ax[1]))
+                    if f1 is not None and b1 is not None and f1 > 0 and b1 > 0:   # <= 0: q is inside a wall
+                        found.append((t - b1, t + f1))
+                        t += f1 + 0.05
+                        continue
+                t += 0.05
+            nxt = []
+            for s_, e_ in found:
+                band = next((b for b in active if abs(b["s"] - s_) <= 0.02 and abs(b["e"] - e_) <= 0.02), None)
+                if band:
+                    band["o1"] = o
+                else:
+                    band = {"s": s_, "e": e_, "o0": o, "o1": o}; bands.append(band)
+                nxt.append(band)
+            active = nxt
+            o += 0.025
+        lines = []
+        longest = max((b["e"] - b["s"] for b in bands if b["o1"] - b["o0"] >= 0.4), default=0)
+        for b in sorted(bands, key=lambda b: -(b["o1"] - b["o0"])):
+            L = b["e"] - b["s"]
+            thick = b["o1"] - b["o0"]
+            # the room's longest span this way, plus each other leg at least 0.9 m deep (skips slivers)
+            if thick < 0.4 or L < 0.5 or (L < longest - 0.03 and thick < 0.9):
+                continue
+            if any(abs(L - x[2]) < 0.03 for x in lines):
+                continue                                   # same span again (past a column/doorway): once is enough
+            om = (b["o0"] + b["o1"]) / 2
+            pt = lambda t: (ax[0] * t + perp[0] * om, ax[1] * t + perp[1] * om)
+            lines.append((pt(b["s"]), pt(b["e"]), L, b["s"]))
+        out[k] = [(a, b_, L) for a, b_, L, _ in lines]
+    return out
+
+
 # ------------------------------------------------------------ build levels ---
 feat_by_edge = {}
 for o in features.get("openings", []):
@@ -154,9 +241,12 @@ for sheet_no, lc in enumerate(LEVELS, 1):
     real = sorted((r for r in f["rooms"] if r["index"] is not None), key=lambda r: r["index"])
     polys = {r["id"]: [V[v] for v in loop([e["id"] for e in r["boundary"]["edges"]], E)] for r in f["rooms"]}
     all_polys = list(polys.values())
+    room_polys = [polys[r["id"]] for r in real if not r.get("space")]
     counters = [c for c in features.get("counters", []) if c["level"] == f["label"]]
+    th = dominant_angle(f, V)
+    axes = [(math.cos(th), math.sin(th)), (-math.sin(th), math.cos(th))]
 
-    walls, faces, glass, jambs, doors, windows, ext_dims = [], [], [], [], [], [], []
+    walls, faces, glass, jambs, doors, windows, sliders, ext_dims = [], [], [], [], [], [], [], []
     for e in f["edges"]:
         p0, p1 = V[e["vertices"][0]["id"]], V[e["vertices"][1]["id"]]
         L, d, n = edge_frame(p0, p1)
@@ -179,6 +269,14 @@ for sheet_no, lc in enumerate(LEVELS, 1):
             c = (a + bb) / 2
             if kind == "door":
                 doors.append({"center": at(c, (left + right) / 2), "width": bb - a, "dir": d})
+            elif kind == "mirror doors":                      # bypass sliding doors: two offset panels
+                q = (left - right) / 4
+                mid = (left + right) / 2
+                panel = lambda u0, u1, off: [at(u0, off - 0.02), at(u1, off - 0.02), at(u1, off + 0.02), at(u0, off + 0.02)]
+                pr = t / 2 + 0.25                             # label goes on the side of a scanned room
+                side = 1 if any(inside(at(c, pr), pg) for pg in room_polys) else -1
+                sliders.append({"panels": [panel(a, c + 0.05, mid + q), panel(c - 0.05, bb, mid - q)], "width": bb - a,
+                                "label_at": at(c, side * (pr - 0.08)), "dir": d})
             else:                                             # glazing: wall faces + double glass line
                 faces += [(at(a, left), at(bb, left)), (at(a, right), at(bb, right))]
                 mid = (left + right) / 2
@@ -204,9 +302,17 @@ for sheet_no, lc in enumerate(LEVELS, 1):
     for k, rm in enumerate(real):
         poly = polys[rm["id"]]
         est, dim = rm["dimensionEstimates"] or {}, rm["dimensions"] or {}
-        w = est.get("width") or dim.get("width")             # the estimate carries the measured endpoints
-        dpt = est.get("depth") or dim.get("depth")
+        eids = [e["id"] for e in rm["boundary"]["edges"]]
+        spans = clear_lines(poly, room_faces(poly, eids, V, E), axes)
+        lines = [(a, b_) for ax in spans.values() for a, b_, _ in ax]
+        # W x D: the largest clear span each way (for a rectangle, simply its width and depth)
+        w = max((L for _, _, L in spans[0]), default=None) or est.get("width") or dim.get("width")
+        dpt = max((L for _, _, L in spans[1]), default=None) or est.get("depth") or dim.get("depth")
         h = est.get("height") or dim.get("height")
+        area = est.get("area")
+        if rm.get("space"):                                   # unscanned: centerline area less half the walls
+            per = sum(math.hypot(poly[i][0] - poly[i - 1][0], poly[i][1] - poly[i - 1][1]) for i in range(len(poly)))
+            area = abs(sum(poly[i - 1][0] * poly[i][1] - poly[i][0] * poly[i - 1][1] for i in range(len(poly)))) / 2 - per * 0.08
         ceil = rm.get("ceiling") or {}
         cmin, cmax = ceil.get("minHeight"), ceil.get("maxHeight")   # FEET in Matterport's API
         if cmin and cmax and cmin > 0 and abs(cmax - cmin) > 0.1:
@@ -217,21 +323,16 @@ for sheet_no, lc in enumerate(LEVELS, 1):
             ceil_txt = ftin(cmax * 0.3048)
         else:
             ceil_txt = "—"
-        lines = []
-        for key in ("widthData", "depthData"):
-            pts = (est.get(key) or {}).get("points") or []
-            if len(pts) == 2:
-                lines.append(((pts[0]["x"], pts[0]["y"]), (pts[1]["x"], pts[1]["y"])))
-        big = (est.get("area") or 0) >= 6
+        big = (area or 0) >= 6
         name = " / ".join(c["label"] for c in rm["classifications"]).upper() or "ROOM"
         hw = max(len(name) * 2.7 * 0.64, 13 * 2.3 * 0.56) / 2 / SCALE if big else 2.4 / SCALE
         box = (hw, 4.9 / SCALE, 4.6 / SCALE) if big else (hw, 2.4 / SCALE, 2.4 / SCALE)
-        rooms.append({"no": f"{lc['roomPrefix']}{k + 1}", "name": name, "poly": poly, "big": big,
-                      "label": label_point(poly, rm["id"], (lines if big else []) + counter_segs, box),
-                      "w": w, "d": dpt, "ceil": ceil_txt, "area": est.get("area"), "lines": lines})
+        rooms.append({"no": f"{lc['roomPrefix']}{k + 1}", "name": name, "poly": poly, "big": big, "space": rm.get("space", False),
+                      "label": label_point(poly, rm["id"], lines + counter_segs, box),
+                      "w": w, "d": dpt, "ceil": ceil_txt, "area": area, "lines": [(a, b_, L) for ax in spans.values() for a, b_, L in ax]})
     fe = f["dimensionEstimates"]
     levels.append({"no": sheet_no, "floor": f["label"], "title": lc["title"], "walls": walls, "faces": faces, "glass": glass,
-                   "jambs": jambs, "doors": doors, "windows": windows, "counters": counters, "rooms": rooms,
+                   "jambs": jambs, "doors": doors, "windows": windows, "sliders": sliders, "counters": counters, "rooms": rooms,
                    "ext": ext_dims, "area": fe["area"], "areaWalls": fe["areaIndoorWithWalls"]})
 
 # shared placement, so the sheets line up when stacked
@@ -292,7 +393,7 @@ def sheet_svg(lv):
          ' .counter{fill:#ececec;stroke:#6b6b6b;stroke-width:0.2} .bar{fill:#d4d4d4;stroke:#555;stroke-width:0.22}'
          ' .ctext{fill:#555} .dim{stroke:#b3261e;stroke-width:0.18} .dimt{fill:#b3261e} .ext{stroke:#333;stroke-width:0.2}'
          ' .extt{fill:#222} .xd{stroke:#777;stroke-width:0.15} .xdt{fill:#555} .grid{stroke:#999;stroke-width:0.15;fill:none}'
-         ' .hd{font-weight:bold}</style>',
+         ' .slider{fill:#fff;stroke:#1f1f1f;stroke-width:0.25} .hd{font-weight:bold}</style>',
          f'<rect width="{PAGE_W}" height="{PAGE_H}" fill="#fff"/>',
          f'<rect x="6" y="6" width="{PAGE_W - 12}" height="{PAGE_H - 12}" fill="none" stroke="#222" stroke-width="0.5"/>',
          f'<text x="12" y="15" font-size="5" class="hd">{esc(TITLE)} — {esc(lv["title"])}</text>',
@@ -306,6 +407,12 @@ def sheet_svg(lv):
     s += [line_el("jamb", a, b) for a, b in lv["jambs"]]
     s += [line_el("face", a, b) for a, b in lv["faces"]]
     s += [line_el("glass", a, b) for a, b in lv["glass"]]
+    for sl in lv["sliders"]:                                   # mirror sliding doors: two offset panels
+        for pnl in sl["panels"]:
+            s.append('<polygon class="slider" points="' + " ".join(f"{x:.2f},{y:.2f}" for x, y in map(P, pnl)) + '"/>')
+        x, y = P(sl["label_at"])
+        s.append(f'<text class="door" font-size="1.5" text-anchor="middle" transform="translate({x:.2f},{y:.2f}) '
+                 f'rotate({text_angle(sl["dir"][0], -sl["dir"][1]):.1f}) translate(0,0.5)">MIRROR SLIDING DOORS {ftin(sl["width"])}</text>')
     for c in lv["counters"]:                                   # height label along its longest straight run
         xs, ys = [p[0] for p in c["poly"]], [p[1] for p in c["poly"]]
         cx, cy = P(c.get("labelAt") or ((min(xs) + max(xs)) / 2, (min(ys) + max(ys)) / 2))
@@ -328,12 +435,13 @@ def sheet_svg(lv):
                  f'rotate({text_angle(w["d"][0], -w["d"][1]):.1f})">{tag}{ftin(w["width"])}</text>')
     for a, b, L, out in lv["ext"]:
         dim_line(s, a, b, ftin(L), size=1.7, cls="xd", tcls="xdt", tick=0.7, out_dir=out)
-    for r in lv["rooms"]:
-        if r["big"]:
-            lx, ly = P(r["label"])
-            avoid = [(lx + dx, ly + dy) for dx in (-9, -4.5, 0, 4.5, 9) for dy in (-3, 0, 3)]
-            for a, b in r["lines"]:
-                dim_line(s, a, b, ftin(math.hypot(b[0] - a[0], b[1] - a[1])), avoid=avoid)
+    busy = [P(c["labelAt"]) for c in lv["counters"] if c.get("labelAt")]
+    for r in lv["rooms"]:                                      # clear room dimensions (red)
+        lx, ly = P(r["label"])
+        avoid = [(lx + dx, ly + dy) for dx in ((-9, -4.5, 0, 4.5, 9) if r["big"] else (-2.5, 0, 2.5)) for dy in (-3, 0, 3)]
+        avoid += [(cx, cy + dy) for cx, cy in busy for dy in (-6, -3, 0, 3, 6)]
+        for a, b, L in r["lines"]:
+            dim_line(s, a, b, ftin(L), avoid=avoid, size=2.0 if r["big"] else 1.7, tick=1.1 if r["big"] else 0.8)
     for r in lv["rooms"]:
         x, y = P(r["label"])
         if r["big"]:
@@ -356,8 +464,9 @@ def sheet_svg(lv):
     s.append(f'<line class="grid" x1="{tx}" y1="{ty + 5.6}" x2="{tx + 116}" y2="{ty + 5.6}"/>')
     for i, r in enumerate(lv["rooms"]):
         yy = ty + 9 + i * 3.6
-        vals = [r["no"], r["name"].title(), f'{ftin(r["w"])} × {ftin(r["d"])}' if r["w"] and r["d"] else "—",
-                sqft(r["area"]) if r["area"] else "—", r["ceil"]]
+        vals = [r["no"], r["name"].title() + (" (not scanned)" if r["space"] else ""),
+                f'{ftin(r["w"])} × {ftin(r["d"])}' if r["w"] and r["d"] else "—",
+                ("≈" if r["space"] else "") + sqft(r["area"]) if r["area"] else "—", r["ceil"]]
         s += [f'<text x="{tx + cx}" y="{yy:.2f}" font-size="2.1">{esc(v)}</text>' for (cx, _), v in zip(cols, vals)]
     yy = ty + 9 + len(lv["rooms"]) * 3.6
     s.append(f'<line class="grid" x1="{tx}" y1="{yy - 2.4:.2f}" x2="{tx + 116}" y2="{yy - 2.4:.2f}"/>')
@@ -369,22 +478,21 @@ def sheet_svg(lv):
     bx = 140
     notes = [
         ("hd", f"ALL LEVELS: {sqft(TOTAL)} sq ft inside walls · {sqft(TOTAL_W)} sq ft including walls"),
-        ("", "(stairs counted on each level; Matterport estimates, not an ANSI Z765 / appraisal measurement)"),
-        ("", ""),
+        ("", "(Matterport's estimates; stairs on each level; not an ANSI Z765 / appraisal measurement)"),
         ("", "Scale 3/16\" = 1'-0\" (1:64) when printed on Letter landscape at 100%."),
-        ("", "Walls and doorways: Matterport's room-boundary model (centerline + thickness)."),
-        ("", "Blue double line: window (W) or glass door (GD), width in blue. Detected from"),
-        ("", "the 3D scan and checked against the panoramas; sill heights not shown."),
-        ("", "Gray: kitchen counters and raised bar (detected from the 3D scan), with height."),
-        ("", "Red: Matterport room width/depth measurements. Doorway widths are in gray."),
-        ("", "Gray outside the walls: exterior wall runs, measured along the wall centerline."),
-        ("", "Door swings are not in the data. Accuracy ~1%: verify on site."),
+        ("", "Walls and doorways: Matterport's room-boundary model. Doorway widths in gray."),
+        ("", "Red: clear room dimensions, wall face to wall face (each leg of an L-shaped room)."),
+        ("", "Blue: windows (W) and glass doors (GD), from the 3D scan, checked against the"),
+        ("", "panoramas. Gray fill: kitchen counters / raised bar from the scan, with height."),
+        ("", "Gray outside the walls: exterior wall runs, along the wall centerline."),
+        ("", "No door swings or sill heights in the data. Accuracy ~1%: verify on site."),
+    ] + [("", t) for t in config.get("sheetNotes", [])] + [
         ("", f"Source: {meta.get('source', '')} · listings/tools/matterport"),
     ]
     for i, (cls, t) in enumerate(notes):
-        s.append(f'<text x="{bx}" y="{ty + i * 3.5:.2f}" font-size="{2.3 if cls else 2.0}" class="{cls}" '
+        s.append(f'<text x="{bx}" y="{ty + i * 3.3:.2f}" font-size="{2.3 if cls else 1.95}" class="{cls}" '
                  f'fill="{"#1a1a1a" if cls else "#444"}">{esc(t)}</text>')
-    sx, sy = bx, ty + len(notes) * 3.5 + 2
+    sx, sy = bx, ty + len(notes) * 3.3 + 1.5
     ft = 0.3048 * SCALE
     for i in range(0, 20, 5):
         s.append(f'<rect x="{sx + i * ft:.2f}" y="{sy:.2f}" width="{5 * ft:.2f}" height="1.4" '
@@ -425,6 +533,10 @@ def dxf(lv):
         text("A-DOOR", dr["center"], 2.5, ftin(dr["width"]), math.degrees(math.atan2(dr["dir"][1], dr["dir"][0])))
     for a, b in lv["faces"] + lv["glass"]:
         line("A-GLAZ", a, b)
+    for sl in lv["sliders"]:
+        for pnl in sl["panels"]:
+            pline("A-DOOR", pnl)
+        text("A-DOOR", sl["label_at"], 2.5, f"MIRROR SLIDING DOORS {ftin(sl['width'])}", math.degrees(math.atan2(sl["dir"][1], sl["dir"][0])))
     for w in lv["windows"]:
         c = (w["p0"][0] + w["d"][0] * w["u"], w["p0"][1] + w["d"][1] * w["u"])
         text("A-GLAZ", c, 2.5, ("GD " if w["kind"] == "glass door" else "W ") + ftin(w["width"]), math.degrees(math.atan2(w["d"][1], w["d"][0])))
@@ -439,10 +551,9 @@ def dxf(lv):
         text("A-ANNO-TEXT", (x, y + 0.12), 5, f'{r["no"]} {r["name"]}')
         if r["w"] and r["d"]:
             text("A-ANNO-TEXT", (x, y - 0.08), 4, f'{ftin(r["w"])} x {ftin(r["d"])}  {sqft(r["area"])} sq ft')
-        for a, b in r["lines"]:
+        for a, b, L in r["lines"]:
             line("A-ANNO-DIMS", a, b)
-            text("A-ANNO-DIMS", ((a[0] + b[0]) / 2, (a[1] + b[1]) / 2), 3, ftin(math.hypot(b[0] - a[0], b[1] - a[1])),
-                 math.degrees(math.atan2(b[1] - a[1], b[0] - a[0])))
+            text("A-ANNO-DIMS", ((a[0] + b[0]) / 2, (a[1] + b[1]) / 2), 3, ftin(L), math.degrees(math.atan2(b[1] - a[1], b[0] - a[0])))
     for a, b, L, _ in lv["ext"]:
         line("A-ANNO-DIMS", a, b)
         text("A-ANNO-DIMS", ((a[0] + b[0]) / 2, (a[1] + b[1]) / 2), 3, ftin(L), math.degrees(math.atan2(b[1] - a[1], b[0] - a[0])))

@@ -25,12 +25,16 @@ import statistics as st
 import subprocess
 import sys
 
+sys.dont_write_bytecode = True                        # no __pycache__ in the repo
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import edits  # noqa: E402  (hand corrections from plan-config.json)
+
 OUT, WORK = sys.argv[1:3]
 PX = 0.025
-bounds = json.load(open(os.path.join(OUT, "plans", "room-bounds.json")))
-meta = json.load(open(os.path.join(OUT, "model.json")))
 cfg_path = os.path.join(OUT, "plans", "plan-config.json")
 config = json.load(open(cfg_path)) if os.path.exists(cfg_path) else {}
+bounds = edits.apply(json.load(open(os.path.join(OUT, "plans", "room-bounds.json"))), config)
+meta = json.load(open(os.path.join(OUT, "model.json")))
 ELEV = {f["label"]: f.get("elevation") or 0.0 for f in meta["floors"]}
 OBJ_DIR = os.path.join(OUT, "3d", "obj")
 os.makedirs(os.path.join(WORK, "ppm"), exist_ok=True)
@@ -451,15 +455,30 @@ for f in sorted(bounds["floors"], key=lambda f: f["sequence"]):
         review.append((f["label"], k, w, W, H, img, found))
     counter_list += counters(f, fz, rooms)
 
-# overrides from plan-config.json
-known = {e["id"]: f["label"] for f in bounds["floors"] for e in f["edges"]}
+# overrides from plan-config.json ("from"/"to" omitted = the whole wall; glazing skips Matterport doorways)
+known = {}
+for f in bounds["floors"]:
+    Vx = {v["id"]: (v["position"]["x"], v["position"]["y"]) for v in f["vertices"]}
+    for e in f["edges"]:
+        (x0, y0), (x1, y1) = Vx[e["vertices"][0]["id"]], Vx[e["vertices"][1]["id"]]
+        known[e["id"]] = (f["label"], math.hypot(x1 - x0, y1 - y0), e["openings"] or [])
 for o in config.get("openings", []):
     if o["edge"] not in known:
         print(f"WARNING: override edge {o['edge']} is not in room-bounds.json; skipped")
         continue
-    openings = [x for x in openings if not (x["edge"] == o["edge"] and x["from"] < o["to"] and o["from"] < x["to"])]
-    if o.get("kind", "none") != "none":
-        openings.append({"level": known[o["edge"]], "edge": o["edge"], "kind": o["kind"], "from": o["from"], "to": o["to"],
+    level, L, doors_ = known[o["edge"]]
+    lo, hi = o.get("from", 0.0), o.get("to", L)
+    openings = [x for x in openings if not (x["edge"] == o["edge"] and x["from"] < hi and lo < x["to"])]
+    kind = o.get("kind", "none")
+    if kind == "none":
+        continue
+    pieces = [(lo, hi)]
+    if kind in ("window", "glass door"):
+        for dd in doors_:
+            d0, d1 = dd["relativeCenter"] * L - dd["width"] / 2, dd["relativeCenter"] * L + dd["width"] / 2
+            pieces = [p for u0, u1 in pieces for p in ((u0, min(u1, d0)), (max(u0, d1), u1)) if p[1] - p[0] > 0.05]
+    for u0, u1 in pieces:
+        openings.append({"level": level, "edge": o["edge"], "kind": kind, "from": round(u0, 3), "to": round(u1, 3),
                          "sill": None, "head": None, "source": "override", "note": o.get("note", "")})
 
 json.dump({"openings": openings, "counters": counter_list}, open(os.path.join(OUT, "plans", "features.json"), "w"), indent=1)
