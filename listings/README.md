@@ -31,6 +31,7 @@ Each listing folder contains:
 | `disclosure-package/` | Seller disclosure package PDFs, Git LFS (only where one exists; see [docs/git-lfs.md](../docs/git-lfs.md)) |
 | `disclosure-analysis.md` | Disclosure-package analysis (only where one exists) |
 | `visit-notes.md` | Open-house / tour notes (only where one exists) |
+| `matterport/` | Archived Matterport 3D tour: 360° panoramas, stills, mesh, room areas; images and 3D files in Git LFS (only where one exists; see [docs/git-lfs.md](../docs/git-lfs.md)) |
 
 ## View-house
 

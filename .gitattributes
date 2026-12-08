@@ -2,3 +2,15 @@
 # -> Git LFS. See docs/git-lfs.md.
 *.pdf filter=lfs diff=lfs merge=lfs -text
 *.PDF filter=lfs diff=lfs merge=lfs -text
+
+# Matterport tour archives (listings/<slug>/matterport/): 360° panoramas and
+# stills (1-8 MB each, ~90 MB per tour) -> Git LFS. README.md and model.json
+# in the same folder stay in plain git. Listing photos (photos/) stay in plain
+# git too.
+listings/*/matterport/**/*.jpg filter=lfs diff=lfs merge=lfs -text
+listings/*/matterport/**/*.png filter=lfs diff=lfs merge=lfs -text
+
+# 3D model binaries (Matterport mesh, glTF, KTX2 textures) -> Git LFS.
+*.dam  filter=lfs diff=lfs merge=lfs -text
+*.glb  filter=lfs diff=lfs merge=lfs -text
+*.ktx2 filter=lfs diff=lfs merge=lfs -text

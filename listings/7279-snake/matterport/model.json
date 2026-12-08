@@ -1,0 +1,929 @@
+{
+  "source": "https://my.matterport.com/show/?m=Tts31VHxfr8",
+  "sid": "Tts31VHxfr8",
+  "name": "7279 Snake Road, Oakland",
+  "created": "2026-11-12T03:27:24Z",
+  "modified": "2026-12-01T22:03:25.694738648Z",
+  "presentedBy": "Open Homes",
+  "address": {
+    "address_1": "7279 Snake Road",
+    "city": "Oakland",
+    "state": "CA",
+    "country": "US",
+    "zip": "94611",
+    "dependent_locality": "Alameda County",
+    "public_mode": "full"
+  },
+  "unitType": "imperial",
+  "floors": [
+    {
+      "id": "tsmq1wak12rhgn0mawksxcwcd",
+      "label": "Floor 1",
+      "sequence": 0
+    },
+    {
+      "id": "pd0i1c4yq9w0y2zsb07ed23sb",
+      "label": "Floor 2",
+      "sequence": 1
+    }
+  ],
+  "rooms": [
+    {
+      "id": "b2kez6wsw32fm2x3ui593u3hc",
+      "floor": "Floor 1",
+      "label": "Void",
+      "dimensionEstimates": {
+        "area": 13.590543003052728,
+        "width": 4.127171703153699,
+        "depth": 3.292751558966949,
+        "height": null,
+        "units": "imperial"
+      }
+    },
+    {
+      "id": "n2yqr30509t7i8whfdf2htwic",
+      "floor": "Floor 1",
+      "label": "Void",
+      "dimensionEstimates": {
+        "area": 0.6065915020888516,
+        "width": null,
+        "depth": null,
+        "height": null,
+        "units": "imperial"
+      }
+    },
+    {
+      "id": "613htqkzf66zz7hf7n8kzszed",
+      "floor": "Floor 1",
+      "label": "Living Room",
+      "dimensionEstimates": {
+        "area": 255.09184046497944,
+        "width": null,
+        "depth": null,
+        "height": 8.333333474845887,
+        "units": "imperial"
+      }
+    },
+    {
+      "id": "cdz3fkt38kae7tapstpt0eaeb",
+      "floor": "Floor 1",
+      "label": "Bedroom",
+      "dimensionEstimates": {
+        "area": 179.96980789473255,
+        "width": 11.605312694049276,
+        "depth": 15.50754868481669,
+        "height": 8.234908368711471,
+        "units": "imperial"
+      }
+    },
+    {
+      "id": "xy2x8mpaaqknp7q2c3nnbw1ma",
+      "floor": "Floor 1",
+      "label": "Bedroom",
+      "dimensionEstimates": {
+        "area": 87.24726544035617,
+        "width": 8.504800893141251,
+        "depth": 10.258558021987788,
+        "height": 8.103674893865586,
+        "units": "imperial"
+      }
+    },
+    {
+      "id": "tt6gm2a0463x9wmnx7rn6gugc",
+      "floor": "Floor 1",
+      "label": "Hallway",
+      "dimensionEstimates": {
+        "area": 43.02619559532423,
+        "width": 13.18965653726821,
+        "depth": 3.2576001378515063,
+        "height": 8.333333474845887,
+        "units": "imperial"
+      }
+    },
+    {
+      "id": "h26t7ky77ew74yb0pg8qqf5rd",
+      "floor": "Floor 1",
+      "label": "Staircase",
+      "dimensionEstimates": {
+        "area": 64.35087389686358,
+        "width": 3.425966336025542,
+        "depth": 18.778531316507067,
+        "height": null,
+        "units": "imperial"
+      }
+    },
+    {
+      "id": "3m54yff1z7crxaywd8if9rb0d",
+      "floor": "Floor 1",
+      "label": "Closet",
+      "dimensionEstimates": {
+        "area": 47.37219864284842,
+        "width": 12.323273335812056,
+        "depth": 3.8381288079963904,
+        "height": 7.217848156442642,
+        "units": "imperial"
+      }
+    },
+    {
+      "id": "2qdmc5i9byxi79ry1pxdkqzea",
+      "floor": "Floor 1",
+      "label": "Hallway",
+      "dimensionEstimates": {
+        "area": 46.83807201065389,
+        "width": 8.055361286634247,
+        "depth": 5.806960912795793,
+        "height": 7.217848156442642,
+        "units": "imperial"
+      }
+    },
+    {
+      "id": "a5f9age4zzxewres6iqux2emc",
+      "floor": "Floor 1",
+      "label": "Bathroom",
+      "dimensionEstimates": {
+        "area": 37.57697382667948,
+        "width": 7.563281202658378,
+        "depth": 4.95884493215408,
+        "height": 7.250656525154113,
+        "units": "imperial"
+      }
+    },
+    {
+      "id": "19ab05tns5h6y4qm42esqqpea",
+      "floor": "Floor 1",
+      "label": "Closet",
+      "dimensionEstimates": {
+        "area": 19.846049422818027,
+        "width": 3.8507557942251194,
+        "depth": 5.1538815505946,
+        "height": 6.955380424537658,
+        "units": "imperial"
+      }
+    },
+    {
+      "id": "m8npxsuk79xy21dd09x9wtped",
+      "floor": "Floor 1",
+      "label": "Hallway",
+      "dimensionEstimates": {
+        "area": 12.546987145995143,
+        "width": 3.169496455529484,
+        "depth": 3.9571840776842495,
+        "height": 6.955380424537658,
+        "units": "imperial"
+      }
+    },
+    {
+      "id": "b4qtykzcazp4iumkamm7y7h2b",
+      "floor": "Floor 2",
+      "label": "Kitchen, Living Room",
+      "dimensionEstimates": {
+        "area": 381.37654379297487,
+        "width": null,
+        "depth": null,
+        "height": null,
+        "units": "imperial"
+      }
+    },
+    {
+      "id": "ediidma5zg15dufx3n0qyq21a",
+      "floor": "Floor 2",
+      "label": "Bedroom",
+      "dimensionEstimates": {
+        "area": 239.46140503398928,
+        "width": null,
+        "depth": null,
+        "height": null,
+        "units": "imperial"
+      }
+    },
+    {
+      "id": "wbpb7dkfuwnikd1kq2a9hz70a",
+      "floor": "Floor 2",
+      "label": "Bathroom",
+      "dimensionEstimates": {
+        "area": 25.670815961348225,
+        "width": 4.663328294356441,
+        "depth": 5.495773355958473,
+        "height": 8.923884893865585,
+        "units": "imperial"
+      }
+    },
+    {
+      "id": "n81qfe51azs8iexnbqwspye6c",
+      "floor": "Floor 2",
+      "label": "Hallway",
+      "dimensionEstimates": {
+        "area": 21.328866322253088,
+        "width": 7.389251440628432,
+        "depth": 2.886331228680337,
+        "height": 8.694225530672073,
+        "units": "imperial"
+      }
+    },
+    {
+      "id": "kuc0fpmsgqxff63egrxrycfud",
+      "floor": "Floor 2",
+      "label": "Staircase",
+      "dimensionEstimates": {
+        "area": 43.550186581812476,
+        "width": 3.4878215727876807,
+        "depth": 12.481628960036366,
+        "height": null,
+        "units": "imperial"
+      }
+    }
+  ],
+  "locations": [
+    {
+      "index": 0,
+      "file": "panos/00-floor-1-closet.jpg",
+      "floor": "Floor 1",
+      "room": "Closet",
+      "roomId": "3m54yff1z7crxaywd8if9rb0d",
+      "position": {
+        "x": -0.4879316985607147,
+        "y": -0.3263067305088043,
+        "z": 0.003370633814483881
+      }
+    },
+    {
+      "index": 1,
+      "file": "panos/01-floor-1-bedroom.jpg",
+      "floor": "Floor 1",
+      "room": "Bedroom",
+      "roomId": "cdz3fkt38kae7tapstpt0eaeb",
+      "position": {
+        "x": -0.5076928734779358,
+        "y": -1.0651578903198242,
+        "z": -0.01036465261131525
+      }
+    },
+    {
+      "index": 2,
+      "file": "panos/02-floor-1-bedroom.jpg",
+      "floor": "Floor 1",
+      "room": "Bedroom",
+      "roomId": "cdz3fkt38kae7tapstpt0eaeb",
+      "position": {
+        "x": 0.5707056522369385,
+        "y": -1.9366170167922974,
+        "z": -0.009752297773957253
+      }
+    },
+    {
+      "index": 3,
+      "file": "panos/03-floor-1-hallway.jpg",
+      "floor": "Floor 1",
+      "room": "Hallway",
+      "roomId": "tt6gm2a0463x9wmnx7rn6gugc",
+      "position": {
+        "x": 1.5002084970474243,
+        "y": -1.9007073640823364,
+        "z": -0.022601820528507233
+      }
+    },
+    {
+      "index": 4,
+      "file": "panos/04-floor-1-hallway.jpg",
+      "floor": "Floor 1",
+      "room": "Hallway",
+      "roomId": "tt6gm2a0463x9wmnx7rn6gugc",
+      "position": {
+        "x": 3.564239501953125,
+        "y": -1.8938006162643433,
+        "z": -0.04665601998567581
+      }
+    },
+    {
+      "index": 5,
+      "file": "panos/05-floor-1-bathroom.jpg",
+      "floor": "Floor 1",
+      "room": "Bathroom",
+      "roomId": "a5f9age4zzxewres6iqux2emc",
+      "position": {
+        "x": 3.5369465351104736,
+        "y": -0.9033253788948059,
+        "z": -0.02656506933271885
+      }
+    },
+    {
+      "index": 6,
+      "file": "panos/06-floor-1-bedroom.jpg",
+      "floor": "Floor 1",
+      "room": "Bedroom",
+      "roomId": "xy2x8mpaaqknp7q2c3nnbw1ma",
+      "position": {
+        "x": 3.492971181869507,
+        "y": -2.8925130367279053,
+        "z": -0.03152439743280411
+      }
+    },
+    {
+      "index": 7,
+      "file": "panos/07-floor-1-hallway.jpg",
+      "floor": "Floor 1",
+      "room": "Hallway",
+      "roomId": "tt6gm2a0463x9wmnx7rn6gugc",
+      "position": {
+        "x": 5.027103900909424,
+        "y": -1.8305524587631226,
+        "z": -0.06872871518135071
+      }
+    },
+    {
+      "index": 8,
+      "file": "panos/08-floor-1-hallway.jpg",
+      "floor": "Floor 1",
+      "room": "Hallway",
+      "roomId": "2qdmc5i9byxi79ry1pxdkqzea",
+      "position": {
+        "x": 5.094804286956787,
+        "y": -0.8210719227790833,
+        "z": -0.032842155545949936
+      }
+    },
+    {
+      "index": 9,
+      "file": "panos/09-floor-1-living-room.jpg",
+      "floor": "Floor 1",
+      "room": "Living Room",
+      "roomId": "613htqkzf66zz7hf7n8kzszed",
+      "position": {
+        "x": 5.967144966125488,
+        "y": -2.3055708408355713,
+        "z": -0.07393857836723328
+      }
+    },
+    {
+      "index": 10,
+      "file": "panos/10-floor-1-living-room.jpg",
+      "floor": "Floor 1",
+      "room": "Living Room",
+      "roomId": "613htqkzf66zz7hf7n8kzszed",
+      "position": {
+        "x": 6.786954402923584,
+        "y": -3.4842236042022705,
+        "z": -0.09146445244550705
+      }
+    },
+    {
+      "index": 11,
+      "file": "panos/11-floor-1-living-room.jpg",
+      "floor": "Floor 1",
+      "room": "Living Room",
+      "roomId": "613htqkzf66zz7hf7n8kzszed",
+      "position": {
+        "x": 7.858412265777588,
+        "y": -4.044004440307617,
+        "z": -0.1068599596619606
+      }
+    },
+    {
+      "index": 12,
+      "file": "panos/12-floor-1-living-room.jpg",
+      "floor": "Floor 1",
+      "room": "Living Room",
+      "roomId": "613htqkzf66zz7hf7n8kzszed",
+      "position": {
+        "x": 9.198470115661621,
+        "y": -3.2681257724761963,
+        "z": -0.09861469268798828
+      }
+    },
+    {
+      "index": 13,
+      "file": "panos/13-floor-1-living-room.jpg",
+      "floor": "Floor 1",
+      "room": "Living Room",
+      "roomId": "613htqkzf66zz7hf7n8kzszed",
+      "position": {
+        "x": 9.774324417114258,
+        "y": -1.722286581993103,
+        "z": -0.07215309143066406
+      }
+    },
+    {
+      "index": 14,
+      "file": "panos/14-floor-1-hallway.jpg",
+      "floor": "Floor 1",
+      "room": "Hallway",
+      "roomId": "m8npxsuk79xy21dd09x9wtped",
+      "position": {
+        "x": 9.709683418273926,
+        "y": -0.11651630699634552,
+        "z": -0.04073738306760788
+      }
+    },
+    {
+      "index": 15,
+      "file": "panos/15-floor-1-closet.jpg",
+      "floor": "Floor 1",
+      "room": "Closet",
+      "roomId": "19ab05tns5h6y4qm42esqqpea",
+      "position": {
+        "x": 8.720319747924805,
+        "y": -0.08760414272546768,
+        "z": -0.035421449691057205
+      }
+    },
+    {
+      "index": 16,
+      "file": "panos/16-floor-1-staircase.jpg",
+      "floor": "Floor 1",
+      "room": "Staircase",
+      "roomId": "h26t7ky77ew74yb0pg8qqf5rd",
+      "position": {
+        "x": 10.802762985229492,
+        "y": -0.062324073165655136,
+        "z": -0.045020148158073425
+      }
+    },
+    {
+      "index": 17,
+      "file": "panos/17-floor-1-staircase.jpg",
+      "floor": "Floor 1",
+      "room": "Staircase",
+      "roomId": "h26t7ky77ew74yb0pg8qqf5rd",
+      "position": {
+        "x": 10.903695106506348,
+        "y": -0.9158972501754761,
+        "z": 0.3616671860218048
+      }
+    },
+    {
+      "index": 18,
+      "file": "panos/18-floor-1-staircase.jpg",
+      "floor": "Floor 1",
+      "room": "Staircase",
+      "roomId": "h26t7ky77ew74yb0pg8qqf5rd",
+      "position": {
+        "x": 10.88719654083252,
+        "y": -1.6089836359024048,
+        "z": 0.9189613461494446
+      }
+    },
+    {
+      "index": 19,
+      "file": "panos/19-floor-1-staircase.jpg",
+      "floor": "Floor 1",
+      "room": "Staircase",
+      "roomId": "h26t7ky77ew74yb0pg8qqf5rd",
+      "position": {
+        "x": 10.86939525604248,
+        "y": -2.293180227279663,
+        "z": 1.4686201810836792
+      }
+    },
+    {
+      "index": 20,
+      "file": "panos/20-floor-2-staircase.jpg",
+      "floor": "Floor 2",
+      "room": "Staircase",
+      "roomId": "kuc0fpmsgqxff63egrxrycfud",
+      "position": {
+        "x": 10.915962219238281,
+        "y": -3.062929391860962,
+        "z": 2.012726068496704
+      }
+    },
+    {
+      "index": 21,
+      "file": "panos/21-floor-2-staircase.jpg",
+      "floor": "Floor 2",
+      "room": "Staircase",
+      "roomId": "kuc0fpmsgqxff63egrxrycfud",
+      "position": {
+        "x": 10.914794921875,
+        "y": -3.76430344581604,
+        "z": 2.5232675075531006
+      }
+    },
+    {
+      "index": 22,
+      "file": "panos/22-floor-2-staircase.jpg",
+      "floor": "Floor 2",
+      "room": "Staircase",
+      "roomId": "kuc0fpmsgqxff63egrxrycfud",
+      "position": {
+        "x": 10.8121919631958,
+        "y": -4.521614074707031,
+        "z": 2.6750097274780273
+      }
+    },
+    {
+      "index": 23,
+      "file": "panos/23-floor-2-kitchen-living-room.jpg",
+      "floor": "Floor 2",
+      "room": "Kitchen, Living Room",
+      "roomId": "b4qtykzcazp4iumkamm7y7h2b",
+      "position": {
+        "x": 10.092095375061035,
+        "y": -4.621128559112549,
+        "z": 2.9019837379455566
+      }
+    },
+    {
+      "index": 24,
+      "file": "panos/24-floor-2-kitchen-living-room.jpg",
+      "floor": "Floor 2",
+      "room": "Kitchen, Living Room",
+      "roomId": "b4qtykzcazp4iumkamm7y7h2b",
+      "position": {
+        "x": 8.490470886230469,
+        "y": -4.494578838348389,
+        "z": 2.9323577880859375
+      }
+    },
+    {
+      "index": 25,
+      "file": "panos/25-floor-2-kitchen-living-room.jpg",
+      "floor": "Floor 2",
+      "room": "Kitchen, Living Room",
+      "roomId": "b4qtykzcazp4iumkamm7y7h2b",
+      "position": {
+        "x": 7.062991142272949,
+        "y": -4.041254997253418,
+        "z": 2.963839292526245
+      }
+    },
+    {
+      "index": 26,
+      "file": "panos/26-floor-2-kitchen-living-room.jpg",
+      "floor": "Floor 2",
+      "room": "Kitchen, Living Room",
+      "roomId": "b4qtykzcazp4iumkamm7y7h2b",
+      "position": {
+        "x": 6.387842655181885,
+        "y": -2.8720123767852783,
+        "z": 2.9893956184387207
+      }
+    },
+    {
+      "index": 27,
+      "file": "panos/27-floor-2-kitchen-living-room.jpg",
+      "floor": "Floor 2",
+      "room": "Kitchen, Living Room",
+      "roomId": "b4qtykzcazp4iumkamm7y7h2b",
+      "position": {
+        "x": 7.046064376831055,
+        "y": -1.4277474880218506,
+        "z": 2.9921278953552246
+      }
+    },
+    {
+      "index": 28,
+      "file": "panos/28-floor-2-kitchen-living-room.jpg",
+      "floor": "Floor 2",
+      "room": "Kitchen, Living Room",
+      "roomId": "b4qtykzcazp4iumkamm7y7h2b",
+      "position": {
+        "x": 4.441311359405518,
+        "y": -2.7825698852539062,
+        "z": 3.0295870304107666
+      }
+    },
+    {
+      "index": 29,
+      "file": "panos/29-floor-2-kitchen-living-room.jpg",
+      "floor": "Floor 2",
+      "room": "Kitchen, Living Room",
+      "roomId": "b4qtykzcazp4iumkamm7y7h2b",
+      "position": {
+        "x": 4.390974998474121,
+        "y": -1.5364253520965576,
+        "z": 3.0432674884796143
+      }
+    },
+    {
+      "index": 30,
+      "file": "panos/30-floor-2-hallway.jpg",
+      "floor": "Floor 2",
+      "room": "Hallway",
+      "roomId": "n81qfe51azs8iexnbqwspye6c",
+      "position": {
+        "x": 3.408141851425171,
+        "y": -2.797743558883667,
+        "z": 3.0496809482574463
+      }
+    },
+    {
+      "index": 31,
+      "file": "panos/31-floor-2-bathroom.jpg",
+      "floor": "Floor 2",
+      "room": "Bathroom",
+      "roomId": "wbpb7dkfuwnikd1kq2a9hz70a",
+      "position": {
+        "x": 3.3411903381347656,
+        "y": -3.6741461753845215,
+        "z": 3.0425326824188232
+      }
+    },
+    {
+      "index": 32,
+      "file": "panos/32-floor-2-hallway.jpg",
+      "floor": "Floor 2",
+      "room": "Hallway",
+      "roomId": "n81qfe51azs8iexnbqwspye6c",
+      "position": {
+        "x": 1.8172065019607544,
+        "y": -2.7782626152038574,
+        "z": 3.0804648399353027
+      }
+    },
+    {
+      "index": 33,
+      "file": "panos/33-floor-2-bedroom.jpg",
+      "floor": "Floor 2",
+      "room": "Bedroom",
+      "roomId": "ediidma5zg15dufx3n0qyq21a",
+      "position": {
+        "x": 1.249940037727356,
+        "y": -2.9069390296936035,
+        "z": 3.0903570652008057
+      }
+    },
+    {
+      "index": 34,
+      "file": "panos/34-floor-2-bedroom.jpg",
+      "floor": "Floor 2",
+      "room": "Bedroom",
+      "roomId": "ediidma5zg15dufx3n0qyq21a",
+      "position": {
+        "x": 0.6401351094245911,
+        "y": -3.697354316711426,
+        "z": 3.094425916671753
+      }
+    },
+    {
+      "index": 35,
+      "file": "panos/35-floor-2-bedroom.jpg",
+      "floor": "Floor 2",
+      "room": "Bedroom",
+      "roomId": "ediidma5zg15dufx3n0qyq21a",
+      "position": {
+        "x": 0.6472898721694946,
+        "y": -2.593013048171997,
+        "z": 3.106293201446533
+      }
+    },
+    {
+      "index": 36,
+      "file": "panos/36-floor-2-bedroom.jpg",
+      "floor": "Floor 2",
+      "room": "Bedroom",
+      "roomId": "ediidma5zg15dufx3n0qyq21a",
+      "position": {
+        "x": 0.8951427936553955,
+        "y": -1.2358522415161133,
+        "z": 3.1148521900177
+      }
+    },
+    {
+      "index": 37,
+      "file": "panos/37-floor-1-yard.jpg",
+      "floor": "Floor 1",
+      "room": "Back yard (outdoor; no Matterport room)",
+      "roomId": null,
+      "position": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      }
+    },
+    {
+      "index": 38,
+      "file": "panos/38-floor-2-deck.jpg",
+      "floor": "Floor 2",
+      "room": "Rear deck (outdoor; no Matterport room)",
+      "roomId": null,
+      "position": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      }
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/00-tour-bedroom.jpg",
+      "category": "tour",
+      "name": "11.11.2026_22.46.05_Bedroom",
+      "width": 690,
+      "height": 388,
+      "created": "2026-11-12T06:46:05.369579Z",
+      "isHero": false
+    },
+    {
+      "file": "photos/01-tour-bedroom.jpg",
+      "category": "tour",
+      "name": "11.11.2026_22.45.23_Bedroom",
+      "width": 759,
+      "height": 427,
+      "created": "2026-11-12T06:45:23.936653Z",
+      "isHero": false
+    },
+    {
+      "file": "photos/02-tour-living-room.jpg",
+      "category": "tour",
+      "name": "11.11.2026_22.45.04_Living Room",
+      "width": 759,
+      "height": 427,
+      "created": "2026-11-12T06:45:04.722915Z",
+      "isHero": false
+    },
+    {
+      "file": "photos/03-tour-kitchen-living-room.jpg",
+      "category": "tour",
+      "name": "11.11.2026_22.44.34_Kitchen, Living Room",
+      "width": 759,
+      "height": 427,
+      "created": "2026-11-12T06:44:34.428135Z",
+      "isHero": false
+    },
+    {
+      "file": "photos/04-tour-bedroom.jpg",
+      "category": "tour",
+      "name": "11.11.2026_22.44.06_Bedroom",
+      "width": 759,
+      "height": 427,
+      "created": "2026-11-12T06:44:07.070332Z",
+      "isHero": false
+    },
+    {
+      "file": "photos/05-tour-kitchen-living-room.jpg",
+      "category": "tour",
+      "name": "11.11.2026_22.43.43_Kitchen, Living Room",
+      "width": 759,
+      "height": 427,
+      "created": "2026-11-12T06:43:43.706982Z",
+      "isHero": false
+    },
+    {
+      "file": "photos/06-tour-kitchen-living-room.jpg",
+      "category": "tour",
+      "name": "11.11.2026_22.43.22_Kitchen, Living Room",
+      "width": 759,
+      "height": 427,
+      "created": "2026-11-12T06:43:22.880598Z",
+      "isHero": false
+    },
+    {
+      "file": "photos/07-tour-kitchen-living-room.jpg",
+      "category": "tour",
+      "name": "11.11.2026_22.42.54_Kitchen, Living Room",
+      "width": 759,
+      "height": 427,
+      "created": "2026-11-12T06:42:55.260583Z",
+      "isHero": false
+    },
+    {
+      "file": "photos/08-user-hero.jpg",
+      "category": "user",
+      "name": "11.11.2026_22.42.35",
+      "width": 3034,
+      "height": 1707,
+      "created": "2026-11-12T06:42:36.762221Z",
+      "isHero": true
+    },
+    {
+      "file": "photos/09-auto-living-room.jpg",
+      "category": "auto",
+      "name": "Living Room",
+      "width": 2880,
+      "height": 1620,
+      "created": "2026-11-12T03:57:41.474264Z",
+      "isHero": false
+    },
+    {
+      "file": "photos/10-auto-living-room.jpg",
+      "category": "auto",
+      "name": "Living Room",
+      "width": 2880,
+      "height": 1620,
+      "created": "2026-11-12T03:57:41.473248Z",
+      "isHero": false
+    },
+    {
+      "file": "photos/11-auto-living-room.jpg",
+      "category": "auto",
+      "name": "Living Room",
+      "width": 2880,
+      "height": 1620,
+      "created": "2026-11-12T03:57:41.472232Z",
+      "isHero": false
+    },
+    {
+      "file": "photos/12-auto-living-room.jpg",
+      "category": "auto",
+      "name": "Living Room",
+      "width": 2880,
+      "height": 1620,
+      "created": "2026-11-12T03:57:41.471215Z",
+      "isHero": false
+    },
+    {
+      "file": "photos/13-auto-kitchen.jpg",
+      "category": "auto",
+      "name": "Kitchen",
+      "width": 2880,
+      "height": 1620,
+      "created": "2026-11-12T03:57:41.470196Z",
+      "isHero": false
+    },
+    {
+      "file": "photos/14-auto-bedroom.jpg",
+      "category": "auto",
+      "name": "Bedroom",
+      "width": 2880,
+      "height": 1620,
+      "created": "2026-11-12T03:57:41.46918Z",
+      "isHero": false
+    },
+    {
+      "file": "photos/15-auto-bedroom.jpg",
+      "category": "auto",
+      "name": "Bedroom",
+      "width": 2880,
+      "height": 1620,
+      "created": "2026-11-12T03:57:41.468163Z",
+      "isHero": false
+    },
+    {
+      "file": "photos/16-auto-bathroom.jpg",
+      "category": "auto",
+      "name": "Bathroom",
+      "width": 2880,
+      "height": 1620,
+      "created": "2026-11-12T03:57:41.467146Z",
+      "isHero": false
+    },
+    {
+      "file": "photos/17-auto-bedroom.jpg",
+      "category": "auto",
+      "name": "Bedroom",
+      "width": 2880,
+      "height": 1620,
+      "created": "2026-11-12T03:57:41.466127Z",
+      "isHero": false
+    },
+    {
+      "file": "photos/18-auto-bedroom.jpg",
+      "category": "auto",
+      "name": "Bedroom",
+      "width": 2880,
+      "height": 1620,
+      "created": "2026-11-12T03:57:41.465109Z",
+      "isHero": false
+    },
+    {
+      "file": "photos/19-auto-bathroom.jpg",
+      "category": "auto",
+      "name": "Bathroom",
+      "width": 2880,
+      "height": 1620,
+      "created": "2026-11-12T03:57:41.464089Z",
+      "isHero": false
+    },
+    {
+      "file": "photos/20-auto-bedroom.jpg",
+      "category": "auto",
+      "name": "Bedroom",
+      "width": 2880,
+      "height": 1620,
+      "created": "2026-11-12T03:57:41.463064Z",
+      "isHero": false
+    },
+    {
+      "file": "photos/21-auto-closet.jpg",
+      "category": "auto",
+      "name": "Closet",
+      "width": 2880,
+      "height": 1620,
+      "created": "2026-11-12T03:57:41.46203Z",
+      "isHero": false
+    },
+    {
+      "file": "photos/22-auto-dollhouse-view.jpg",
+      "category": "auto",
+      "name": "Dollhouse View",
+      "width": 2880,
+      "height": 1620,
+      "created": "2026-11-12T03:57:41.460955Z",
+      "isHero": false
+    }
+  ],
+  "mesh": [
+    {
+      "file": "3d/fdf8b6f917f140f4b1514d4c2f835626_50k.dam",
+      "format": "dam",
+      "resolution": "50k"
+    },
+    {
+      "file": "3d/tesselate.dam",
+      "format": "dam",
+      "resolution": "500k"
+    }
+  ],
+  "textures": 3,
+  "floorsNote": "Floor 1 = lower level (bedrooms, family room, yard access); Floor 2 = main/entry level (kitchen-living, deck). Rooms labelled by Matterport auto-classification."
+}
