@@ -1,0 +1,101 @@
+# Matterport → archive, 3D model, measured floor plans
+
+Turns a public Matterport tour into files that outlive the listing:
+
+- the tour's 360° panoramas and stills
+- a textured 3D model in standard formats (glTF `.glb`, OBJ)
+- measured floor plans (PDF, SVG, DXF): walls, doorways, windows, glass doors,
+  kitchen counters, room sizes and areas, exterior wall lengths, room schedule
+
+Example output: [`listings/7279-snake/matterport/`](../../7279-snake/matterport/README.md).
+
+## Run it
+
+```sh
+nix develop                 # python3, node, ffmpeg, ktx, rsvg-convert, fonts
+bun install                 # glTF Transform + Draco decoder (this workspace)
+listings/tools/matterport/matterport.sh <model-id> listings/<slug>/matterport
+```
+
+`<model-id>` is the `m=` value of the tour link (`my.matterport.com/show/?m=Tts31VHxfr8`).
+Steps run in order: `download export3d features blueprint render preview`.
+Name steps after the folder to run only those, e.g. `... blueprint render` after
+editing `plan-config.json`. Scratch files go to `$TMPDIR/matterport-<model-id>`
+(or `$MATTERPORT_WORK`). Files that already exist are never downloaded again.
+
+Takes about 5 minutes for a 39-scan house, mostly building the panoramas.
+
+## Steps
+
+| Step | Script | Output |
+|---|---|---|
+| download | `download.py` | `panos/`, `photos/`, `3d/*.dam` + textures, `model.json`, `plans/room-bounds.json`, `plans/matterport-renders/` |
+| export3d | `export3d.mjs` | `3d/model.glb`, `3d/obj/` (merged finest-LOD mesh, JPEG textures) |
+| features | `features.py` | `plans/features.json` (windows, glass doors, counters); review sheets in the scratch folder |
+| blueprint | `blueprint.py` | `plans/A-<n>-<level>.svg`, `plans/A-<n>-<level>.dxf` |
+| render | `render.sh` | `plans/floor-plans.pdf` |
+| preview | `preview.py` | `3d/preview.jpg` (cutaway render of each level) |
+
+## Where the data comes from
+
+All from the public tour, through Matterport's showcase APIs (no login):
+
+- **Walls, doorways, rooms**: Matterport's room-boundary model
+  (`model.floors { vertices edges rooms }` in its GraphQL API). Edges are wall
+  centerlines with a thickness and a bias; rooms carry width/depth measurements,
+  areas (inside walls and including walls) and ceiling heights. The ceiling
+  heights come back in **feet** even when everything else is metric.
+- **3D model**: the 3D Tiles the player streams (Draco-compressed glTF,
+  KTX2/Basis textures). The finest level is merged and converted to plain
+  glTF/OBJ. That's the most detail Matterport serves publicly; its ~500k-triangle
+  OBJ export is locked behind the owner's paid MatterPak.
+- **Windows and glass doors**: not in Matterport's data. `features.py` renders
+  every exterior wall straight-on from the textured mesh. Matterport
+  reconstructs glass as a flat plane set 4–30 cm into the wall, carrying the
+  outdoor view. A column at window height is glass if it is recessed and
+  textured, or shows bright sky. Art and plants sit on the wall plane; mirrors
+  produce a deep, uneven "room" behind it.
+- **Counters**: up-facing mesh surfaces at counter height (0.84–1.06 m) and
+  raised-bar height (1.10–1.40 m) in rooms Matterport classifies as Kitchen,
+  fitted as straight runs and L-shapes.
+
+## Check the detections, then fix them in `plan-config.json`
+
+`features` writes one review sheet per level (`review/<Floor>.png` in the
+scratch folder): the elevation of every exterior wall with its room, length and
+Matterport edge id, and the detections boxed (magenta window, green glass door,
+orange override). Compare them with the panoramas.
+
+Windows the scan textures flat on the wall plane (dark or washed-out glass)
+cannot be told apart from framed art, so they need an override. Overrides go in
+`<out-dir>/plans/plan-config.json`, which also sets the sheet titles and order:
+
+```json
+{
+  "title": "7279 SNAKE RD, OAKLAND CA 94611",
+  "scanDate": "2026-11-11",
+  "levels": [
+    { "floor": "Floor 2", "title": "MAIN LEVEL", "roomPrefix": "M" },
+    { "floor": "Floor 1", "title": "LOWER LEVEL", "roomPrefix": "L" }
+  ],
+  "openings": [
+    { "edge": "3cgpq46yi8us1f5kir7w5m5kb", "kind": "window", "from": 2.85, "to": 3.45,
+      "note": "Narrow window right of the front door (pano 24)." }
+  ]
+}
+```
+
+- `levels`: sheet order (A-1 first), title, room-number prefix.
+- `openings`: `kind` is `window`, `glass door`, `door` or `none` (removes a false
+  detection). `from`/`to` are meters along the edge from its first vertex, the
+  same scale as the review sheet (2.5 cm per pixel). An override replaces any
+  detection it overlaps.
+
+Then re-run `features blueprint render`.
+
+## Limits
+
+- Matterport estimates, ~1% accuracy; not an ANSI Z765 or appraisal measurement.
+- No door swings, window sill heights or window types in the data.
+- Sill and head heights are estimated in `features.json` but not drawn.
+- Floor elevations are the median scan position per floor (`model.json`).

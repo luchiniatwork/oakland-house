@@ -2,5 +2,11 @@
   "name": "listing-tools",
   "private": true,
   "type": "module",
-  "dependencies": { "zod": "^3.23.8" }
+  "dependencies": {
+    "@gltf-transform/core": "^4.5.1",
+    "@gltf-transform/extensions": "^4.5.1",
+    "@gltf-transform/functions": "^4.5.1",
+    "draco3dgltf": "^1.5.9",
+    "zod": "^3.23.8"
+  }
 }

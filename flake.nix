@@ -27,7 +27,12 @@
             python3    # JSON-LD / __INITIAL_DATA__ extraction snippets
             file       # image validation
             git-lfs    # all PDFs (disclosure packages, offer docs) are Git LFS (see docs/git-lfs.md)
+            ktx-tools  # listings/tools/matterport: KTX2/Basis texture transcode (`ktx extract`)
+            librsvg    # listings/tools/matterport: floor-plan SVG -> PDF (`rsvg-convert`)
           ];
+
+          # Fonts for rsvg-convert (floor-plan sheets use DejaVu Sans).
+          FONTCONFIG_FILE = pkgs.makeFontsConf { fontDirectories = [ pkgs.dejavu_fonts ]; };
 
           shellHook = ''
             # Red prompt showing the project folder name (nix develop's bash).
