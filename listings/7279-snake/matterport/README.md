@@ -20,6 +20,9 @@ marketed: the staged, finished flip on 11/11.
 | `3d/model.glb` | **The 3D model in a standard format.** One textured glTF file (meters, Y up). Opens in Blender, Windows 3D Viewer, macOS Reality Converter, three.js, <https://gltf-viewer.donmccurdy.com>. |
 | `3d/obj/` | The same model as OBJ + MTL + 5 JPEG textures, for tools without glTF import (SketchUp, older CAD). Keep the files together. |
 | `3d/preview.jpg` | Cutaway render of both levels from the exported OBJ (a check that geometry and textures are intact). |
+| `3d/clean/model.glb` | **Clean architectural 3D model** built from the floor-plan data: walls to the real ceiling heights (sloped in the main bedroom), doors, windows with glass, the continuous deck glass wall, mirror closet doors, floors, kitchen counters and raised bar, and the stair (15 risers, read from the scan). 209 KB, same frame as `model.glb`. Validates clean (Khronos glTF validator: 0 errors, 0 warnings). |
+| `3d/clean/model.obj` | The same, as OBJ + MTL (colors, no textures). |
+| `3d/clean/preview.jpg` | Renders of the clean model: each level, then the whole house. |
 | `3d/*.dam`, `3d/texture_50k_high_*.jpg` | The mesh in Matterport's own format, as served. Kept as the source; use `model.glb` instead. |
 | `plans/floor-plans.pdf` | **Measured floor plans**, 2 sheets (A-1 main level, A-2 lower level), 3/16" = 1'-0" on Letter landscape. Walls, doorways, windows and glass doors with widths, kitchen counters and raised bar with heights, room names with W × D and area, room schedule, exterior wall lengths, overall dimensions, scale bar. |
 | `plans/A-*.svg` | The same sheets as vector SVG. |

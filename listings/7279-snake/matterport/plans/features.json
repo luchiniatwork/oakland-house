@@ -6,8 +6,8 @@
    "kind": "window",
    "from": 0.75,
    "to": 2.35,
-   "sill": 1.24,
-   "head": 2.01,
+   "sill": 1.26,
+   "head": 2.04,
    "source": "detected"
   },
   {
@@ -16,8 +16,8 @@
    "kind": "window",
    "from": 0.725,
    "to": 1.9,
-   "sill": 1.36,
-   "head": 1.94,
+   "sill": 0.81,
+   "head": 2.19,
    "source": "detected"
   },
   {
@@ -26,8 +26,8 @@
    "kind": "window",
    "from": 2.95,
    "to": 4.825,
-   "sill": 0.89,
-   "head": 2.14,
+   "sill": 0.86,
+   "head": 1.96,
    "source": "detected"
   },
   {
@@ -36,7 +36,7 @@
    "kind": "window",
    "from": 0.425,
    "to": 2.05,
-   "sill": 1.16,
+   "sill": 1.34,
    "head": 2.09,
    "source": "detected"
   },
@@ -46,8 +46,8 @@
    "kind": "window",
    "from": 0.475,
    "to": 2.0,
-   "sill": 0.86,
-   "head": 2.11,
+   "sill": 0.01,
+   "head": 2.14,
    "source": "detected"
   },
   {
@@ -56,8 +56,8 @@
    "kind": "glass door",
    "from": 0.9,
    "to": 2.75,
-   "sill": 0.24,
-   "head": 2.14,
+   "sill": 0.64,
+   "head": 2.16,
    "source": "detected"
   },
   {
@@ -66,10 +66,10 @@
    "kind": "window",
    "from": 0.0,
    "to": 1.17,
-   "sill": null,
-   "head": null,
+   "sill": 0.15,
+   "head": 2.45,
    "source": "override",
-   "note": "Continuous glass from the bathroom corner to the stair, except the deck door (Matterport doorway)."
+   "note": "Continuous glass from the bathroom corner to the stair, except the deck door (Matterport doorway). Sill/head from the wall's scan elevation (transoms above reach the ceiling)."
   },
   {
    "level": "Floor 2",
@@ -77,10 +77,10 @@
    "kind": "window",
    "from": 2.071,
    "to": 6.34,
-   "sill": null,
-   "head": null,
+   "sill": 0.15,
+   "head": 2.45,
    "source": "override",
-   "note": "Continuous glass from the bathroom corner to the stair, except the deck door (Matterport doorway)."
+   "note": "Continuous glass from the bathroom corner to the stair, except the deck door (Matterport doorway). Sill/head from the wall's scan elevation (transoms above reach the ceiling)."
   },
   {
    "level": "Floor 2",
@@ -110,8 +110,8 @@
    "kind": "window",
    "from": 2.85,
    "to": 3.45,
-   "sill": null,
-   "head": null,
+   "sill": 0.01,
+   "head": 1.66,
    "source": "override",
    "note": "Narrow window right of the front door (pano 24). Textured flat on the wall plane, so not detectable."
   },
@@ -121,8 +121,8 @@
    "kind": "window",
    "from": 3.1,
    "to": 3.52,
-   "sill": null,
-   "head": null,
+   "sill": 0.01,
+   "head": 1.71,
    "source": "override",
    "note": "Narrow window at the stair, off the living room (pano 24). Textured flat on the wall plane, so not detectable."
   }
