@@ -3,7 +3,9 @@
 Turns a public Matterport tour into files that outlive the listing:
 
 - the tour's 360° panoramas and stills
-- a textured 3D model in standard formats (glTF `.glb`, OBJ)
+- a textured 3D model of the scan in standard formats (glTF `.glb`, OBJ)
+- a clean architectural 3D model built from the plan data: walls, doors,
+  windows with glass, floors, counters, stairs (`.glb`, OBJ)
 - measured floor plans (PDF, SVG, DXF): walls, doorways, windows, glass doors,
   mirror/sliding closet doors, kitchen counters, wall-to-wall dimensions of every
   room (each leg of an L-shaped room), areas, exterior wall lengths, room schedule
@@ -19,7 +21,7 @@ listings/tools/matterport/matterport.sh <model-id> listings/<slug>/matterport
 ```
 
 `<model-id>` is the `m=` value of the tour link (`my.matterport.com/show/?m=Tts31VHxfr8`).
-Steps run in order: `download export3d features blueprint render preview`.
+Steps run in order: `download export3d features blueprint model render preview`.
 Name steps after the folder to run only those, e.g. `... blueprint render` after
 editing `plan-config.json`. Scratch files go to `$TMPDIR/matterport-<model-id>`
 (or `$MATTERPORT_WORK`). Files that already exist are never downloaded again.
@@ -34,8 +36,9 @@ Takes about 5 minutes for a 39-scan house, mostly building the panoramas.
 | export3d | `export3d.mjs` | `3d/model.glb`, `3d/obj/` (merged finest-LOD mesh, JPEG textures) |
 | features | `features.py` | `plans/features.json` (windows, glass doors, counters); review sheets in the scratch folder |
 | blueprint | `blueprint.py` | `plans/A-<n>-<level>.svg`, `plans/A-<n>-<level>.dxf` |
+| model | `model3d.py` | `3d/clean/model.glb`, `3d/clean/model.obj` (clean model from the plan data) |
 | render | `render.sh` | `plans/floor-plans.pdf` |
-| preview | `preview.py` | `3d/preview.jpg` (cutaway render of each level) |
+| preview | `preview.py` | `3d/preview.jpg` (scan, cutaway per level), `3d/clean/preview.jpg` (clean model per level + whole house) |
 
 ## Where the data comes from
 
@@ -59,6 +62,20 @@ All from the public tour, through Matterport's showcase APIs (no login):
 - **Counters**: up-facing mesh surfaces at counter height (0.84–1.06 m) and
   raised-bar height (1.10–1.40 m) in rooms Matterport classifies as Kitchen,
   fitted as straight runs and L-shapes.
+- **Clean 3D model** (`model3d.py`): built from the same data as the plans, not
+  from the scan mesh. Walls are extruded from the wall model to the ceiling of
+  the rooms beside them; a lower level's exterior walls run up to the next
+  floor. Sloped ceilings use Matterport's ceiling measurements (two points with
+  heights). Openings are cut through the walls: doorways at Matterport's heights,
+  windows and glass doors with a glass pane, mirror doors as two panels. It adds
+  15 cm floor slabs (none under an upper-level stairwell), counters at their
+  measured height, and stair treads read from the scan in each staircase room.
+  There are no ceilings or roof, so it is a dollhouse view. It uses the same
+  frame and units as the scan model (meters, Y up), so the two overlay exactly.
+  Window sill/head: `features.py` takes the rows through window height whose
+  color differs from the wall's paint. Going up it skips muntins up to 10 cm;
+  going down it stops at the sill board, so furniture below isn't counted. Or
+  set `"sill"`/`"head"` on an override; otherwise 0.90/2.10 m.
 - **Room dimensions** (red): clear spans, wall face to wall face, computed from
   the wall model. Along each axis the span is constant over "bands" of the room:
   one for a rectangle, one per leg of an L. The room's longest span each way is

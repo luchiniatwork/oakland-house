@@ -234,6 +234,7 @@ def detect(w, W, H, img, dep):
     L = w["L"]
     doors = [(o["relativeCenter"] * L - o["width"] / 2, o["relativeCenter"] * L + o["width"] / 2) for o in w["openings"]]
     found = []
+    wall_c = wall_color(W, H, img, dep, [(a * PX, b * PX) for a, b in merged])   # paint color, glass excluded
     for a, b in merged:
         pieces = [(a * PX, b * PX)]
         for d0, d1 in doors:                                # cut Matterport doorways out of the glass
@@ -262,12 +263,60 @@ def detect(w, W, H, img, dep):
                     rows.append(z_of(py))
             sill, head = (min(rows), max(rows)) if rows else (None, None)
             sidelight = any(abs(u0 - d1) < 0.05 or abs(u1 - d0) < 0.05 for d0, d1 in doors)
+            # glass door vs window: does the glass plane itself reach the floor? (furniture can't fake that)
             kind = "glass door" if sill is not None and sill <= 0.3 and not sidelight else "window"
             if u1 - u0 < (0.6 if kind == "glass door" else 0.45):
                 continue
+            sill2, head2 = extent(W, H, img, dep, u0, u1, wall_c)
             found.append({"kind": kind, "from": round(u0, 3), "to": round(u1, 3),
-                          "sill": sill and round(sill, 2), "head": head and round(head, 2), "source": "detected"})
+                          "sill": sill2, "head": head2, "source": "detected"})
     return found
+
+
+def wall_color(W, H, img, dep, spans):
+    """Median paint color of a wall elevation (0.5-2.0 m, outside the given (from, to) spans)."""
+    z_of = lambda py: 2.9 - (py + 0.5) * PX
+    px = [img[(y * W + x) * 3:(y * W + x) * 3 + 3] for x in range(2, W - 2, 2) for y in range(2, H - 2, 2)
+          if 0.5 <= z_of(y) <= 2.0 and dep[y * W + x] < 9 and not any(a <= x * PX <= b for a, b in spans)]
+    if not px:
+        return None
+    return tuple(st.median(c[i] for c in px) for i in range(3))
+
+
+def extent(W, H, img, dep, u0, u1, wall):
+    """Sill and head of a window: the contiguous block of rows through window height (~1.35 m)
+    where the glass differs from the wall's paint. Stops at the first wall-colored row, so
+    furniture below a window is not counted unless it touches the glass."""
+    if wall is None:
+        return None, None
+    a, b = int(u0 / PX) + 2, max(int(u0 / PX) + 3, int(u1 / PX) - 2)
+    z_of = lambda py: 2.9 - (py + 0.5) * PX
+
+    def diff(py):
+        cols = [img[(py * W + x) * 3:(py * W + x) * 3 + 3] for x in range(a, min(b, W)) if dep[py * W + x] < 9]
+        if not cols:
+            return None
+        return sum(1 for c in cols if sum(abs(c[i] - wall[i]) for i in range(3)) > 75) / len(cols)
+    mid = int((2.9 - 1.35) / PX)
+    start = next((r for r in sorted(range(int((2.9 - 1.75) / PX), int((2.9 - 0.95) / PX)), key=lambda r: abs(r - mid))
+                  if (diff(r) or 0) >= 0.4), None)
+    if start is None:
+        return None, None
+    def grow(r, step, max_gap):
+        # walk while rows differ from the paint; white muntins/transom bars up to max_gap rows are skipped
+        last, gap = r, 0
+        while 0 <= r + step < H:
+            r += step
+            if (diff(r) or 0) >= 0.2:
+                last, gap = r, 0
+            else:
+                gap += 1
+                if gap > max_gap:
+                    break
+        return last
+    top = grow(start, -1, 4)      # up: skip bars up to 10 cm
+    bot = grow(start, +1, 0)      # down: stop at the sill board (furniture below is not glass)
+    return round(z_of(bot), 2), round(z_of(top), 2)
 
 
 # --------------------------------------------------------------- counters ---
@@ -443,12 +492,13 @@ def outline(comp):
 
 
 # ------------------------------------------------------------------ main ---
-openings, counter_list, review = [], [], []
+openings, counter_list, review, elev_cache = [], [], [], {}
 for f in sorted(bounds["floors"], key=lambda f: f["sequence"]):
     fz = ELEV.get(f["label"], 0.0)
     walls, rooms = exterior_walls(f)
     for k, w in enumerate(walls):
         W, H, img, dep = elevation(w, fz)
+        elev_cache[w["edge"]] = (W, H, img, dep)
         found = detect(w, W, H, img, dep)
         for o in found:
             openings.append({"level": f["label"], "edge": w["edge"], **o})
@@ -478,8 +528,13 @@ for o in config.get("openings", []):
             d0, d1 = dd["relativeCenter"] * L - dd["width"] / 2, dd["relativeCenter"] * L + dd["width"] / 2
             pieces = [p for u0, u1 in pieces for p in ((u0, min(u1, d0)), (max(u0, d1), u1)) if p[1] - p[0] > 0.05]
     for u0, u1 in pieces:
+        sill, head = o.get("sill"), o.get("head")
+        if sill is None and kind in ("window", "glass door") and o["edge"] in elev_cache:   # measure it like a detection
+            W, H, img, dep = elev_cache[o["edge"]]
+            glass = pieces + [(x["from"], x["to"]) for x in openings if x["edge"] == o["edge"]]
+            sill, head = extent(W, H, img, dep, u0, u1, wall_color(W, H, img, dep, glass))
         openings.append({"level": level, "edge": o["edge"], "kind": kind, "from": round(u0, 3), "to": round(u1, 3),
-                         "sill": None, "head": None, "source": "override", "note": o.get("note", "")})
+                         "sill": sill, "head": head, "source": "override", "note": o.get("note", "")})
 
 json.dump({"openings": openings, "counters": counter_list}, open(os.path.join(OUT, "plans", "features.json"), "w"), indent=1)
 
