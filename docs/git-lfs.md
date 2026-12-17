@@ -40,6 +40,8 @@ listings/<slug>/
   disclosure-package/   seller disclosure package (PDFs, seller's numbering)
   offer/                ratified contract, counters, appraisal (where one exists)
   insurance/            carrier quotes (where one exists)
+  closing/              settlement statement, title report, final contract set
+                        (where one exists)
   matterport/           archived 3D tour: panos/, photos/, 3d/ in LFS;
                         README.md and model.json in plain git (where one exists)
 ```
