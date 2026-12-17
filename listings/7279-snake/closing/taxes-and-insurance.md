@@ -50,7 +50,14 @@ transfer been issued, and will the seller agree to an escrow holdback for its
 share? If not, get a forwarding contact for Flamingo Park LLC. After closing,
 collecting that share is between you and the seller directly.
 
-## Calendar (no impound, so set aside about $1,800/month)
+## Calendar (no impound, so set aside about $1,800/month plus a ~$2.5K cushion)
+
+California tax is paid partly ahead: the Apr 10 payment covers the year
+through June 30. So $1,800/month from January 2027 comes out about $100 short
+on Dec 10, 2027 and about $2.3K short on Apr 10, 2028. Start with a ~$2.5K
+cushion, or set aside ~$2,000/month for the first 16 months. If the whole
+~$5.2K supplemental for the seller's June purchase is billed to you, you also
+pay the seller's ~$2.5K share until they reimburse you.
 
 | When | What | Amount |
 |---|---|---|
